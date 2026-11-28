@@ -138,5 +138,8 @@
  "yt-quiz-1128": {"package": "com.exclusivellm.quiz", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "YouTube 2.9.0 B tanıtım TR uzun video (durum kartlı) açıklama + sabit yorum, 28.11.2026"},
  "yt-quiz-1128-en": {"package": "com.exclusivellm.quiz", "platform": "youtube", "hedef": "play", "dil": "en", "not": "YouTube 2.9.0 B tanıtım EN uzun video (durum kartlı), 28.11.2026"},
  "x-quiz-1128": {"package": "com.exclusivellm.quiz", "platform": "x", "hedef": "play", "dil": "tr", "not": "X 2.9.0 B tanıtım TR ilk yanıt, 28.11.2026"},
- "x-quiz-1128-en": {"package": "com.exclusivellm.quiz", "platform": "x", "hedef": "play", "dil": "en", "not": "X 2.9.0 B tanıtım EN ilk yanıt, 28.11.2026"}
+ "x-quiz-1128-en": {"package": "com.exclusivellm.quiz", "platform": "x", "hedef": "play", "dil": "en", "not": "X 2.9.0 B tanıtım EN ilk yanıt, 28.11.2026"},
+ "x-appstore-1201": {"package": null, "platform": "x", "hedef": "site", "dil": "tr", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) kaydırmalı görsel paylaşımı, 01.12.2026"},
+ "x-appstore-1201-en": {"package": null, "platform": "x", "hedef": "site", "dil": "en", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) kaydırmalı görsel paylaşımı, 01.12.2026"},
+ "ig-appstore-1201": {"package": null, "platform": "instagram", "hedef": "site", "dil": "tr", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) kaydırmalı görsel paylaşımı, 01.12.2026"}
 }
