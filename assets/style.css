@@ -382,6 +382,12 @@ section { padding: 110px 0; position: relative; }
 .meter .us .fill { background: linear-gradient(90deg, var(--green), var(--cyan)); }
 .meter.on .them .fill { width: 92%; } .meter.on .us .fill { width: 22%; }
 .meter small { color: var(--muted); font-size: 12.5px; opacity: .8; }
+/* ad commitments (big card visual, 29.11.2026: replaces the meter) */
+.facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.facts li { display: grid; grid-template-columns: 30px 1fr; gap: 4px 12px; align-items: center; padding: 14px 16px; border-radius: 16px; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.07); }
+.facts li svg { grid-row: span 2; width: 30px; height: 30px; padding: 6px; border-radius: 50%; color: var(--green); background: rgba(52,211,153,.12); }
+.facts .k { font-size: 12.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.facts .v { font-size: 15.5px; font-weight: 600; color: var(--text, #fff); }
 
 /* breathing visual */
 .breath { position: absolute; inset: 14px; }
