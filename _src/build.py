@@ -363,7 +363,19 @@ def hero_platform_state() -> str:
     return "appstore" if "appstore" in states else "yakinda" if "yakinda" in states else "yok"
 
 
+def live_counts() -> dict:
+    """Ana sayfa sayaçları (29.11.2026, kullanıcı isteği): Play'de üretimdeki oyun ve oyun olmayan uygulama sayısı.
+    apps.json kategorisi + platforms.json android=play; yeni bir uygulama yayına girince kendiliğinden artar."""
+    apps = json.loads((SRC / "apps.json").read_text(encoding="utf-8"))
+    live = [a for a in apps if PLATFORMS.get(a["slug"], {}).get("android") == "play"]
+    return {"games": sum(is_game(a) for a in live), "apps": sum(not is_game(a) for a in live)}
+
+
 def apply_status(soup: BeautifulSoup, lang: str) -> None:
+    counts = live_counts()
+    for el in soup.select("[data-stat]"):
+        el["data-count"] = str(counts[el["data-stat"]])
+        del el["data-stat"]
     for el in soup.select("[data-heroplat]"):
         el.string = HERO_PLATFORM[lang][hero_platform_state()]
         del el["data-heroplat"]

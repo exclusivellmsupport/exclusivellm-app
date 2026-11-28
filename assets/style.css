@@ -446,7 +446,7 @@ section { padding: 110px 0; position: relative; }
 .play b { display: block; font-size: 17px; line-height: 1.2; }
 
 /* stats */
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
 .stat { text-align: center; padding: 30px 16px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); }
 .stat b { display: block; font: 800 clamp(38px, 5vw, 56px)/1 "Sora", sans-serif; }
 .stat span { color: var(--muted); font-size: 14.5px; display: block; margin-top: 10px; }
@@ -508,6 +508,7 @@ body[data-lang="en"] .tr, body[data-lang="tr"] .en { display: none !important; }
   .media { min-height: 0; aspect-ratio: 1024 / 500; }
   .media::after, .app.rev .media::after { background: linear-gradient(180deg, transparent 60%, rgba(4,8,20,.8)); }
   .stats { grid-template-columns: 1fr 1fr; }
+  .stats .stat:last-child { grid-column: span 2; }
 }
 @media (max-width: 680px) {
   .links a { display: none; }
