@@ -234,7 +234,7 @@
    "eyebrow": "Basın ve içerik üreticileri",
    "h1": "Basın kiti",
    "lead": "Oyunlarımızı yazmak, incelemek ya da videoda göstermek için ihtiyacın olan her şey.",
-   "intro": "Exclusive LLM, Android için sakin ve kullanıcı dostu oyunlar ve uygulamalar geliştiren bağımsız bir stüdyodur. Sloganımız: Games & Apps Made With Care. Ölçülü reklam, sade tasarım ve gizliliğe saygı her oyunumuzun temelidir. Bu sayfadaki görselleri ve metinleri oyunlarımızdan bahseden yazı, inceleme ve videolarda serbestçe kullanabilirsin.",
+   "intro": "Exclusive LLM, Android için sakin, kullanımı kolay oyunlar ve uygulamalar geliştiren bağımsız bir stüdyodur. Sloganımız: Games & Apps Made With Care. Ölçülü reklam, sade tasarım ve gizliliğe saygı her oyunumuzun temelidir. Bu sayfadaki görselleri ve metinleri oyunlarımızdan bahseden yazı, inceleme ve videolarda serbestçe kullanabilirsin.",
    "sections": [
     {
      "h": "Kısa bilgiler",
@@ -250,9 +250,9 @@
      "h": "Kullanım koşulları",
      "items": [
       "Görseller oyunlarımızı tanıtan haber, inceleme, liste ve videolarda kullanılabilir.",
-      "Logoyu ve simgeleri yeniden renklendirme, kırpma ya da değiştirme.",
+      "Logo ve simgeler yeniden renklendirilmeden, kırpılmadan ve değiştirilmeden kullanılmalıdır.",
       "Mümkünse oyunun Google Play sayfasına ya da exclusivellm.app'e bağlantı ver.",
-      "İnceleme kodu, ek görsel ya da röportaj için bize e-posta gönder."
+      "Ek görsel, oyun bilgisi ya da röportaj için bize e-posta gönder."
      ]
     }
    ],
@@ -286,7 +286,7 @@
       "Images may be used in news, reviews, lists and videos featuring our games.",
       "Please do not recolor, crop or alter the logo and icons.",
       "Where possible, link to the game's Google Play page or to exclusivellm.app.",
-      "Email us for review codes, extra assets or interviews."
+      "Email us for extra assets, game details or interviews."
      ]
     }
    ],
@@ -361,7 +361,7 @@
       "Las imágenes pueden usarse en noticias, reseñas, listas y videos sobre nuestros juegos.",
       "Por favor, no cambies los colores, no recortes ni modifiques el logo y los iconos.",
       "Siempre que sea posible, enlaza a la página del juego en Google Play o a exclusivellm.app.",
-      "Escríbenos para pedir códigos para reseñas, recursos adicionales o entrevistas."
+      "Escríbenos para pedir recursos adicionales, más información sobre los juegos o entrevistas."
      ]
     }
    ],
@@ -3024,12 +3024,12 @@
    ],
    "tr": {
     "title": "İnternetsiz Oyunlar: Ücretsiz Zekâ ve Bulmaca Oyunları",
-    "description": "İnternet olmadan oynanan ücretsiz telefon oyunları: blok bulmaca, 2048 ve renk sıralama. Uçakta, yolda, kotası bitince bile oyna.",
+    "description": "İnternet olmadan oynanan ücretsiz telefon oyunları: blok bulmaca, 2048 ve renk sıralama. Uçakta, yolda, internet paketin bitince bile oyna.",
     "crumb": "İnternetsiz oyunlar",
     "eyebrow": "Oyun önerileri",
     "h1": "İnternetsiz oyunlar",
     "lead": "Bağlantı yokken de oynayabileceğin, üyelik istemeyen sakin bulmacalar.",
-    "intro": "Uçakta, metroda, tatilde ya da mobil veri bittiğinde vakit geçirmek için internet gerektirmeyen bir oyun işe yarar. Aşağıdaki üç oyunumuz da indirildikten sonra internet olmadan oynanır, hesap açmanı istemez ve ilerlemeni telefonunda saklar. İnternete bağlıyken reklam gösterilebilir; oyunun kendisi bağlantıya ihtiyaç duymaz.",
+    "intro": "Uçakta, metroda, tatilde ya da mobil veri bittiğinde vakit geçirmek için internet gerektirmeyen bir oyun işe yarar. Aşağıdaki dört oyunumuz da indirildikten sonra internet olmadan oynanır, hesap açmanı istemez ve ilerlemeni telefonunda saklar. İnternete bağlıyken reklam gösterilebilir; oyunun kendisi bağlantıya ihtiyaç duymaz.",
     "compare": {
      "title": "Hangisi sana uygun?",
      "head": [
@@ -3088,11 +3088,11 @@
     "faq": [
      {
       "q": "Bu oyunlar internet olmadan gerçekten oynanır mı?",
-      "a": "Evet. BlockNest, Woodora Classic ve BlockFour indirildikten sonra internet bağlantısı olmadan oynanır. İnternete bağlıyken reklam gösterilebilir."
+      "a": "Evet. BlockNest, Woodora Classic, BlockFour ve Exclusive Quiz indirildikten sonra internet bağlantısı olmadan oynanır. İnternete bağlıyken reklam gösterilebilir."
      },
      {
       "q": "Ücretsiz mi?",
-      "a": "Evet, üçü de Google Play'den ücretsiz indirilir. Geri alma ya da devam etme için izlenen reklamlar isteğe bağlıdır."
+      "a": "Evet, dördü de Google Play'den ücretsiz indirilir. Geri alma, devam etme ya da ek ipucu için izlenen reklamlar isteğe bağlıdır."
      },
      {
       "q": "İlerlemem kaybolur mu?",
@@ -3107,7 +3107,7 @@
     "eyebrow": "Game picks",
     "h1": "Offline games",
     "lead": "Calm puzzles you can play with no connection and no account.",
-    "intro": "On a plane, on the subway, on holiday or when your mobile data runs out, a game that needs no internet comes in handy. All three of our games below play without a connection once installed, ask for no account and keep your progress on your phone. Ads may show while you are online; the game itself does not need a connection.",
+    "intro": "On a plane, on the subway, on holiday or when your mobile data runs out, a game that needs no internet comes in handy. All four of our games below play without a connection once installed, ask for no account and keep your progress on your phone. Ads may show while you are online; the game itself does not need a connection.",
     "compare": {
      "title": "Which one suits you?",
      "head": [
@@ -3166,11 +3166,11 @@
     "faq": [
      {
       "q": "Do these games really work without internet?",
-      "a": "Yes. BlockNest, Woodora Classic and BlockFour play without an internet connection once installed. Ads may show while you are online."
+      "a": "Yes. BlockNest, Woodora Classic, BlockFour and Exclusive Quiz play without an internet connection once installed. Ads may show while you are online."
      },
      {
       "q": "Are they free?",
-      "a": "Yes, all three are free on Google Play. Ads watched for an undo or a continue are optional."
+      "a": "Yes, all four are free on Google Play. Ads watched for an undo, a continue or an extra hint are optional."
      },
      {
       "q": "Will I lose my progress?",
@@ -3185,7 +3185,7 @@
     "eyebrow": "Recomendaciones",
     "h1": "Juegos sin internet",
     "lead": "Puzzles tranquilos para jugar sin conexión y sin cuenta.",
-    "intro": "En el avión, en el metro, de vacaciones o cuando se acaban los datos, viene bien un juego que no necesita internet. Nuestros tres juegos funcionan sin conexión una vez instalados, no piden cuenta y guardan tu progreso en el móvil. Con conexión pueden mostrarse anuncios; el juego en sí no necesita internet.",
+    "intro": "En el avión, en el metro, de vacaciones o cuando se acaban los datos, viene bien un juego que no necesita internet. Nuestros cuatro juegos funcionan sin conexión una vez instalados, no piden cuenta y guardan tu progreso en el móvil. Con conexión pueden mostrarse anuncios; el juego en sí no necesita internet.",
     "compare": {
      "title": "¿Cuál te conviene?",
      "head": [
@@ -3232,7 +3232,7 @@
       ]
      },
      {
-      "h": "Por qué relajan",
+      "h": "Por qué resultan relajantes",
       "items": [
        "Sin cronómetro, o con uno opcional: piensas cada jugada.",
        "Partidas cortas para los descansos.",
@@ -3244,11 +3244,11 @@
     "faq": [
      {
       "q": "¿Funcionan de verdad sin internet?",
-      "a": "Sí. BlockNest, Woodora Classic y BlockFour funcionan sin conexión una vez instalados. Con conexión pueden mostrarse anuncios."
+      "a": "Sí. BlockNest, Woodora Classic, BlockFour y Exclusive Quiz funcionan sin conexión una vez instalados. Con conexión pueden mostrarse anuncios."
      },
      {
       "q": "¿Son gratis?",
-      "a": "Sí, los tres son gratis en Google Play. Los anuncios para deshacer o continuar son opcionales."
+      "a": "Sí, los cuatro son gratis en Google Play. Los anuncios para deshacer, continuar o conseguir una pista extra son opcionales."
      },
      {
       "q": "¿Perderé mi progreso?",
@@ -3676,8 +3676,8 @@
     "crumb": "8x8 ve 10x10",
     "eyebrow": "Karşılaştırma",
     "h1": "8x8 ve 10x10 blok bulmaca: hangi tahta boyutu sana uygun?",
-    "lead": "İki sıra fark küçük görünür, ama oyunun ritmini baştan değiştirir.",
-    "intro": "8x8 ve 10x10 blok bulmaca aynı kurallarla oynanır, ama aynı oyun değildir. 8×8 tahtada 64, 10×10 tahtada 100 kare vardır; büyük tahta yaklaşık yüzde 56 daha fazla alan sunar. Blok şekilleri iki tahtada da aynı kaldığı için bu fark zorluğu, hata payını, kombo kurma şansını ve bir oyunun ne kadar sürdüğünü belirgin biçimde etkiler. Bu sayfada iki blok bulmaca tahta boyutunu sayılarla karşılaştırıyor, döndürme konusunu netleştiriyor ve kendi oyunlarımızda hangi boyutun kullanıldığını gösteriyoruz.",
+    "lead": "İki sıralık fark küçük görünür ama oyunun ritmini baştan sona değiştirir.",
+    "intro": "8x8 ve 10x10 blok bulmaca aynı kurallarla oynanır, ama aynı oyun değildir. 8×8 tahtada 64, 10×10 tahtada 100 kare vardır; büyük tahta yaklaşık yüzde 56 daha fazla alan sunar. Blok şekilleri iki tahtada da aynı kaldığı için bu fark zorluğu, hata payını, kombo kurma şansını ve bir oyunun ne kadar sürdüğünü belirgin biçimde etkiler. Bu sayfada blok bulmacanın iki yaygın tahta boyutunu sayılarla karşılaştırıyor, döndürme konusunu netleştiriyor ve kendi oyunlarımızda hangi boyutun kullanıldığını gösteriyoruz.",
     "compare": {
      "title": "Oyunlarımızda tahta boyutları",
      "head": [
@@ -4099,7 +4099,7 @@
        "Woodora Classic: 8×8 tahtalı klasik bir blok bulmaca. Süre yoktur. Blokları sürüklemek zor gelirse bloğu seçip gideceği kareye dokunarak da yerleştirmek mümkündür; parmağını ekranda tutup kaydırmakta zorlananlar için bu büyük kolaylıktır. Bloğu bırakmadan önce kaç sıranın temizleneceğini gösteren bir önizleme vardır. Ses ve titreşim kapatılabilir.",
        "BlockNest: 10×10 geniş tahtada ahşap bloklarla oynanan sakin bir blok bulmaca. Süre yoktur. Ayarlarda ses efektleri, titreşim ve azaltılmış hareket ayrı ayrı açılıp kapatılır; dört ahşap tema vardır: ilki baştan açıktır, diğerleri rekor yükseldikçe açılır ve açılanlar arasından göze en rahat geleni seçilebilir. Oyun otomatik kaydedilir, uygulama kapansa da kaldığı yerden devam eder.",
        "Exclusive Quiz: 10 kategoride genel kültür soruları. Burada açık konuşalım: her soru için 20 saniye süre vardır, yani süresiz bir oyun değildir. Buna karşılık yazı boyutu Normal, Büyük ve Çok büyük olarak seçilebilir, telefon karanlık moddaysa oyun da karanlık görünür ve ses tek dokunuşla kapanır. Uygulamadan çıkıldığında soru süresi durur. Sorular Türkçe ve İngilizcedir.",
-       "BlockFour: dört bulmaca bir arada. Büyükler için en rahat başlangıç; süre sınırı olmayan Blok Rota Klasik, Sayı Birleştirme (2048) ve 50 seviyeli Renk Sıralama'dır. 120 Saniye modu ve giderek hızlanan Düşen Bloklar süre baskısı içerir, bunları sonraya bırakmak iyi olur. Pastel, Gece ve Ahşap temaları ile ses, titreşim ve azaltılmış hareket ayarları vardır."
+       "BlockFour: dört bulmaca bir arada. Büyükler için en rahat başlangıç noktaları, süre sınırı olmayan Blok Rota Klasik, Sayı Birleştirme (2048) ve 50 seviyeli Renk Sıralama'dır. 120 Saniye modu ve giderek hızlanan Düşen Bloklar süre baskısı içerir, bunları sonraya bırakmak iyi olur. Pastel, Gece ve Ahşap temaları ile ses, titreşim ve azaltılmış hareket ayarları vardır."
       ]
      },
      {
@@ -4413,7 +4413,7 @@
     "crumb": "Uçakta oyun",
     "eyebrow": "Yolculuk rehberi",
     "h1": "Uçakta oynanacak internetsiz oyunlar: uçuştan önce kontrol listesi",
-    "lead": "Kalkıştan önce beş dakikalık bir kontrol, uçuşu kurtarır.",
+    "lead": "Kalkıştan önce beş dakikalık bir kontrol bütün uçuşu kurtarabilir.",
     "intro": "Uçakta oynanacak internetsiz oyunlar ararken çoğu kişi oyunu indirmeyi hatırlar ama denemeyi unutur. Bazı oyunlar ilk açılışta internetten veri ister, bazıları güncelleme bekler, bazılarında da internetsiz yalnızca birkaç mod çalışır. Bu sayfa, uçuştan önce yapman gereken beş kontrolü, kısa ve uzun uçuşlar için oyun önerilerini ve kendi oyunlarımızda internet olmadan tam olarak neyin çalışıp neyin bağlantı istediğini anlatıyor. Amaç basit: kapı kapandıktan sonra sürprizle karşılaşmamak.",
     "compare": {
      "title": "Uçakta ne çalışır, ne bağlantı ister?",

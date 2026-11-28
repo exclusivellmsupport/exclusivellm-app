@@ -139,17 +139,17 @@ HOME = {
 }
 UI = {
     "tr": {"home": "Ana sayfa", "games": "Oyunlar", "shots": "Ekran görüntüleri", "video": "Tanıtım videosu",
-           "watch": "Videoyu oynat", "features": "Özellikler", "faq": "Sık sorulan sorular", "others": "Diğer oyunlarımız",
+           "watch": "Videoyu oynat", "features": "Özellikler", "faq": "Sık sorulan sorular", "others": "Diğer oyun ve uygulamalarımız",
            "eyebrow_media": "Oyundan kareler", "eyebrow_play": "Oynanış", "eyebrow_faq": "Merak edilenler",
            "eyebrow_more": "Exclusive LLM", "free": "Google Play'de ücretsiz",
            "open": "Aç", "close": "Kapat", "qr": "Telefonunla tara, Google Play'de aç"},
     "en": {"home": "Home", "games": "Games", "shots": "Screenshots", "video": "Trailer",
-           "watch": "Play video", "features": "Features", "faq": "Frequently asked questions", "others": "More of our games",
+           "watch": "Play video", "features": "Features", "faq": "Frequently asked questions", "others": "More of our games and apps",
            "eyebrow_media": "In the game", "eyebrow_play": "Gameplay", "eyebrow_faq": "Questions", "eyebrow_more": "Exclusive LLM",
            "free": "Free on Google Play", "open": "Open", "close": "Close", "qr": "Scan with your phone to open Google Play"},
     "es": {"home": "Inicio", "games": "Juegos", "shots": "Capturas de pantalla", "video": "Tráiler",
-           "watch": "Reproducir video", "features": "Características", "faq": "Preguntas frecuentes", "others": "Más juegos nuestros",
-           "eyebrow_media": "En el juego", "eyebrow_play": "Jugabilidad", "eyebrow_faq": "Preguntas", "eyebrow_more": "Exclusive LLM",
+           "watch": "Reproducir video", "features": "Características", "faq": "Preguntas frecuentes", "others": "Nuestros otros juegos y apps",
+           "eyebrow_media": "En el juego", "eyebrow_play": "En acción", "eyebrow_faq": "Preguntas", "eyebrow_more": "Exclusive LLM",
            "free": "Gratis en Google Play", "open": "Abrir", "close": "Cerrar", "qr": "Escanea con tu móvil para abrir Google Play"},
 }
 
@@ -832,7 +832,7 @@ MONTHS = {
 UPD_UI = {
     "tr": {"crumb": "Yenilikler", "eyebrow": "Yenilikler", "h1": "Oyunlarımızdaki yenilikler",
            "title": "Yenilikler: Oyunlarımızdaki Önemli Güncellemeler | Exclusive LLM",
-           "description": "BlockFour, BlockNest, Woodora Classic ve Exclusive Quiz'e gelen yeni modlar, içerikler, Google Play Oyunlar desteği ve görünüm yenilemeleri.",
+           "description": "BlockFour, BlockNest, Woodora Classic, Exclusive Quiz ve ExStudio'ya gelen yeni modlar, özellikler, içerikler, Google Play Oyunlar desteği ve görünüm yenilemeleri.",
            "lead": "Google Play'deki oyunlarımıza gelen önemli güncellemeler, en yenisi en üstte.",
            "intro": "Burada yalnızca oyunda fark edeceğin değişiklikleri yazıyoruz: yeni modlar ve içerikler, başarımlar, yeni görünümler. Güncellemeler Google Play üzerinden otomatik gelir; oyunu güncel tutman yeterli.",
            "list": "Tüm güncellemeler", "latest": "Son güncellemeler", "all": "Tüm yenilikler", "page": "Oyun sayfası",
@@ -840,7 +840,7 @@ UPD_UI = {
            "types": {"launch": "Yayında", "feature": "Yeni özellik", "content": "Yeni içerik", "look": "Yeni görünüm"}},
     "en": {"crumb": "What's new", "eyebrow": "What's new", "h1": "What's new in our games",
            "title": "What's New: Major Updates to Our Games | Exclusive LLM",
-           "description": "New modes, new content, Google Play Games support and fresh looks in BlockFour, BlockNest, Woodora Classic and Exclusive Quiz.",
+           "description": "New modes, features and content, Google Play Games support and fresh looks in BlockFour, BlockNest, Woodora Classic, Exclusive Quiz and ExStudio.",
            "lead": "Major updates to our games on Google Play, newest first.",
            "intro": "We only list changes you will notice in the game: new modes and content, achievements and new looks. Updates arrive automatically through Google Play; just keep the game up to date.",
            "list": "All updates", "latest": "Latest updates", "all": "All updates", "page": "Game page",
@@ -848,9 +848,9 @@ UPD_UI = {
            "types": {"launch": "Now on Google Play", "feature": "New feature", "content": "New content", "look": "New look"}},
     "es": {"crumb": "Novedades", "eyebrow": "Novedades", "h1": "Novedades de nuestros juegos",
            "title": "Novedades de nuestros juegos | Exclusive LLM",
-           "description": "Nuevos modos, nuevo contenido, Google Play Juegos y nuevos diseños en BlockFour, BlockNest, Woodora Classic y Exclusive Quiz.",
+           "description": "Nuevos modos, funciones y contenido, Google Play Juegos y nuevos diseños en BlockFour, BlockNest, Woodora Classic, Exclusive Quiz y ExStudio.",
            "lead": "Las actualizaciones importantes de nuestros juegos en Google Play, primero las más recientes.",
-           "intro": "Aquí solo contamos los cambios que notarás en el juego: nuevos modos y contenido, logros y nuevos diseños. Las actualizaciones llegan solas desde Google Play; solo mantén el juego actualizado.",
+           "intro": "Aquí solo contamos los cambios que notarás en el juego: nuevos modos y contenido, logros y nuevos diseños. Las actualizaciones llegan solas desde Google Play; basta con mantener el juego actualizado.",
            "list": "Todas las actualizaciones", "latest": "Últimas actualizaciones", "all": "Todas las novedades", "page": "Página del juego",
            "app_title": "Novedades", "feed": "Síguelas con el feed Atom", "version": "Versión",
            "types": {"launch": "Ya en Google Play", "feature": "Nueva función", "content": "Nuevo contenido", "look": "Nuevo diseño"}},
@@ -997,14 +997,14 @@ INDIR_PATH = "indir/"
 INDIR_FIRST = ["exclusive-quiz"]
 INDIR_UI = {
     "tr": {"title": "İndir: Exclusive LLM oyunları Google Play'de", "crumb": "İndir", "eyebrow": "Ücretsiz indir",
-           "h1": "Oyunlarımızı indir", "lead": "Videoda gördüğün oyun burada. Düğmeye dokun, Google Play'de aç.",
-           "description": "Exclusive Quiz, BlockFour, BlockNest ve Woodora Classic: Exclusive LLM'in Google Play'deki ücretsiz oyunları tek sayfada."},
+           "h1": "Oyunlarımızı indir", "lead": "Videoda gördüğün oyun bu sayfada. Düğmeye dokun, oyun Google Play'de açılsın.",
+           "description": "Exclusive Quiz, BlockFour, BlockNest, Woodora Classic ve ExStudio: Exclusive LLM'in Google Play'deki ücretsiz oyun ve uygulamaları tek sayfada."},
     "en": {"title": "Download: Exclusive LLM games on Google Play", "crumb": "Download", "eyebrow": "Free download",
            "h1": "Download our games", "lead": "The game from the video is right here. Tap the button to open it on Google Play.",
-           "description": "Exclusive Quiz, BlockFour, BlockNest and Woodora Classic: Exclusive LLM's free games on Google Play, on one page."},
+           "description": "Exclusive Quiz, BlockFour, BlockNest, Woodora Classic and ExStudio: Exclusive LLM's free games and apps on Google Play, on one page."},
     "es": {"title": "Descargar: juegos de Exclusive LLM en Google Play", "crumb": "Descargar", "eyebrow": "Descarga gratis",
            "h1": "Descarga nuestros juegos", "lead": "El juego del vídeo está aquí. Toca el botón para abrirlo en Google Play.",
-           "description": "Exclusive Quiz, BlockFour, BlockNest y Woodora Classic: los juegos gratis de Exclusive LLM en Google Play."},
+           "description": "Exclusive Quiz, BlockFour, BlockNest, Woodora Classic y ExStudio: los juegos y apps gratis de Exclusive LLM en Google Play."},
 }
 
 
