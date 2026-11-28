@@ -349,7 +349,24 @@ def status_html(slug: str, lang: str) -> str:
     return "".join(chips)
 
 
+# Ana sayfa H1 etiketinin platform kısmı (29.11.2026): platforms.json'dan kendiliğinden. Bir uygulama App Store'da
+# yayına girince "Google Play ve App Store'da" olur; yalnızca incelemede olan varsa "App Store'da yakında".
+HERO_PLATFORM = {
+    "tr": {"appstore": "Google Play ve App Store'da", "yakinda": "Google Play'de · App Store'da yakında", "yok": "Google Play'de"},
+    "en": {"appstore": "On Google Play & the App Store", "yakinda": "On Google Play · App Store coming soon", "yok": "On Google Play"},
+    "es": {"appstore": "En Google Play y en la App Store", "yakinda": "En Google Play · Pronto en la App Store", "yok": "En Google Play"},
+}
+
+
+def hero_platform_state() -> str:
+    states = {p["ios"] for p in PLATFORMS.values()}
+    return "appstore" if "appstore" in states else "yakinda" if "yakinda" in states else "yok"
+
+
 def apply_status(soup: BeautifulSoup, lang: str) -> None:
+    for el in soup.select("[data-heroplat]"):
+        el.string = HERO_PLATFORM[lang][hero_platform_state()]
+        del el["data-heroplat"]
     for el in soup.select("[data-status]"):
         el.clear()
         el.append(BeautifulSoup(status_html(el["data-status"], lang), "html.parser"))

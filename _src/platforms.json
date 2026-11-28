@@ -40,17 +40,20 @@
   "topple-isles": {
    "package": "com.exclusivellm.toppleisles",
    "android": "test",
-   "ios": "yok"
+   "ios": "yakinda",
+   "appstore_id": "6840413517"
   },
   "wordsky": {
    "package": "com.exclusivellm.wordsky",
    "android": "test",
-   "ios": "yok"
+   "ios": "yakinda",
+   "appstore_id": "6840421803"
   },
   "sudora": {
    "package": "com.exclusivellm.sudora",
    "android": "test",
-   "ios": "yok"
+   "ios": "yakinda",
+   "appstore_id": "6840426893"
   },
   "cooktour": {
    "package": "com.exclusivellm.dishtrotter",

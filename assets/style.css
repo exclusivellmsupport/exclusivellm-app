@@ -142,6 +142,9 @@ html, body { overflow-x: clip; }
 @keyframes ping { 70% { box-shadow: 0 0 0 9px rgba(52,211,153,0); } 100% { box-shadow: 0 0 0 0 rgba(52,211,153,0); } }
 .hero .hero-title { font-family: "Sora", "Inter", system-ui, sans-serif; letter-spacing: -0.02em; font-size: clamp(40px, 6.4vw, 80px); line-height: 1.02; margin: 22px 0 22px; font-weight: 800; }
 h1.chip { font: 500 13.5px/1.3 "Inter", system-ui, sans-serif; letter-spacing: 0; margin: 0; }
+h1.chip { flex-wrap: wrap; row-gap: 1px; border-radius: 18px; padding-right: 16px; }
+h1.chip .chip-main { flex: 1 1 0; min-width: 0; color: var(--text); font-weight: 600; }
+h1.chip .chip-plat { flex-basis: 100%; padding-left: 32px; color: var(--muted); font-size: 12.5px; font-weight: 500; }
 /* hero: JS beklemeden görünür (LCP), giriş animasyonu yalnız CSS ile */
 .hero .rv { opacity: 1; transform: none; animation: rv-in .9s var(--ease) var(--d, 0s) both; }
 @keyframes rv-in { from { opacity: 0; transform: translateY(36px); } }
