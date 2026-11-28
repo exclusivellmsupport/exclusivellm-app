@@ -327,13 +327,13 @@ def tag_play_links(soup: BeautifulSoup, page: str, lang: str) -> None:
 
 # --- Mağaza durum rozetleri (28.11.2026, kullanıcı isteği: "yakında iOS'ta, şimdi Play Store'da") -----------
 # Tek kaynak _src/platforms.json. Şablondaki ve üretilen sayfalardaki <div class="pstat" data-status="<slug>">
-# öğeleri burada doldurulur. "iOS'ta yakında" yalnızca App Store incelemesine gönderilmiş uygulamada yazar;
+# öğeleri burada doldurulur. "App Store'da yakında" (kullanıcı 28.11: "iOS yerine App Store") yalnızca App Store incelemesine gönderilmiş uygulamada yazar;
 # App Store'da yayında olmayan bir uygulamaya App Store linki verilmez (Apple logosu/rozeti çizilmez).
 PLATFORMS: dict = json.loads((SRC / "platforms.json").read_text(encoding="utf-8"))["apps"]
 STATUS_TEXT = {
-    "tr": {"play": "Google Play'de", "test": "Google Play'de yakında", "yakinda": "iOS'ta yakında", "appstore": "App Store'da"},
-    "en": {"play": "On Google Play", "test": "Coming soon to Google Play", "yakinda": "Coming soon on iOS", "appstore": "On the App Store"},
-    "es": {"play": "En Google Play", "test": "Pronto en Google Play", "yakinda": "Pronto en iOS", "appstore": "En App Store"},
+    "tr": {"play": "Google Play'de", "test": "Google Play'de yakında", "yakinda": "App Store'da yakında", "appstore": "App Store'da"},
+    "en": {"play": "On Google Play", "test": "Coming soon to Google Play", "yakinda": "Coming soon to the App Store", "appstore": "On the App Store"},
+    "es": {"play": "En Google Play", "test": "Pronto en Google Play", "yakinda": "Pronto en App Store", "appstore": "En App Store"},
 }
 APPSTORE_PREFIX = "https://apps.apple.com/app/id"
 
