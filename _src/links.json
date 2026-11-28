@@ -141,5 +141,6 @@
  "x-quiz-1128-en": {"package": "com.exclusivellm.quiz", "platform": "x", "hedef": "play", "dil": "en", "not": "X 2.9.0 B tanıtım EN ilk yanıt, 28.11.2026"},
  "x-appstore-1201": {"package": null, "platform": "x", "hedef": "site", "dil": "tr", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) kaydırmalı görsel paylaşımı, 01.12.2026"},
  "x-appstore-1201-en": {"package": null, "platform": "x", "hedef": "site", "dil": "en", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) kaydırmalı görsel paylaşımı, 01.12.2026"},
- "ig-appstore-1201": {"package": null, "platform": "instagram", "hedef": "site", "dil": "tr", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) kaydırmalı görsel paylaşımı, 01.12.2026"}
+ "ig-appstore-1201": {"package": null, "platform": "instagram", "hedef": "site", "dil": "tr", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) kaydırmalı görsel paylaşımı, 01.12.2026"},
+ "fb-appstore-1130": {"package": null, "platform": "facebook", "hedef": "site", "dil": "tr", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) Facebook kaydırmalı gönderisi ilk yorum, 30.11.2026"}
 }
