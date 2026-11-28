@@ -134,5 +134,9 @@
  "x-blocknest-1129-en": {"package": "com.exclusivellm.blocknest", "platform": "x", "hedef": "play", "dil": "en", "not": "BlockNest durum videosu (Google Play'de ücretsiz · iOS'ta yakında), 29.11.2026"},
  "x-cooktour-1130-en": {"package": "com.exclusivellm.dishtrotter", "platform": "x", "hedef": "site", "dil": "en", "not": "CookTour Yakında: Android ve iOS teaser'ı, 30.11.2026"},
  "ig-blocknest-1129": {"package": "com.exclusivellm.blocknest", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "BlockNest durum videosu (Google Play'de ücretsiz · iOS'ta yakında), 29.11.2026"},
- "ig-cooktour-1130": {"package": "com.exclusivellm.dishtrotter", "platform": "instagram", "hedef": "site", "dil": "tr", "not": "CookTour Yakında: Android ve iOS teaser'ı, 30.11.2026"}
+ "ig-cooktour-1130": {"package": "com.exclusivellm.dishtrotter", "platform": "instagram", "hedef": "site", "dil": "tr", "not": "CookTour Yakında: Android ve iOS teaser'ı, 30.11.2026"},
+ "yt-quiz-1128": {"package": "com.exclusivellm.quiz", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "YouTube 2.9.0 B tanıtım TR uzun video (durum kartlı) açıklama + sabit yorum, 28.11.2026"},
+ "yt-quiz-1128-en": {"package": "com.exclusivellm.quiz", "platform": "youtube", "hedef": "play", "dil": "en", "not": "YouTube 2.9.0 B tanıtım EN uzun video (durum kartlı), 28.11.2026"},
+ "x-quiz-1128": {"package": "com.exclusivellm.quiz", "platform": "x", "hedef": "play", "dil": "tr", "not": "X 2.9.0 B tanıtım TR ilk yanıt, 28.11.2026"},
+ "x-quiz-1128-en": {"package": "com.exclusivellm.quiz", "platform": "x", "hedef": "play", "dil": "en", "not": "X 2.9.0 B tanıtım EN ilk yanıt, 28.11.2026"}
 }
