@@ -329,13 +329,39 @@ def tag_play_links(soup: BeautifulSoup, page: str, lang: str) -> None:
 # Tek kaynak _src/platforms.json. Şablondaki ve üretilen sayfalardaki <div class="pstat" data-status="<slug>">
 # öğeleri burada doldurulur. "App Store'da yakında" (kullanıcı 28.11: "iOS yerine App Store") yalnızca App Store incelemesine gönderilmiş uygulamada yazar;
 # App Store'da yayında olmayan bir uygulamaya App Store linki verilmez (Apple logosu/rozeti çizilmez).
-PLATFORMS: dict = json.loads((SRC / "platforms.json").read_text(encoding="utf-8"))["apps"]
+_PLATFORMS_JSON: dict = json.loads((SRC / "platforms.json").read_text(encoding="utf-8"))
+PLATFORMS: dict = _PLATFORMS_JSON["apps"]
+# App Store Connect > Analytics > kampanya linki üreticisindeki "pt" (sağlayıcı belirteci). Varsa /go/ linklerinin
+# App Store hedefine pt + ct=<kod> eklenir ve App Store Connect "Kampanyalar" raporu paylaşım başına indirme gösterir.
+APPLE_PT: str = str(_PLATFORMS_JSON.get("apple_provider_token", "")).strip()
 STATUS_TEXT = {
     "tr": {"play": "Google Play'de", "test": "Google Play'de yakında", "yakinda": "App Store'da yakında", "appstore": "App Store'da"},
     "en": {"play": "On Google Play", "test": "Coming soon to Google Play", "yakinda": "Coming soon to the App Store", "appstore": "On the App Store"},
     "es": {"play": "En Google Play", "test": "Pronto en Google Play", "yakinda": "Pronto en App Store", "appstore": "En App Store"},
 }
 APPSTORE_PREFIX = "https://apps.apple.com/app/id"
+
+
+def appstore_url(pkg: str | None, code: str = "") -> str:
+    """Uygulama App Store'da yayındaysa (platforms.json ios=appstore) App Store adresi, değilse boş.
+    code verilirse ve APPLE_PT varsa Apple kampanya linki (ct ≤ 40 karakter)."""
+    st = next((s for s in PLATFORMS.values() if s.get("package") == pkg), None)
+    if not st or st.get("ios") != "appstore":
+        return ""
+    url = APPSTORE_PREFIX + str(st["appstore_id"])
+    if code and APPLE_PT:
+        url += f"?pt={APPLE_PT}&ct={code[:40]}&mt=8"
+    return url
+
+
+def smart_app_banner(soup: BeautifulSoup, pkg: str) -> None:
+    """Safari'nin üstteki "App Store'da aç / İndir" şeridi (Smart App Banner). Yalnızca App Store'da yayındaki
+    uygulamanın sayfasına konur; Android ve masaüstünde görünmez."""
+    url = appstore_url(pkg)
+    if url:
+        m = soup.new_tag("meta", attrs={"name": "apple-itunes-app", "content": "app-id=" + url[len(APPSTORE_PREFIX):]})
+        soup.head.append(m)
+        soup.head.append("\n")
 
 
 def status_html(slug: str, lang: str) -> str:
@@ -1072,6 +1098,10 @@ GO_PLATFORMS = {"youtube", "x", "instagram", "tiktok", "facebook", "deneme", "ap
 # değişmez; üretime geçince hedef kendiliğinden Play olur (yalnızca siteyi yeniden üretmek yeter).
 GO_TEXT = {"tr": ("Google Play açılıyor…", "Site açılıyor…", "Açılmazsa dokun"),
            "en": ("Opening Google Play…", "Opening the site…", "Tap if nothing happens")}
+# Cihaza göre hedef (29.11.2026, kullanıcı onayı "Evet, hazırla"): hedefi play/otomatik olan bir kod iPhone/iPad'den
+# açılınca, uygulama App Store'da yayındaysa (platforms.json ios=appstore) App Store'a gider. Yayında değilse
+# davranış aynen kalır. Durumu günlük görev site-play-durum-takibi değiştirir; site yeniden üretilince kendiliğinden açılır.
+GO_TEXT_IOS = {"tr": "App Store açılıyor…", "en": "Opening the App Store…"}
 
 
 def go_targets(apps: list[dict]) -> tuple[dict[str, dict], list[str]]:
@@ -1091,6 +1121,7 @@ def go_targets(apps: list[dict]) -> tuple[dict[str, dict], list[str]]:
             errors.append(f"links.json '{code}': platform/hedef/dil geçersiz")
             continue
         app = by_pkg.get(pkg)
+        ios_target = appstore_url(pkg, code) if hedef in ("play", "otomatik") else ""
         if hedef == "otomatik":
             hedef = "play" if app else "site"
         if hedef == "indir":  # profil linki (27.11.2026): /indir/ sayfası, uygulama yok
@@ -1110,7 +1141,13 @@ def go_targets(apps: list[dict]) -> tuple[dict[str, dict], list[str]]:
         title = app["name"] if app else "Exclusive LLM"
         image = f"{DOMAIN}/img/{feature_for(app['feature'], lang)}" if app else f"{DOMAIN}/img/blockfour-feature.jpg"
         desc = app[lang]["description"] if app and lang in app else ""
-        out[code] = {"target": target, "lang": lang, "hedef": hedef, "title": title, "image": image, "desc": desc}
+        if plat == "app" and code.endswith(("-ios", "-ios-en")) and not ios_target:
+            # iOS sürümündeki "Arkadaşına gönder" kodu, uygulama henüz App Store'da değilken iPhone'da Play'e
+            # gitmesin: iPhone/iPad'de site sayfası açılır (Android'de hedef aynen kalır)
+            st_slug = next((s for s, v in PLATFORMS.items() if v.get("package") == pkg), "")
+            ios_target = DOMAIN + ("/" if lang == "tr" else f"/{lang}/") + (st_slug + "/" if st_slug else "")
+        out[code] = {"target": target, "lang": lang, "hedef": hedef, "title": title, "image": image, "desc": desc,
+                     "ios": ios_target}
     return out, errors
 
 
@@ -1120,6 +1157,15 @@ def write_go_pages(targets: dict[str, dict]) -> None:
         js = json.dumps(t["target"])
         msg_play, msg_site, tap = GO_TEXT[t["lang"]]
         msg = msg_play if t["hedef"] == "play" else msg_site
+        # iPhone/iPad + App Store'da yayında: hedef, yazı ve bağlantı App Store'a çevrilir (meta refresh de kaldırılır)
+        ios_js = ""
+        if t.get("ios"):
+            ios_js = (f'var I={json.dumps(t["ios"])},n=navigator;if(/iPhone|iPad|iPod/.test(n.userAgent)||'
+                      f'(n.platform==="MacIntel"&&n.maxTouchPoints>1)){{u=I;'
+                      f'var r=document.querySelector("meta[http-equiv=refresh]");if(r)r.remove();'
+                      f'document.querySelector("main p").textContent='
+                      f'{json.dumps(GO_TEXT_IOS[t["lang"]] if t["ios"].startswith(APPSTORE_PREFIX) else msg_site)};'
+                      f'document.querySelector("main a").href=I}}')
         page = f"""<!doctype html>
 <html lang="{t['lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -1137,7 +1183,7 @@ a{{color:#7cc4ff}}</style></head>
 <body><main><p>{msg}</p><a href="{url}">{tap}</a></main>
 <script>(function(){{var u={js},d=0,g=function(){{if(!d){{d=1;location.replace(u)}}}},X=XMLHttpRequest.prototype,o=X.open;
 X.open=function(m,a){{if(String(a).indexOf("/cdn-cgi/rum")>-1)this.addEventListener("loadend",function(){{setTimeout(g,50)}});return o.apply(this,arguments)}};
-setTimeout(g,2500)}})();</script>
+{ios_js}setTimeout(g,2500)}})();</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{json.dumps({"token": CF_TOKEN})}'></script>
 </body></html>
 """
@@ -1187,6 +1233,7 @@ def build() -> list[str]:
             soup.select_one("#play-slot").insert(0, btn)
             del soup.select_one("#play-slot")["id"]
             set_head(soup, lang, app["slug"] + "/", app[lang]["title"], app[lang]["description"], app["feature"], game_ld(app, lang))
+            smart_app_banner(soup, app["package"])
             tag_play_links(soup, app["slug"], lang)
             gb = soup.select_one("a.getbar-btn")
             if gb:
