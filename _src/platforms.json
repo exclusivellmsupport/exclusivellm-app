@@ -1,0 +1,16 @@
+{
+ "_aciklama": "Uygulamaların mağaza durumu (28.11.2026, kullanıcı isteği: 'yakında iOS'ta, şimdi Play Store'da'). build.py her sayfadaki data-status=\"<slug>\" yerine bu dosyadan durum rozetleri koyar (ana sayfa kartları, Yolda kartları, uygulama sayfası, /indir/). android: play = Play'de üretimde (herkese açık) | test = kapalı testte ('Google Play'de yakında'). ios: yok = rozet yok | yakinda = App Store'a gönderildi/TestFlight'ta ('iOS'ta yakında') | appstore = App Store'da yayında (appstore_id zorunlu, rozet App Store sayfasına bağlanır). 'yakinda' yalnızca App Store incelemesine gönderilmiş uygulamaya yazılır; yalnızca hazırlığı yapılmış (gönderilmemiş) uygulamaya yazılmaz. Durumu günlük görev site-play-durum-takibi günceller.",
+ "apps": {
+  "block-four": {"android": "play", "ios": "yok"},
+  "blocknest": {"android": "play", "ios": "yakinda", "appstore_id": "6839618683"},
+  "woodora-classic": {"android": "play", "ios": "yok"},
+  "exclusive-quiz": {"android": "play", "ios": "yok"},
+  "exstudio": {"android": "play", "ios": "yok"},
+  "legion-charge": {"android": "test", "ios": "yok"},
+  "neon-eco-grid": {"android": "test", "ios": "yok"},
+  "topple-isles": {"android": "test", "ios": "yok"},
+  "wordsky": {"android": "test", "ios": "yok"},
+  "sudora": {"android": "test", "ios": "yok"},
+  "cooktour": {"android": "test", "ios": "yakinda", "appstore_id": "6840401586"}
+ }
+}

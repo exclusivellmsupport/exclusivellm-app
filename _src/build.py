@@ -325,6 +325,57 @@ def tag_play_links(soup: BeautifulSoup, page: str, lang: str) -> None:
         a["data-page"] = page
 
 
+# --- Mağaza durum rozetleri (28.11.2026, kullanıcı isteği: "yakında iOS'ta, şimdi Play Store'da") -----------
+# Tek kaynak _src/platforms.json. Şablondaki ve üretilen sayfalardaki <div class="pstat" data-status="<slug>">
+# öğeleri burada doldurulur. "iOS'ta yakında" yalnızca App Store incelemesine gönderilmiş uygulamada yazar;
+# App Store'da yayında olmayan bir uygulamaya App Store linki verilmez (Apple logosu/rozeti çizilmez).
+PLATFORMS: dict = json.loads((SRC / "platforms.json").read_text(encoding="utf-8"))["apps"]
+STATUS_TEXT = {
+    "tr": {"play": "Google Play'de", "test": "Google Play'de yakında", "yakinda": "iOS'ta yakında", "appstore": "App Store'da"},
+    "en": {"play": "On Google Play", "test": "Coming soon to Google Play", "yakinda": "Coming soon on iOS", "appstore": "On the App Store"},
+    "es": {"play": "En Google Play", "test": "Pronto en Google Play", "yakinda": "Pronto en iOS", "appstore": "En App Store"},
+}
+APPSTORE_PREFIX = "https://apps.apple.com/app/id"
+
+
+def status_html(slug: str, lang: str) -> str:
+    st, tx = PLATFORMS[slug], STATUS_TEXT[lang]
+    chips = [f'<span class="pchip {"on" if st["android"] == "play" else "soon"}"><i aria-hidden="true"></i>{esc(tx[st["android"]])}</span>']
+    if st["ios"] == "yakinda":
+        chips.append(f'<span class="pchip soon"><i aria-hidden="true"></i>{esc(tx["yakinda"])}</span>')
+    elif st["ios"] == "appstore":
+        chips.append(f'<a class="pchip on" href="{APPSTORE_PREFIX}{st["appstore_id"]}" target="_blank" rel="noopener">'
+                     f'<i aria-hidden="true"></i>{esc(tx["appstore"])}</a>')
+    return "".join(chips)
+
+
+def apply_status(soup: BeautifulSoup, lang: str) -> None:
+    for el in soup.select("[data-status]"):
+        el.clear()
+        el.append(BeautifulSoup(status_html(el["data-status"], lang), "html.parser"))
+        el["aria-label"] = {"tr": "Mağaza durumu", "en": "Store status", "es": "Estado en tiendas"}[lang]
+        del el["data-status"]
+
+
+def check_platforms(apps: list[dict]) -> list[str]:
+    errors = []
+    tpl = (SRC / "index.html").read_text(encoding="utf-8")
+    for slug in re.findall(r'data-status="([^"]+)"', tpl):
+        if slug not in PLATFORMS:
+            errors.append(f"platforms.json: şablondaki '{slug}' kaydı yok")
+    prod = {a["slug"] for a in apps}
+    for slug, st in PLATFORMS.items():
+        if st.get("android") not in ("play", "test") or st.get("ios") not in ("yok", "yakinda", "appstore"):
+            errors.append(f"platforms.json '{slug}': android play|test, ios yok|yakinda|appstore olmalı")
+        if st.get("ios") == "appstore" and not str(st.get("appstore_id", "")).isdigit():
+            errors.append(f"platforms.json '{slug}': ios=appstore için appstore_id gerekli")
+        if (slug in prod) != (st.get("android") == "play"):
+            errors.append(f"platforms.json '{slug}': android durumu apps.json ile uyuşmuyor (apps.json = Play'de üretimde)")
+    for slug in prod - PLATFORMS.keys():
+        errors.append(f"platforms.json: '{slug}' kaydı yok")
+    return errors
+
+
 CF_TOKEN = "077ef39b685d4709a8f59845f57dfc06"  # Cloudflare Web Analytics (çerezsiz), hesap: dash.cloudflare.com
 
 
@@ -336,6 +387,7 @@ def add_beacon(soup: BeautifulSoup) -> None:
 
 
 def write(path: Path, soup: BeautifulSoup) -> None:
+    apply_status(soup, soup.html.get("lang", "tr"))
     if CF_TOKEN and not soup.select_one("script[data-cf-beacon]"):
         add_beacon(soup)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -453,6 +505,7 @@ def game_main(app: dict, lang: str, apps: list[dict], has_guide: bool = False, u
           <div class="head-row"><img src="/img/{app["icon"]}" alt="{name}" width="84" height="84"><div><h1>{name}<span class="h1-sub">{esc(h1_sub(app, lang))}</span></h1><div class="tags">{tags}</div></div></div>
           <p class="lead">{esc(t["tagline"])}</p>
           <p class="intro">{esc(t["intro"])}</p>
+          <div class="pstat" data-status="{app["slug"]}"></div>
           <div class="cta-row" id="play-slot">{guide_link}{qr}</div>
         </div>
         <div class="gp-media"><img src="/img/{app["feature"]}" alt="{name}" width="1024" height="500" fetchpriority="high"></div>
@@ -568,6 +621,7 @@ def app_cards(apps: list[dict], lang: str, play_html: dict[str, str]) -> str:
         cards.append(
             f'<div class="card-game"><a class="other" href="{base}{a["slug"]}/"><img src="/img/{a["icon"]}" alt="" width="56" height="56" loading="lazy">'
             f'<span><b>{esc(a["name"])}</b><small>{esc(a[lang]["tagline"])}</small></span></a>'
+            f'<div class="pstat" data-status="{a["slug"]}"></div>'
             f'<div class="cta-row">{play_html[a["package"]]}'
             + (f'<a class="more" href="{base}{a["slug"]}/guide/">{esc(pu["guide"])} <span aria-hidden="true">→</span></a>' if a["slug"] in GUIDE_APPS else "")
             + '</div></div>')
@@ -1069,7 +1123,7 @@ def build() -> list[str]:
     GUIDE_APPS.update(g["app"] for g in pages["guides"] if g["path"] == g["app"] + "/guide/")
     go, go_errors = go_targets(apps)
     updates, upd_errors = load_updates(apps)
-    errors = check_features() + check_names(apps) + go_errors + upd_errors
+    errors = check_features() + check_names(apps) + go_errors + upd_errors + check_platforms(apps)
     if errors:
         raise SystemExit("SİTE ÜRETİLMEDİ — düzeltilmesi gerekenler:\n  - " + "\n  - ".join(errors))
     # Bir dilin metni yoksa İngilizcesi kullanılır (yeni oyun eklerken "es" bloğunu unutma)
