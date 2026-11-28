@@ -1,16 +1,62 @@
 {
- "_aciklama": "Uygulamaların mağaza durumu (28.11.2026, kullanıcı isteği: 'yakında iOS'ta, şimdi Play Store'da'). build.py her sayfadaki data-status=\"<slug>\" yerine bu dosyadan durum rozetleri koyar (ana sayfa kartları, Yolda kartları, uygulama sayfası, /indir/). android: play = Play'de üretimde (herkese açık) | test = kapalı testte ('Google Play'de yakında'). ios: yok = rozet yok | yakinda = App Store'a gönderildi/TestFlight'ta ('iOS'ta yakında') | appstore = App Store'da yayında (appstore_id zorunlu, rozet App Store sayfasına bağlanır). 'yakinda' yalnızca App Store incelemesine gönderilmiş uygulamaya yazılır; yalnızca hazırlığı yapılmış (gönderilmemiş) uygulamaya yazılmaz. Durumu günlük görev site-play-durum-takibi günceller.",
+ "_aciklama": "Uygulamaların mağaza durumu (28.11.2026, kullanıcı isteği: 'yakında iOS'ta, şimdi Play Store'da'). build.py her sayfadaki data-status=\"<slug>\" yerine bu dosyadan durum rozetleri koyar (ana sayfa kartları, Yolda kartları, uygulama sayfası, /indir/). android: play = Play'de üretimde (herkese açık) | test = kapalı testte ('Google Play'de yakında'). ios: yok = rozet yok | yakinda = App Store'a gönderildi/TestFlight'ta ('iOS'ta yakında') | appstore = App Store'da yayında (appstore_id zorunlu, rozet App Store sayfasına bağlanır). 'yakinda' yalnızca App Store incelemesine gönderilmiş uygulamaya yazılır; yalnızca hazırlığı yapılmış (gönderilmemiş) uygulamaya yazılmaz. Durumu günlük görev site-play-durum-takibi günceller. package = Play paket adı; iOS paket kimliği (bundle) farklıysa 'bundle' alanı eklenir. Denetim: python _studio/lib/magaza_durumu.py (PowerShell'den).",
  "apps": {
-  "block-four": {"android": "play", "ios": "yok"},
-  "blocknest": {"android": "play", "ios": "yakinda", "appstore_id": "6839618683"},
-  "woodora-classic": {"android": "play", "ios": "yok"},
-  "exclusive-quiz": {"android": "play", "ios": "yok"},
-  "exstudio": {"android": "play", "ios": "yok"},
-  "legion-charge": {"android": "test", "ios": "yok"},
-  "neon-eco-grid": {"android": "test", "ios": "yok"},
-  "topple-isles": {"android": "test", "ios": "yok"},
-  "wordsky": {"android": "test", "ios": "yok"},
-  "sudora": {"android": "test", "ios": "yok"},
-  "cooktour": {"android": "test", "ios": "yakinda", "appstore_id": "6840401586"}
+  "block-four": {
+   "package": "com.firat.blokrota",
+   "android": "play",
+   "ios": "yok"
+  },
+  "blocknest": {
+   "package": "com.exclusivellm.blocknest",
+   "android": "play",
+   "ios": "yakinda",
+   "appstore_id": "6839618683"
+  },
+  "woodora-classic": {
+   "package": "com.exclusivellm.woodoraclassic",
+   "android": "play",
+   "ios": "yok"
+  },
+  "exclusive-quiz": {
+   "package": "com.exclusivellm.quiz",
+   "android": "play",
+   "ios": "yok"
+  },
+  "exstudio": {
+   "package": "com.exclusivellm.mediastudio",
+   "android": "play",
+   "ios": "yok"
+  },
+  "legion-charge": {
+   "package": "com.exclusivellm.legioncharge",
+   "android": "test",
+   "ios": "yok"
+  },
+  "neon-eco-grid": {
+   "package": "com.exclusivellm.neonecogrid",
+   "android": "test",
+   "ios": "yok"
+  },
+  "topple-isles": {
+   "package": "com.exclusivellm.toppleisles",
+   "android": "test",
+   "ios": "yok"
+  },
+  "wordsky": {
+   "package": "com.exclusivellm.wordsky",
+   "android": "test",
+   "ios": "yok"
+  },
+  "sudora": {
+   "package": "com.exclusivellm.sudora",
+   "android": "test",
+   "ios": "yok"
+  },
+  "cooktour": {
+   "package": "com.exclusivellm.dishtrotter",
+   "android": "test",
+   "ios": "yakinda",
+   "appstore_id": "6840401586"
+  }
  }
 }
