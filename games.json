@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "site": "https://exclusivellm.app/",
  "games": [
   {
@@ -110,7 +110,7 @@
    "tagline": {
     "tr": "Video, ses ve fotoğraf tek uygulamada.",
     "en": "Video, audio and photo in one app.",
-    "es": "Vídeo, audio y foto en una sola app."
+    "es": "Video, audio y foto en una sola app."
    },
    "page": {
     "tr": "https://exclusivellm.app/exstudio/",

@@ -1084,19 +1084,19 @@
       ]
     },
     "es": {
-      "title": "ExStudio: editor de vídeo, cambiador de voz y fotos",
-      "description": "Editor de vídeo, cambiador de voz, karaoke y eliminador de fondos de fotos en una sola app. Sin cuenta, sin marca de agua y tus archivos se quedan en tu teléfono. Gratis en Google Play.",
-      "h1_sub": "Editor de vídeo, audio y fotos",
-      "tagline": "Vídeo, audio y foto en una sola app.",
-      "intro": "ExStudio es un estudio multimedia para editar tus vídeos, audios y fotos en un solo lugar. Une clips, cambia tu voz, haz karaoke con canciones y quita el fondo de tus fotos. Todo se procesa en tu teléfono: tus archivos nunca se suben, no necesitas cuenta y lo que guardas no lleva marca de agua.",
+      "title": "ExStudio: editor de video, cambiador de voz y fotos",
+      "description": "Editor de video, cambiador de voz, karaoke y eliminador de fondos de fotos en una sola app. Sin cuenta, sin marca de agua y tus archivos se quedan en tu teléfono. Gratis en Google Play.",
+      "h1_sub": "Editor de video, audio y fotos",
+      "tagline": "Video, audio y foto en una sola app.",
+      "intro": "ExStudio es un estudio multimedia para editar tus videos, audios y fotos en un solo lugar. Une clips, cambia tu voz, haz karaoke con canciones y quita el fondo de tus fotos. Todo se procesa en tu teléfono: tus archivos nunca se suben, no necesitas cuenta y lo que guardas no lleva marca de agua.",
       "tags": [
-        "Editor de vídeo",
+        "Editor de video",
         "Cambiador de voz",
         "Editor de fotos"
       ],
       "sections": [
         {
-          "h": "Editor de vídeo",
+          "h": "Editor de video",
           "items": [
             "Une clips y fotos, acórtalos, divídelos, duplícalos y reordénalos.",
             "Velocidad de 0,25x a 4x; el sonido mantiene su tono natural.",
@@ -1131,7 +1131,7 @@
         "Todo se procesa en tu teléfono, tus archivos nunca se suben",
         "Sin cuenta y sin marca de agua al guardar",
         "Grabadora de voz, cortador de audio y creador de tonos de llamada",
-        "Vídeo a audio, vídeo a GIF y compresión de vídeo",
+        "Video a audio, video a GIF y compresión de video",
         "Detección de BPM y tonalidad, normalización de volumen",
         "Envía archivos a ExStudio directamente desde otras apps con «Compartir»",
         "Español, inglés, turco y árabe"
@@ -1139,14 +1139,14 @@
       "faq": [
         {
           "q": "¿ExStudio es gratis?",
-          "a": "Sí, se descarga gratis en Google Play. Editar es siempre ilimitado. Tus primeros guardados de cada día no necesitan anuncio; después, basta con ver un breve anuncio en vídeo para guardar."
+          "a": "Sí, se descarga gratis en Google Play. Editar es siempre ilimitado. Tus primeros guardados de cada día no necesitan anuncio; después, basta con ver un breve anuncio en video para guardar."
         },
         {
           "q": "¿Se suben mis archivos a un servidor?",
           "a": "No. Todo se procesa en tu teléfono; tus archivos nunca se suben y no necesitas cuenta."
         },
         {
-          "q": "¿Mis vídeos llevan marca de agua?",
+          "q": "¿Mis videos llevan marca de agua?",
           "a": "No, lo que guardas con ExStudio no lleva marca de agua."
         },
         {

@@ -133,8 +133,8 @@ HOME = {
         "description": "Free puzzle and brain games for Android: BlockFour, BlockNest, Woodora Classic and Exclusive Quiz, plus ExStudio for video, audio and photo. Measured ads, clean design.",
     },
     "es": {
-        "title": "Exclusive LLM: juegos de puzles gratis para Android",
-        "description": "Juegos de puzles y de lógica gratis para Android: BlockFour, BlockNest, Woodora Classic y Exclusive Quiz, y ExStudio para vídeo, audio y fotos.",
+        "title": "Exclusive LLM: juegos de puzzles gratis para Android",
+        "description": "Juegos de puzzles y de lógica gratis para Android: BlockFour, BlockNest, Woodora Classic y Exclusive Quiz, y ExStudio para video, audio y fotos.",
     },
 }
 UI = {
@@ -1003,7 +1003,7 @@ INDIR_UI = {
            "h1": "Download our games", "lead": "The game from the video is right here. Tap the button to open it on Google Play.",
            "description": "Exclusive Quiz, BlockFour, BlockNest, Woodora Classic and ExStudio: Exclusive LLM's free games and apps on Google Play, on one page."},
     "es": {"title": "Descargar: juegos de Exclusive LLM en Google Play", "crumb": "Descargar", "eyebrow": "Descarga gratis",
-           "h1": "Descarga nuestros juegos", "lead": "El juego del vídeo está aquí. Toca el botón para abrirlo en Google Play.",
+           "h1": "Descarga nuestros juegos", "lead": "El juego del video está aquí. Toca el botón para abrirlo en Google Play.",
            "description": "Exclusive Quiz, BlockFour, BlockNest, Woodora Classic y ExStudio: los juegos y apps gratis de Exclusive LLM en Google Play."},
 }
 
