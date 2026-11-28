@@ -381,7 +381,7 @@
     "crumb": "İpuçları",
     "eyebrow": "BlockNest rehberi",
     "h1": "BlockNest ipuçları: daha yüksek skor için rehber",
-    "lead": "Geniş 10×10 tahtayı açık tut, komboyu canlı tut.",
+    "lead": "Geniş 10×10 tahtayı açık tut, komboyu hiç söndürme.",
     "intro": "BlockNest'te puanın büyük kısmı tek tek çizgilerden değil, art arda gelen temizlemelerden ve aynı hamlede birden fazla çizgi kapatmaktan gelir. Bu rehberde tahtayı nasıl düzenli tutacağını, kombo çarpanını nasıl x5'e kadar taşıyacağını ve oyunu erken bitiren hatalardan nasıl kaçınacağını anlatıyoruz.",
     "sections": [
      {
@@ -390,7 +390,7 @@
        "Parçaları önce kenarlara ve köşelere yerleştir; ortayı büyük parçalar için boş bırak.",
        "Tek hücrelik boşluklar bırakma: onları ancak 1×1 parça doldurabilir.",
        "Tahtada her zaman en az bir 3×3 alan açık kalsın; büyük kare geldiğinde sıkışmazsın.",
-       "Uzun çubuklar (1×5) için bir satır ya da sütunu ayrık tut."
+       "Uzun çubuklar (1×5) için bir satırı ya da sütunu boş bırak."
       ]
      },
      {
@@ -406,17 +406,17 @@
       "h": "Sık yapılan hatalar",
       "items": [
        "Tahtanın ortasını erkenden doldurmak.",
-       "Sadece elindeki parçaya bakıp diğer iki parçayı unutmak.",
+       "Yalnızca elindeki parçaya bakıp diğer ikisini unutmak.",
        "Kombo uğruna tahtayı fazla doldurmak; sıkıştığında kombo da biter.",
        "Acele etmek: BlockNest'te süre yok, her hamleyi düşünebilirsin."
       ]
      },
      {
-      "h": "Ekstra imkânlar",
+      "h": "Ek yardımlar",
       "items": [
        "Yanlış bir hamleyi isteğe bağlı bir reklamla geri alabilirsin.",
        "Oyun bittiğinde isteğe bağlı bir reklamla devam etme şansın olabilir.",
-       "18 başarım rozeti, oyun tarzını geliştirmen için küçük hedefler sunar.",
+       "18 başarım rozeti, oyununu geliştirmen için küçük hedefler sunar.",
        "Dört ahşap tema arasından gözünü en az yoranı seç."
       ]
      }
@@ -428,8 +428,8 @@
     "crumb": "Tips",
     "eyebrow": "BlockNest guide",
     "h1": "BlockNest tips: a guide to higher scores",
-    "lead": "Keep the roomy 10×10 board open and keep your combo alive.",
-    "intro": "In BlockNest most of your score comes not from single lines but from back-to-back clears and from clearing several lines in one move. This guide shows how to keep the board tidy, how to carry the combo multiplier up to x5 and how to avoid the mistakes that end a game early.",
+    "lead": "Keep the roomy 10×10 board open and your combo alive.",
+    "intro": "In BlockNest, most of your score comes from back-to-back clears and from clearing several lines in one move, not from single lines. This guide shows how to keep the board tidy, how to carry the combo multiplier up to x5 and how to avoid the mistakes that end a game early.",
     "sections": [
      {
       "h": "Keep the board open",
@@ -454,7 +454,7 @@
       "items": [
        "Filling the middle of the board too early.",
        "Looking only at the piece in hand and forgetting the other two.",
-       "Overfilling the board for a combo; once you are stuck, the combo ends too.",
+       "Overfilling the board to chase a combo; once you are stuck, the combo ends too.",
        "Rushing: BlockNest has no timer, so think every move through."
       ]
      },
@@ -464,7 +464,7 @@
        "Undo a wrong move with an optional ad.",
        "When a game ends, you may get the chance to continue with an optional ad.",
        "18 achievement badges give you small goals to sharpen your play.",
-       "Choose the wood theme from the four that is easiest on your eyes."
+       "Pick whichever of the four wood themes is easiest on your eyes."
       ]
      }
     ]
@@ -476,7 +476,7 @@
     "eyebrow": "Guía de BlockNest",
     "h1": "Consejos de BlockNest: guía para conseguir más puntos",
     "lead": "Mantén abierto el amplio tablero de 10×10 y no dejes que se corte tu combo.",
-    "intro": "En BlockNest, la mayor parte de tus puntos no viene de líneas sueltas, sino de eliminar líneas en jugadas seguidas y de eliminar varias líneas en una sola jugada. Esta guía te muestra cómo mantener el tablero ordenado, cómo llevar el multiplicador de combo hasta ×5 y cómo evitar los errores que terminan una partida antes de tiempo.",
+    "intro": "En BlockNest, la mayor parte de tus puntos no viene de líneas sueltas, sino de encadenar eliminaciones jugada tras jugada y de eliminar varias líneas en una sola jugada. Esta guía te muestra cómo mantener el tablero ordenado, cómo llevar el multiplicador de combo hasta ×5 y cómo evitar los errores que terminan una partida antes de tiempo.",
     "sections": [
      {
       "h": "Mantén el tablero abierto",
@@ -501,7 +501,7 @@
       "items": [
        "Llenar el centro del tablero demasiado pronto.",
        "Mirar solo la pieza que tienes en la mano y olvidarte de las otras dos.",
-       "Llenar demasiado el tablero por un combo; si te quedas atascado, el combo también termina.",
+       "Llenar demasiado el tablero por alargar un combo; si te quedas atascado, el combo también termina.",
        "Tener prisa: BlockNest no tiene reloj, así que piensa bien cada jugada."
       ]
      },
@@ -526,7 +526,7 @@
     "crumb": "İpuçları",
     "eyebrow": "Woodora Classic rehberi",
     "h1": "Woodora Classic ipuçları: 8×8 tahtada strateji",
-    "lead": "Bloklar dönmez; o yüzden kazanan, önceden planlayan olur.",
+    "lead": "Bloklar dönmez; bu yüzden kazanan, önceden plan yapan olur.",
     "intro": "Woodora Classic'te bloklar döndürülemez ve 8×8 tahta hızla dolabilir. İyi bir skorun anahtarı, üç bloğu birlikte düşünmek ve tahtada her şekle yer bırakmaktır. Puanlama da bunu ödüllendirir: kare başına 10, sıra başına 100 puan alırsın; birden fazla sıra ve ardışık temizlemeler ek puan getirir.",
     "sections": [
      {
@@ -542,7 +542,7 @@
       "h": "Önizlemeyi kullan",
       "items": [
        "Bloğu bırakmadan önce oyun kaç sıranın temizleneceğini gösterir; bunu en iyi yeri bulmak için kullan.",
-       "Aynı hamlede iki sıra temizleyebiliyorsan genellikle tek sıradan daha iyidir.",
+       "Aynı hamlede iki sıra temizlemek, çoğu zaman tek sıra temizlemekten daha iyidir.",
        "Ardışık temizlemeler seri bonusu getirir; her elde en az bir sıra kapatmayı hedefle.",
        "Dokunarak yerleştirme modu, hassas yerleşimlerde sürüklemekten daha rahat olabilir."
       ]
@@ -550,10 +550,10 @@
      {
       "h": "Tahtayı temiz tut",
       "items": [
-       "Satırları tamamen doldurmaya odaklan; yarım kalmış çok satır tahtayı kilitler.",
+       "Satırları tamamen doldurmaya odaklan; yarım kalmış satırlar çoğaldıkça tahta kilitlenir.",
        "Tek hücrelik boşluklar bırakma.",
        "Tahtanın ortasında geniş bir alan açık tut; 3×3 kare geldiğinde çok işine yarar.",
-       "Oyun bitmeden önce isteğe bağlı bir reklamla her oyunda bir kez son hamleni geri alabilirsin."
+       "Her oyunda bir kez, oyun bitmeden önce isteğe bağlı bir reklamla son hamleni geri alabilirsin."
       ]
      }
     ]
@@ -581,7 +581,7 @@
       "items": [
        "Before you drop a block, the game shows how many lines will clear; use it to find the best spot.",
        "Clearing two lines in one move is usually better than one.",
-       "Consecutive clears earn streak bonuses; aim to clear at least one line every set.",
+       "Consecutive clears earn streak bonuses; aim to clear at least one line with every set.",
        "Tap-to-place can be easier than dragging for precise placements."
       ]
      },
@@ -603,7 +603,7 @@
     "eyebrow": "Guía de Woodora Classic",
     "h1": "Consejos de Woodora Classic: estrategia en un tablero de 8×8",
     "lead": "Los bloques no se pueden girar, así que gana quien planifica con antelación.",
-    "intro": "En Woodora Classic los bloques no se pueden girar y el tablero de 8×8 se llena rápido. La clave para una buena puntuación es pensar en los tres bloques a la vez y dejar espacio para cada forma. La puntuación también lo premia: 10 puntos por casilla y 100 por línea, con bonificaciones por líneas múltiples y consecutivas.",
+    "intro": "En Woodora Classic los bloques no se pueden girar y el tablero de 8×8 se llena rápido. La clave para una buena puntuación es pensar en los tres bloques a la vez y dejar espacio para cada forma. La puntuación también lo premia: 10 puntos por casilla y 100 por línea, con bonificaciones por varias líneas a la vez y por eliminaciones consecutivas.",
     "sections": [
      {
       "h": "Planifica los tres bloques",
@@ -618,7 +618,7 @@
       "h": "Usa la vista previa",
       "items": [
        "Antes de soltar un bloque, el juego muestra cuántas líneas se eliminarán; úsalo para encontrar el mejor sitio.",
-       "Eliminar dos líneas en una sola jugada suele ser mejor que una.",
+       "Eliminar dos líneas en una sola jugada suele ser mejor que eliminar solo una.",
        "Las eliminaciones consecutivas dan bonificaciones por racha; intenta eliminar al menos una línea en cada tanda.",
        "Tocar para colocar puede ser más fácil que arrastrar cuando necesitas precisión."
       ]
@@ -645,14 +645,14 @@
     "eyebrow": "BlockFour rehberi",
     "h1": "BlockFour ipuçları: dört oyun için rehber",
     "lead": "Her oyunun kendi stratejisi var; işte en işe yarayanlar.",
-    "intro": "BlockFour dört farklı bulmacayı tek uygulamada toplar: Blok Rota, Düşen Bloklar, Sayı Birleştirme (2048) ve Renk Sıralama. Her birinin kuralları farklı olduğu için en iyi taktikler de farklı. Bu rehberde her oyun için kısa ve uygulanabilir ipuçları bulacaksın.",
+    "intro": "BlockFour dört farklı bulmacayı tek uygulamada toplar: Blok Rota, Düşen Bloklar, Sayı Birleştirme (2048) ve Renk Sıralama. Her birinin kuralları farklı olduğu için en iyi taktikler de değişir. Bu rehberde her oyun için kısa ve uygulanabilir ipuçları bulacaksın.",
     "sections": [
      {
       "h": "Blok Rota (8×8)",
       "items": [
        "Klasik modda acele etme; süre yok, her hamleyi düşün.",
-       "120 Saniye modunda mükemmeli arama: hızlı ve güvenli yerleşimler daha çok puan getirir.",
-       "Günlük Rota'da 30 hamlen var; her hamlenin bir çizgi temizlemesine çalış.",
+       "120 Saniye modunda kusursuz yeri arama: hızlı ve güvenli yerleşimler daha çok puan getirir.",
+       "Günlük Rota'da 30 hamlen var; her hamlede bir çizgi temizlemeye çalış.",
        "Aynı anda birden fazla çizgi temizlemek kombo ve ek puan getirir."
       ]
      },
@@ -661,14 +661,14 @@
       "items": [
        "Yüzeyi düz tut; derin kuyular ve çıkıntılar oyunu zorlaştırır.",
        "Bir sütunu uzun parçalar için boş bırakıp birden fazla çizgiyi birlikte temizle.",
-       "Anında düşürme hız kazandırır ama yerleşimden emin olduğunda kullan.",
+       "Hızlı düşür tuşu zaman kazandırır ama onu yalnızca yerleşimden emin olduğunda kullan.",
        "Ekrandaki tuşları eline göre taşı ve boyutlandır; sağ ya da sol el düzenini seç."
       ]
      },
      {
       "h": "Sayı Birleştirme (2048)",
       "items": [
-       "En büyük taşı bir köşede tut ve oradan ayırma.",
+       "En büyük taşı bir köşede tut ve oradan hiç çıkarma.",
        "Çoğunlukla iki yönde kaydır; dördüncü yönü yalnızca mecbur kalınca kullan.",
        "Büyük taşın yanındaki sırayı dolu tutarak köşeyi koru.",
        "Her oyunda 3 ücretsiz geri alma hakkın var; onları kritik anlara sakla."
@@ -698,7 +698,7 @@
       "h": "Block Route (8×8)",
       "items": [
        "In Classic mode, take your time; there is no timer.",
-       "In 120 Seconds, don't hunt for the perfect spot: quick, safe placements score more.",
+       "In 120 Seconds mode, don't hunt for the perfect spot: quick, safe placements score more.",
        "Daily Route gives you 30 moves; try to make every move clear a line.",
        "Clearing several rows or columns at once earns combos and bonus points."
       ]
@@ -708,7 +708,7 @@
       "items": [
        "Keep the surface flat; deep wells and spikes make the game harder.",
        "Leave one column empty for long pieces and clear several lines together.",
-       "Hard drop saves time, but use it only when you are sure of the placement.",
+       "Fast drop saves time, but use it only when you are sure of the placement.",
        "Move and resize the on-screen buttons to fit your hand, and pick a left- or right-handed layout."
       ]
      },
@@ -765,7 +765,7 @@
        "Mantén tu ficha más grande en una esquina y no la saques nunca de ahí.",
        "Desliza sobre todo en dos direcciones; usa la cuarta solo cuando no quede otra.",
        "Mantén llena la fila junto a tu ficha más grande para proteger la esquina.",
-       "Tienes 3 movimientos para deshacer gratis por partida; guárdalos para los momentos críticos."
+       "Puedes deshacer gratis 3 veces por partida; guarda esas oportunidades para los momentos críticos."
       ]
      },
      {
@@ -789,14 +789,14 @@
     "crumb": "2048 rehberi",
     "eyebrow": "Sayı birleştirme oyunu",
     "h1": "2048 nasıl oynanır? Kurallar ve kazandıran taktikler",
-    "lead": "Kuralı bir dakikada öğrenilir; köşe taktiğiyle 2048 taşı çok daha yakına gelir.",
-    "intro": "2048 nasıl oynanır sorusunun kısa cevabı şu: 4×4 bir tahtada taşları dört yönden birine kaydırır, aynı sayıları birleştirir ve 2048 yazan taşa ulaşmaya çalışırsın. Kuralları öğrenmek bir dakika sürer; asıl fark, büyük taşları nerede topladığında ve hangi hamleden kaçındığında ortaya çıkar. Bu rehberde kuralları somut örneklerle anlatıyor, köşe taktiğini adım adım kuruyor, en sık yapılan hataları ve 2048'den sonrasını ele alıyoruz. Son bölümde de oyunun BlockFour içindeki hâli olan Sayı Birleştirme'nin nasıl çalıştığını anlatıyoruz.",
+    "lead": "Kuralları bir dakikada öğrenirsin; köşe taktiğiyle 2048 taşı çok daha yakına gelir.",
+    "intro": "2048 nasıl oynanır sorusunun kısa cevabı şu: 4×4 bir tahtada taşları dört yönden birine kaydırır, aynı sayıları birleştirir ve 2048 yazan taşa ulaşmaya çalışırsın. Kuralları öğrenmek bir dakika sürer; asıl fark, büyük taşları nerede topladığında ve hangi hamleden kaçındığında ortaya çıkar. Bu rehberde kuralları somut örneklerle anlatıyor, köşe taktiğini adım adım kuruyor, en sık yapılan hataları ve 2048'den sonrasını ele alıyoruz. Son bölümde de oyunun BlockFour'daki hâli Sayı Birleştirme'yi tanıtıyoruz.",
     "sections": [
      {
       "h": "2048 kuralları: bir hamlede ne olur?",
       "p": [
        "Ekranı sağa, sola, yukarı ya da aşağı kaydırdığında tahtadaki bütün taşlar o yöne, gidebildikleri kadar ilerler. Yolda aynı sayıya çarpan taş onunla birleşir ve iki sayının toplamı olan tek bir taşa dönüşür: iki 2 bir 4, iki 4 bir 8, iki 1024 de 2048 olur. Her birleşmede oluşan yeni taşın değeri puanına eklenir; iki 8'i birleştirirsen 16 puan kazanırsın.",
-       "Önemli bir kural var: bir taş aynı hamlede yalnızca bir kez birleşebilir. Bu yüzden 2-2-2-2 dizilmiş bir satırı sola kaydırdığında sonuç 8 değil, 4-4 olur ve satırın sağında iki boş hücre açılır. Aynı mantıkla 2-2-4-boş satırı sola kaydırıldığında 4-4 olur; yeni oluşan 4 aynı hamlede yanındaki 4 ile birleşmez. 4-boş-4-8 satırında ise önce iki 4 birleşip 8 olur, ardından 8-8 dizilir; bir sonraki sola kaydırmada bunlar 16'ya dönüşür.",
+       "Önemli bir kural var: bir taş aynı hamlede yalnızca bir kez birleşebilir. Bu yüzden 2-2-2-2 dizilmiş bir satırı sola kaydırdığında sonuç 8 değil, 4-4 olur ve satırın sağında iki boş hücre açılır. Aynı mantıkla 2-2-4-boş satırını sola kaydırdığında 4-4 elde edersin; yeni oluşan 4 aynı hamlede yanındaki 4 ile birleşmez. 4-boş-4-8 satırında ise önce iki 4 birleşip 8 olur, ardından 8-8 dizilir; bir sonraki sola kaydırmada bunlar 16'ya dönüşür.",
        "Her geçerli hamleden sonra boş hücrelerden birine yeni bir taş gelir; bu taş çoğunlukla 2, bazen 4 olur. Hiçbir taşı yerinden oynatmayan bir kaydırma hamle sayılmaz ve yeni taş getirmez. Tahtada boş hücre kalmadığında ve yan yana ya da alt alta duran iki eşit taş da yoksa oyun biter."
       ]
      },
@@ -810,7 +810,7 @@
        "Hamlelerinin büyük çoğunluğunu bu iki yönle yap. Sağa kaydırmayı yalnızca aşağı ve sol işe yaramadığında kullan.",
        "Yukarı kaydırmayı acil durumlara sakla. Yukarı kaydırma en büyük taşı köşeden koparır ve altına küçük bir taşın girmesine yol açabilir.",
        "En alt satırı dolu tut. Satır doluyken ve içinde birleşebilecek iki eş taş yokken sağa kaydırsan bile köşedeki büyük taş yerinden kaymaz.",
-       "Alt satırda sayıları köşeden uzaklaştıkça küçülen bir sırayla diz; örneğin 256-128-64-32. Böylece bir birleşme zincirleme olarak köşeye doğru ilerler.",
+       "Alt satırda sayıları köşeden uzaklaştıkça küçülen bir sırayla diz; örneğin 256-128-64-32. Böylece birleşmeler zincirleme biçimde köşeye doğru ilerler.",
        "Alt satır bitince ikinci satırda yönü ters çevir: zincir sağ uçtan yukarı çıkar ve sola doğru küçülerek devam eder. Bu yılan biçimli dizilim, büyük taşların hep yan yana kalmasını sağlar.",
        "Küçük taşları tahtanın üst kısmında birleştir, büyüyünce zincirin ucuna indir."
       ]
@@ -855,7 +855,7 @@
       "items": [
        "Tahta 4×4'tür. Taşları parmağınla kaydırabilir ya da tahtanın altındaki dört yön düğmesini kullanabilirsin.",
        "Yeni taş yaklaşık on seferde dokuzunda 2, birinde 4 olarak gelir.",
-       "Her oyunda 3 ücretsiz geri alma hakkın var. Her geri alma yalnızca son hamleyi geri alır ve \"Hamle kalmadı\" penceresi açıldıktan sonra kullanılamaz; bu yüzden tahta tıkanmadan önce kullanmak gerekir.",
+       "Her oyunda 3 ücretsiz geri alma hakkın var. Her geri alma yalnızca son hamleyi geri alır ve \"Hamle kalmadı\" penceresi açıldıktan sonra kullanılamaz; bu yüzden onları tahta tıkanmadan kullan.",
        "2048'e ulaştığında oyunu bitirip menüye dönebilir ya da daha büyük sayılar için devam edebilirsin.",
        "Oyun bittiğinde puanın ve ulaştığın en yüksek taş gösterilir; Rekorlar ekranında en iyi puanın ve en yüksek taşın saklanır.",
        "Google Play Oyunlar'da 512, 1024 ve 2048 taşları için başarımlar ve en iyi puan için bir skor tablosu var.",
@@ -1004,7 +1004,7 @@
     "eyebrow": "Juego de unir números",
     "h1": "2048: cómo se juega y cómo ganar",
     "lead": "Las reglas se aprenden en un minuto; con la estrategia de la esquina, la ficha 2048 queda mucho más cerca.",
-    "intro": "En 2048 se juega así: deslizas las fichas de un tablero de 4×4 en una de cuatro direcciones, unes números iguales e intentas formar una ficha con el número 2048. Las reglas se aprenden en un minuto; lo que marca la diferencia es dónde guardas las fichas grandes y qué movimientos evitas. En esta guía explicamos las reglas con ejemplos concretos, armamos paso a paso la estrategia de la esquina y repasamos los errores más comunes y qué pasa después de 2048. Al final contamos cómo funciona el juego dentro de BlockFour, donde se llama Fusionar números.",
+    "intro": "¿Cómo se juega al 2048? En resumen: deslizas las fichas de un tablero de 4×4 en una de cuatro direcciones, unes números iguales e intentas formar una ficha con el número 2048. Las reglas se aprenden en un minuto; lo que marca la diferencia es dónde guardas las fichas grandes y qué movimientos evitas. En esta guía explicamos las reglas con ejemplos concretos, armamos paso a paso la estrategia de la esquina y repasamos los errores más comunes y qué pasa después de 2048. Al final contamos cómo funciona el juego dentro de BlockFour, donde se llama Fusionar números.",
     "sections": [
      {
       "h": "Reglas de 2048: qué pasa en cada movimiento",
@@ -1040,11 +1040,11 @@
      {
       "h": "Errores comunes",
       "items": [
-       "Deslizar al azar. Parece funcionar el primer minuto, pero el tablero se desordena hacia el 256.",
+       "Deslizar al azar. Parece funcionar el primer minuto, pero el tablero empieza a desmoronarse hacia el 256.",
        "Sacar la ficha más grande de su esquina por una sola unión. Un deslizamiento hacia arriba puede romper toda la cadena.",
        "Dejar atrapada una ficha pequeña detrás de la fila de la esquina. Rescatar un 2 o un 4 entre fichas grandes suele costar muchos movimientos.",
        "Llenar el tablero por completo. Con pocas casillas vacías ya no controlas dónde cae la ficha nueva.",
-       "Gastar los deshacer al principio. Los momentos difíciles suelen llegar al final."
+       "Gastar pronto las opciones de deshacer. Los momentos difíciles suelen llegar al final."
       ]
      },
      {
@@ -1069,7 +1069,7 @@
       "items": [
        "El tablero es de 4×4. Puedes deslizar con el dedo o usar los cuatro botones de dirección que hay debajo del tablero.",
        "De cada diez fichas nuevas, unas nueve son 2 y el resto son 4.",
-       "Tienes 3 movimientos para deshacer gratis en cada partida. Cada uno anula solo tu último movimiento y no se puede usar cuando aparece la ventana de que no quedan movimientos, así que conviene usarlo antes de que el tablero se bloquee.",
+       "Puedes deshacer gratis 3 veces en cada partida. Cada vez se anula solo tu último movimiento, y no se puede deshacer una vez que aparece el aviso de que no quedan movimientos, así que hazlo antes de que el tablero se bloquee.",
        "Al llegar a 2048 puedes terminar y volver al menú, o seguir para conseguir números mayores.",
        "Al final de la partida ves tu puntuación y la ficha más alta que lograste; la pantalla de récords guarda tu mejor puntuación y tu ficha más alta.",
        "En Google Play Juegos hay logros por las fichas 512, 1024 y 2048 y una clasificación para tu mejor puntuación.",
@@ -1115,14 +1115,14 @@
     "eyebrow": "Su sıralama bulmacası",
     "h1": "Renk sıralama oyunu ipuçları: seviyeleri nasıl geçersin?",
     "lead": "Boş tüpü doğru kullan, birkaç hamle ilerisini düşün; en karışık seviye bile çözülür.",
-    "intro": "Renk sıralama oyununda amaç basit: tüplerdeki karışık renkli sıvıları aktararak her tüpte tek bir renk toplamak. Su sıralama oyunu ya da sıvı sıralama bulmacası diye de bilinen bu türde ilk seviyeler birkaç hamlede biter; renk ve tüp sayısı arttıkça ise birkaç adım ilerisini düşünmeden çıkmaz sokağa girmek kolaylaşır. Bu rehberde kuralları, boş tüpün neden en değerli kaynağın olduğunu, hangi tüple başlaman gerektiğini ve takıldığında ne yapacağını anlatıyoruz. Örnekler BlockFour'daki Renk Sıralama oyununa göre verildi.",
+    "intro": "Renk sıralama oyununda amaç basit: tüplerdeki karışık renkli sıvıları aktararak her tüpte tek bir renk toplamak. Su sıralama oyunu ya da sıvı sıralama bulmacası diye de bilinen bu türde ilk seviyeler birkaç hamlede biter; renk ve tüp sayısı arttıkça ise ileriyi düşünmeden çıkmaz sokağa girmek kolaylaşır. Bu rehberde kuralları, boş tüpün neden en değerli kaynağın olduğunu, hangi tüple başlaman gerektiğini ve takıldığında ne yapacağını anlatıyoruz. Örnekler BlockFour'daki Renk Sıralama oyununa göre verildi.",
     "sections": [
      {
       "h": "Renk sıralama oyununun kuralları",
       "p": [
        "Her tüp sınırlı sayıda sıvı katmanı alır; BlockFour'da bu sınır 4 katmandır. Bir tüpe dokunup onu seçer, sonra hedef tüpe dokunursun. Aktarım yalnızca iki durumda mümkündür: hedef tüp boşsa ya da hedef tüpün en üstündeki renk, aktardığın renkle aynıysa. Hedef tüp doluysa hiçbir şey aktarılmaz.",
        "Aktarırken üstteki aynı renkli katmanların hepsi birlikte akar, ama yalnızca hedefte yer olduğu kadarı. Örneğin üstünde iki mavi katman olan bir tüpü, üstü mavi olan ve bir boş yeri kalan tüpe dökersen yalnızca bir mavi geçer, diğeri yerinde kalır. Bu ayrıntı önemlidir: bazen tam istediğin miktarı aktarmak için önce hedefte yer açman gerekir.",
-       "Her tüp ya tamamen boş ya da dört katmanı da aynı renkte olduğunda seviye çözülür. BlockFour'da her renkten tam dört katman vardır, yani her renk sonunda tek bir tüpü tam olarak doldurur."
+       "Seviye, her tüp ya tamamen boş ya da dört katmanıyla tek renk olduğunda çözülür. BlockFour'da her renkten tam dört katman vardır, yani her renk sonunda tek bir tüpü tam olarak doldurur."
       ]
      },
      {
@@ -1137,7 +1137,7 @@
       "h": "Hangi tüple başlamalısın?",
       "items": [
        "Önce bütün tüplere bak ve her rengin dört katmanının nerede durduğunu kabaca say. Üstte görünen renkler hemen hareket ettirilebilir; altta gömülü olanlar sabır ister.",
-       "Neredeyse tamamlanmış bir tüp varsa, örneğin aynı renkten üç katman üst üste duruyorsa, dördüncü katmanı bulup oraya getirmeye öncelik ver. Tamamlanan tüp tahtadan çıkmış gibidir ve kafanı boşaltır.",
+       "Neredeyse tamamlanmış bir tüp varsa, örneğin aynı renkten üç katman üst üste duruyorsa, dördüncü katmanı bulup oraya getirmeye öncelik ver. Tamamlanan tüp artık oyundan çıkmış sayılır ve aklını rahatlatır.",
        "Az katmanlı tüpler iyi başlangıç noktalarıdır. İçinde bir iki katman kalmış bir tüpü boşaltmak, sana ikinci bir boş tüp kazandırır.",
        "Aynı rengin üstte göründüğü iki tüp varsa, birini diğerine dökerek o rengi tek yerde birleştir.",
        "Bir rengin katmanları farklı tüplerin dibine gömülüyse o rengi en sona bırak; diğer renkleri çözdükçe kendiliğinden açığa çıkar.",
@@ -1167,7 +1167,7 @@
       "h": "BlockFour'da renk sıralama seviyeleri nasıl zorlaşıyor?",
       "p": [
        "BlockFour'daki Renk Sıralama, 50 seviyelik bir yoldan oluşur ve seviyeler onar onar beş aşamaya ayrılır: Başlangıç, Kaşif, Stratejist, Uzman ve Usta. İlk beş seviyede yalnızca iki renk ve üç tüp vardır; kuralları öğrenmek için idealdir. Her yeni beş seviyede bir renk daha eklenir ve tüp sayısı artar. Son on seviyede on renk ve on iki tüple oynarsın.",
-       "Renk sayısının yanında renklerin ne kadar dağınık başladığı da artar; ileri seviyelerde aynı rengin katmanları üç dört farklı tüpün içine serpiştirilmiş olur. Birkaç seviyede iki boş tüple başlarsın, çoğunda ise yalnızca bir tane vardır. Bütün seviyelerin çözülebilir olduğu oyunun testlerinde tek tek doğrulanır; yani çözümsüz bir seviyeyle karşılaşmazsın."
+       "Renk sayısıyla birlikte başlangıçtaki karışıklık da artar; ileri seviyelerde aynı rengin katmanları üç dört farklı tüpün içine serpiştirilmiş olur. Birkaç seviyede iki boş tüple başlarsın, çoğunda ise yalnızca bir tane vardır. Oyunun testleri her seviyenin çözülebildiğini tek tek doğrular; yani çözümsüz bir seviyeyle karşılaşmazsın."
       ]
      },
      {
@@ -1175,7 +1175,7 @@
       "items": [
        "Ekranın üstünde seviye numaran, hamle sayın ve seviyedeki renk sayısı görünür.",
        "Bir ilerleme çubuğu kaç tüpün sıralandığını gösterir.",
-       "Seçtiğin tüp hafifçe yukarı kalkar; böylece hangi tüpten döktüğünü kaybetmezsin.",
+       "Seçtiğin tüp hafifçe yukarı kalkar; böylece hangi tüpten döktüğünü hep bilirsin.",
        "Ekran okuyucu kullanıyorsan her tüpün içindeki renkler yukarıdan aşağıya sesli olarak okunur.",
        "İlerlemen otomatik kaydedilir; oyuna döndüğünde kaldığın seviyeden devam edersin.",
        "Google Play Oyunlar'da 1, 10 ve 25 seviye için başarımlar ve çözdüğün seviye sayısı için bir skor tablosu var."
@@ -1201,7 +1201,7 @@
      },
      {
       "q": "Çözülemeyen seviye var mı?",
-      "a": "Hayır. BlockFour'daki 50 seviyenin her birinin çözülebildiği oyunun testlerinde doğrulanır."
+      "a": "Hayır. Oyunun testleri, BlockFour'daki 50 seviyenin her birinin çözülebildiğini doğrular."
      },
      {
       "q": "Renk sıralama internetsiz oynanır mı?",
@@ -1216,7 +1216,7 @@
     "eyebrow": "Water sort puzzle",
     "h1": "Color sort game tips: how to beat every level",
     "lead": "Use the empty tube wisely and think a few moves ahead; even the messiest level has a way out.",
-    "intro": "These color sort game tips start with the goal, which is simple: pour the mixed colored liquids between tubes until each tube holds a single color. In this kind of puzzle, also known as a water sort puzzle, the first levels take a handful of moves; as colors and tubes pile up, it gets easy to walk into a dead end if you do not plan ahead. This guide covers the rules, why the empty tube is your most valuable resource, which tube to start with and what to do when you are stuck. The examples follow Color Sort, one of the four games in BlockFour.",
+    "intro": "The goal of a color sort game is simple: pour the mixed colored liquids between tubes until each tube holds a single color. In this kind of puzzle, also known as a water sort puzzle, the first levels take a handful of moves; as colors and tubes pile up, it gets easy to walk into a dead end if you do not plan ahead. This guide covers the rules, why the empty tube is your most valuable resource, which tube to start with and what to do when you are stuck. The examples follow Color Sort, one of the four games in BlockFour.",
     "sections": [
      {
       "h": "Color sort game rules",
@@ -1227,7 +1227,7 @@
       ]
      },
      {
-      "h": "Why the empty tube is gold",
+      "h": "Why the empty tube is pure gold",
       "p": [
        "The empty tube is the only real flexibility you have. It accepts any color, so you can use it to park a layer for a while, uncover the color underneath, or start collecting a color in a fresh tube. Fill it without thinking and you may have no moves left on the very next turn.",
        "Before you put anything into the empty tube, ask yourself: will I be able to move this layer somewhere else within a few moves, or is this tube about to become that color's permanent home? The best use is to make the empty tube the final home of one color and bring that color's other layers to it one by one.",
@@ -1238,7 +1238,7 @@
       "h": "Which tube should you start with?",
       "items": [
        "Look at every tube first and roughly count where the four layers of each color are. Colors on top can move right away; colors buried at the bottom need patience.",
-       "If a tube is almost done, for example three layers of one color stacked together, make finding and moving the fourth layer a priority. A finished tube is out of the way and frees your mind.",
+       "If a tube is almost done, for example three layers of one color stacked together, make finding and moving the fourth layer a priority. A finished tube is out of play and one less thing to think about.",
        "Tubes with few layers are good places to start. Emptying a tube that holds only one or two layers gives you a second empty tube.",
        "If the same color is on top of two tubes, pour one onto the other to gather that color in one place.",
        "If a color is buried at the bottom of several tubes, leave it for last; it will come to the surface as you solve the others.",
@@ -1268,7 +1268,7 @@
       "h": "How the color sort levels get harder in BlockFour",
       "p": [
        "Color Sort in BlockFour is a path of 50 levels, split into five chapters of ten: Beginner, Explorer, Strategist, Expert and Master. The first five levels have only two colors and three tubes, which makes them ideal for learning the rules. Every five levels add one more color and more tubes. In the last ten levels you play with ten colors and twelve tubes.",
-       "Along with the number of colors, the starting mix gets messier; in later levels the layers of one color are scattered across three or four different tubes. A few levels start with two empty tubes, while most have just one. Every level is checked for a solution in the game's tests, so you will never face an unsolvable board."
+       "Along with the number of colors, the starting mix gets messier; in later levels the layers of one color are scattered across three or four different tubes. A few levels start with two empty tubes, while most have just one. The game's tests check every level for a solution, so you will never face an unsolvable board."
       ]
      },
      {
@@ -1302,7 +1302,7 @@
      },
      {
       "q": "Are there levels that cannot be solved?",
-      "a": "No. Each of the 50 levels in BlockFour is checked for a solution in the game's tests."
+      "a": "No. The game's tests confirm that each of the 50 levels in BlockFour can be solved."
      },
      {
       "q": "Can I play color sort offline?",
@@ -1330,9 +1330,9 @@
      {
       "h": "Por qué el tubo vacío vale oro",
       "p": [
-       "El tubo vacío es la única flexibilidad real que tienes. Acepta cualquier color, así que sirve para aparcar una capa un momento, destapar el color de abajo o empezar a juntar un color en un tubo nuevo. Si lo llenas sin pensar, puede que en el siguiente turno ya no tengas movimientos.",
+       "El tubo vacío es la única flexibilidad real que tienes. Acepta cualquier color, así que sirve para dejar una capa en espera un momento, destapar el color de abajo o empezar a juntar un color en un tubo nuevo. Si lo llenas sin pensar, puede que en el siguiente turno ya no tengas movimientos.",
        "Antes de poner algo en el tubo vacío, pregúntate: ¿podré mover esta capa a otro sitio en pocos movimientos, o este tubo va a ser el hogar definitivo de ese color? El mejor uso es convertir el tubo vacío en el destino final de un color e ir llevando ahí las demás capas de ese color una por una.",
-       "La mayoría de los niveles empieza con un solo tubo vacío. Sin embargo, en muchos de ellos algunos tubos no están llenos al principio, y ese espacio libre también es un pequeño pero valioso lugar para aparcar. Y cada vez que logras vaciar un tubo por completo, ganas un tubo vacío nuevo y el nivel se abre de golpe."
+       "La mayoría de los niveles empieza con un solo tubo vacío. Sin embargo, en muchos de ellos algunos tubos no están llenos al principio, y ese espacio libre también es un pequeño pero valioso lugar de espera. Y cada vez que logras vaciar un tubo por completo, ganas un tubo vacío nuevo y el nivel se abre de golpe."
       ]
      },
      {
@@ -1422,7 +1422,7 @@
     "eyebrow": "Blok düşürme oyunu",
     "h1": "Düşen blok oyunu rehberi: satır temizleme taktikleri",
     "lead": "Yüzeyi düz tut, uzun parçaya yer bırak, hız arttıkça sakin kal.",
-    "intro": "Düşen blok oyunu, yukarıdan inen dört kareli parçaları döndürüp yerleştirerek yatay satırları doldurduğun ve dolan satırları temizlediğin klasik bir bulmaca türüdür. Kural birkaç saniyede anlaşılır; zorluk, parçalar hızlandıkça tahtayı düzenli tutmaktadır. Bu rehberde temel kuralları, düz bir yüzey korumanın neden önemli olduğunu, uzun parça için kuyu bırakmayı ve hız seviyelerine nasıl hazırlanacağını anlatıyoruz. Son bölümde BlockFour'daki Düşen Bloklar oyununun tuşlarını ve ayarlarını tanıtıyoruz.",
+    "intro": "Düşen blok oyunu, yukarıdan inen dört kareli parçaları döndürüp yerleştirerek yatay satırları doldurduğun ve dolan satırları temizlediğin klasik bir bulmaca türüdür. Kural birkaç saniyede anlaşılır; asıl zorluk, parçalar hızlandıkça tahtayı düzenli tutabilmektir. Bu rehberde temel kuralları, düz bir yüzey korumanın neden önemli olduğunu, uzun parça için kuyu bırakmayı ve hız seviyelerine nasıl hazırlanacağını anlatıyoruz. Son bölümde BlockFour'daki Düşen Bloklar oyununun tuşlarını ve ayarlarını tanıtıyoruz.",
     "sections": [
      {
       "h": "Düşen blok oyununun kuralları",
@@ -1436,11 +1436,11 @@
       "h": "Düz bir yüzey koru",
       "p": [
        "Uzun süre dayanmanın sırrı, blokların üst yüzeyini olabildiğince düz tutmaktır. İnişli çıkışlı bir yüzeyde birçok parça hiçbir yere tam oturmaz ve altında boşluk kalır. Altında boşluk kalan bir satır, üstündekiler temizlenene kadar dolamaz.",
-       "Parçayı bırakmadan önce yüzeye bak ve şunu sor: bu parça buraya oturunca altında delik kalacak mı? Kalacaksa döndürmeyi ya da başka bir sütunu dene. S ve Z parçaları düz zeminde neredeyse her zaman bir boşluk bırakır; onları tek basamaklı yerlere koymaya çalış."
+       "Parçayı bırakmadan önce yüzeye bak ve şunu sor: bu parça buraya oturunca altında delik kalacak mı? Kalacaksa döndürmeyi ya da başka bir sütunu dene. S ve Z parçaları düz zeminde neredeyse her zaman bir boşluk bırakır; onları bir karelik basamaklara koymaya çalış."
       ],
       "items": [
        "Komşu sütunlar arasındaki yükseklik farkını bir iki kareyi geçmeyecek şekilde tut.",
-       "Kare parçayı düz alanlara, J ve L'yi kenarlara ya da tek basamaklı köşelere yerleştir.",
+       "Kare parçayı düz alanlara, J ve L'yi kenarlara ya da bir karelik basamaklara yerleştir.",
        "T parçası çok yönlüdür; küçük çukurları kapatmak için iyi bir araçtır.",
        "Tahtanın ortasını yükseltme. Orta yükselirse parçaları kenarlara taşımak zorlaşır."
       ]
@@ -1449,20 +1449,20 @@
       "h": "Uzun parça için kuyu bırak",
       "p": [
        "En yüksek puan, dört satırı birden temizlemekten gelir ve bunu yapabilen tek parça düz uzun parçadır. Bunun için çoğu oyuncu tahtanın bir kenarında, genellikle en sağ ya da en sol sütunda, bir sütunluk boş bir kuyu bırakır ve diğer dokuz sütunu düzgünce doldurur. Dört satır hazır olduğunda uzun parçayı dik olarak kuyuya indirir ve dört satırı birden temizler.",
-       "Kuyu bırakmanın bir riski var: uzun parça gecikirse yığın yükselir. BlockFour'da parçalar yedişerli gruplar hâlinde karışık sırayla gelir ve her grupta her şekil bir kez bulunur; bu yüzden uzun parça hiçbir zaman çok uzun süre gelmeden kalmaz. Yine de yığın tahtanın yarısını geçerse kuyuyu kapatıp daha küçük temizlemelerle tahtayı rahatlatmak daha güvenlidir."
+       "Kuyu bırakmanın bir riski var: uzun parça gecikirse yığın yükselir. BlockFour'da parçalar yedişerli gruplar hâlinde karışık sırayla gelir ve her grupta her şekil bir kez bulunur; bu yüzden uzun parçayı hiçbir zaman çok uzun süre beklemezsin. Yine de yığın tahtanın yarısını geçerse kuyuyu kapatıp daha küçük temizlemelerle tahtayı rahatlatmak daha güvenlidir."
       ]
      },
      {
       "h": "Satır temizleme için önizlemeyi kullan",
       "p": [
-       "Sıradaki parçaları görmek, iyi bir hamleyle mükemmel bir hamle arasındaki farktır. Elindeki parçayı yerleştirirken bir sonraki parçanın nereye gideceğini de düşünürsen yüzeyi çok daha düz tutarsın. Örneğin sıradaki parça uzun parçaysa kuyunu açık bırak; sıradaki parça kareyse ona düz bir iki kare genişliğinde alan hazırla.",
-       "Hayalet parça da önemli bir yardımcıdır: parçanın bırakırsan nereye ineceğini soluk bir gölgeyle gösterir. Hızlı düşürmeden önce gölgeye bakmak, yanlış sütuna bırakma hatalarını büyük ölçüde azaltır."
+       "Sıradaki parçaları görmek, iyi bir hamleyle mükemmel bir hamle arasındaki farkı yaratır. Elindeki parçayı yerleştirirken bir sonraki parçanın nereye gideceğini de düşünürsen yüzeyi çok daha düz tutarsın. Örneğin sıradaki parça uzun parçaysa kuyunu açık bırak; sıradaki parça kareyse ona iki kare genişliğinde düz bir alan hazırla.",
+       "Hayalet parça da önemli bir yardımcıdır: parçayı bırakırsan nereye ineceğini soluk bir gölgeyle gösterir. Hızlı düşürmeden önce gölgeye bakmak, yanlış sütuna bırakma hatalarını büyük ölçüde azaltır."
       ]
      },
      {
       "h": "Hız seviyeleri",
       "p": [
-       "Düşen blok oyunlarında zorluk hızla gelir. BlockFour'da her 10 satır temizlediğinde bir seviye atlarsın ve her seviyede parçalar biraz daha hızlı iner. İlk seviyede parça yaklaşık her 0,85 saniyede bir satır iner; 12. seviyeden itibaren en yüksek hıza, yani yaklaşık her 0,1 saniyede bir satıra ulaşır.",
+       "Düşen blok oyunlarında zorluğu hız getirir. BlockFour'da her 10 satır temizlediğinde bir seviye atlarsın ve her seviyede parçalar biraz daha hızlı iner. İlk seviyede parça yaklaşık her 0,85 saniyede bir satır iner; 12. seviyeden itibaren en yüksek hıza, yani yaklaşık her 0,1 saniyede bir satıra ulaşır.",
        "Hız arttıkça strateji değişir. Yavaş seviyelerde kuyu kurmak ve dört satırlık temizlemeler için zaman vardır; çok hızlı seviyelerde ise tahtayı alçak tutmak ve parçaları ilk uygun yere koymak daha önemli hâle gelir. Puan seviyenle çarpıldığı için yüksek seviyede yapılan her temizleme çok daha değerlidir; hayatta kalmak, puan kazanmanın en iyi yoludur."
       ]
      },
@@ -1472,7 +1472,7 @@
        "BlockFour'daki Düşen Bloklar, ekrandaki dokunmatik tuşlarla oynanır. Uygulamaya özgü ayrıntılar şunlar:"
       ],
       "items": [
-       "Dört tuş var: Sola git, Sağa git, Döndür ve Hızlı düşür. Sola ya da sağa tuşunu basılı tutarsan parça hızla kayar.",
+       "Dört tuş var: Sola git, Sağa git, Döndür ve Hızlı düşür. Sola git ya da Sağa git tuşunu basılı tutarsan parça hızla kayar.",
        "Döndür tuşu parçayı saat yönünde çevirir. Parça duvarın ya da başka bir bloğun yanındaysa oyun yakındaki uygun bir konumu dener; böylece dar yerlerde döndürme çoğu zaman yine de çalışır.",
        "Hızlı düşür, parçayı giderek hızlanarak aşağı indirir. Zemine değdiğinde çok kısa bir süre bekler; bu sürede parçayı kenara kaydırırsan düşmeye devam eder. Parça zaten oturmuşken basarsan hemen kilitlenir.",
        "Tahtanın yanında sıradaki parça ve ondan sonraki iki parça görünür; tahtada da parçanın ineceği yeri gösteren hayalet parça vardır.",
@@ -1516,7 +1516,7 @@
     "eyebrow": "Block dropping game",
     "h1": "Falling blocks game tips: how to clear lines and last longer",
     "lead": "Keep the stack flat, leave room for the long piece and stay calm as the speed climbs.",
-    "intro": "A falling blocks game is a classic kind of puzzle where you rotate and place four-square pieces as they drop from the top, filling horizontal lines and clearing them once they are complete. The rule is clear within seconds; the challenge is keeping the board tidy as the pieces speed up. These falling blocks game tips cover the basic rules, why a flat surface matters, how to leave a well for the long piece and how to prepare for faster levels. The last section explains the controls and settings of Falling Blocks in BlockFour.",
+    "intro": "A falling blocks game is a classic kind of puzzle where you rotate and place four-square pieces as they drop from the top, filling horizontal lines and clearing them once they are complete. You can grasp the rules in seconds; the challenge is keeping the board tidy as the pieces speed up. These falling blocks game tips cover the basic rules, why a flat surface matters, how to leave a well for the long piece and how to prepare for faster levels. The last section explains the controls and settings of Falling Blocks in BlockFour.",
     "sections": [
      {
       "h": "Falling blocks game rules",
@@ -1556,7 +1556,7 @@
      {
       "h": "Speed levels",
       "p": [
-       "In this kind of game, the challenge arrives through speed. In BlockFour you go up one level for every 10 lines you clear, and pieces fall a little faster at each level. At the first level a piece drops one row about every 0.85 seconds; from level 12 on it reaches top speed, about one row every 0.1 seconds.",
+       "In falling blocks games, the challenge comes from speed. In BlockFour you go up one level for every 10 lines you clear, and pieces fall a little faster at each level. At the first level a piece drops one row about every 0.85 seconds; from level 12 on it reaches top speed, about one row every 0.1 seconds.",
        "As the speed climbs, your strategy changes. On slow levels there is time to build a well and go for four-line clears; on very fast levels, keeping the stack low and placing pieces in the first good spot matters more. Since points are multiplied by your level, every clear at a high level is worth much more, so staying alive is the best way to score."
       ]
      },
@@ -1566,7 +1566,7 @@
        "Falling Blocks in BlockFour is played with on-screen touch buttons. Here are the details specific to the app:"
       ],
       "items": [
-       "There are four buttons: Move left, Move right, Rotate and Fast drop. Hold Left or Right to slide the piece quickly.",
+       "There are four buttons: Move left, Move right, Rotate and Fast drop. Hold Move left or Move right to slide the piece quickly.",
        "Rotate turns the piece clockwise. If the piece is next to a wall or other blocks, the game tries a nearby position that fits, so rotating in tight spots usually still works.",
        "Fast drop sends the piece down with increasing speed. When it touches down, it waits for a very short moment; if you slide it off an edge during that moment, it keeps falling. Pressing Fast drop when the piece has already landed locks it right away.",
        "Next to the board you see the next piece and the two after it, and the board shows a ghost piece where the current piece will land.",
@@ -1627,7 +1627,7 @@
        "Antes de soltar una pieza, mira la superficie y pregúntate: ¿quedará un hueco debajo? Si es así, prueba otro giro u otra columna. Las piezas S y Z casi siempre dejan un hueco en un suelo plano, así que intenta colocarlas sobre escalones de un cuadrado."
       ],
       "items": [
-       "Que la diferencia de altura entre columnas vecinas no pase de uno o dos cuadrados.",
+       "Procura que la diferencia de altura entre columnas vecinas no pase de uno o dos cuadrados.",
        "Coloca el cuadrado en zonas planas, y las piezas J y L contra las paredes o en esquinas de un escalón.",
        "La pieza T es muy versátil y sirve para tapar pequeños hoyos.",
        "No levantes el centro. Si el centro sube, cuesta llevar las piezas a los lados."
@@ -1708,7 +1708,7 @@
     "eyebrow": "Exclusive Quiz rehberi",
     "h1": "Exclusive Quiz ipuçları: bilgi yarışması nasıl oynanır?",
     "lead": "Turun nasıl işlediğini ve puanın nereden geldiğini bilirsen rekor daha yakın olur.",
-    "intro": "Exclusive Quiz'de bilgi yarışması nasıl oynanır sorusunun cevabı basit: bir kategori seçer, her biri için 20 saniyen olan 15 soruyu cevaplar ve dört şıktan doğru olanı bulmaya çalışırsın. Ama aynı sayıda doğru cevapla bile iki oyuncunun puanı çok farklı olabilir; çünkü puan zorluğa, hıza ve seriye göre değişir. Bu rehberde bir turun nasıl işlediğini, genel kültür yarışmasında puanın nasıl hesaplandığını, dört oyun modunu, yanlış cevaplardan nasıl öğreneceğini ve 50:50 ipucunu ne zaman kullanman gerektiğini anlatıyoruz.",
+    "intro": "Exclusive Quiz'de bilgi yarışması nasıl oynanır sorusunun cevabı basit: bir kategori seçersin, 15 soruyu cevaplarsın ve her soruda 20 saniye içinde dört şıktan doğrusunu bulmaya çalışırsın. Ama aynı sayıda doğru cevapla bile iki oyuncunun puanı çok farklı olabilir; çünkü puan zorluğa, hıza ve seriye göre değişir. Bu rehberde bir turun nasıl işlediğini, genel kültür yarışmasında puanın nasıl hesaplandığını, dört oyun modunu, yanlış cevaplardan nasıl öğreneceğini ve 50:50 ipucunu ne zaman kullanman gerektiğini anlatıyoruz.",
     "sections": [
      {
       "h": "Exclusive Quiz'de bir tur nasıl işler?",
@@ -1721,16 +1721,16 @@
      {
       "h": "Genel kültür yarışmasında puan nasıl hesaplanır?",
       "p": [
-       "Exclusive Quiz'de her doğru cevabın değeri üç parçadan oluşur. Birincisi zorluk: kolay soru 100, orta soru 150, zor soru 200 puan getirir. İkincisi hız: ne kadar çabuk cevaplarsan o kadar fazla hız bonusu alırsın; bu bonus en fazla +50'dir ve kalan süreyle orantılı olarak azalır. Üçüncüsü seri: üst üste 3 ve daha fazla doğru cevap verdiğinde her doğru cevaba +25 seri bonusu eklenir.",
+       "Exclusive Quiz'de her doğru cevabın değeri üç parçadan oluşur. Birincisi zorluk: kolay soru 100, orta soru 150, zor soru 200 puan getirir. İkincisi hız: ne kadar çabuk cevaplarsan o kadar fazla hız bonusu alırsın; bu bonus en fazla +50'dir ve kalan süreyle orantılıdır: süre azaldıkça bonus da küçülür. Üçüncüsü seri: üst üste 3 ve daha fazla doğru cevap verdiğinde her doğru cevaba +25 seri bonusu eklenir.",
        "Bir örnek: dört doğru cevaplık bir serideyken orta zorlukta bir soruyu 10 saniye kala cevapladın. 150 temel puan, süren yarı yarıya dolduğu için 25 hız bonusu ve 25 seri bonusu alırsın; toplam 200 puan. Yanlış cevap ya da süre dolması puan getirmez ve seriyi sıfırlar."
       ]
      },
      {
       "h": "Oyun modları",
       "items": [
-       "Günlük yarışma: Bugün herkes aynı 15 soruyu cevaplar. Günde tek hakkın var; her gün oynayarak günlük serini büyütürsün.",
+       "Günlük yarışma: Her gün herkes aynı 15 soruyu cevaplar. Günde tek hakkın var; her gün oynayarak günlük serini büyütürsün.",
        "Ani ölüm: Kolaydan zora doğru ilerleyen, bitmeyen bir soru dizisi. İlk yanlışta oyun biter ve puanın üst üste bildiğin soru sayısıdır. Turda bir kez, kısa bir reklam izleyerek ikinci şans alabilirsin.",
-       "Zamana karşı: 60 saniyede olabildiğince çok doğru cevap vermeye çalışırsın. Her yanlış cevap süreden 5 saniye götürür. Bu modda puan, sorunun zorluğuna ve serine göre verilir; hız bonusu yoktur, çünkü hızın zaten puanının kendisidir.",
+       "Zamana karşı: 60 saniyede olabildiğince çok doğru cevap vermeye çalışırsın. Her yanlış cevap süreden 5 saniye götürür. Bu modda puan, sorunun zorluğuna ve serine göre verilir; hız bonusu yoktur, çünkü bu modda hız zaten oyunun kendisidir.",
        "Yanlışlarım: Daha önce yanlış cevapladığın ya da süresi dolan sorulardan, kolaydan zora sıralı en fazla 15 soruluk bir tekrar turu. Doğru bildiğin soru listeden çıkar."
       ]
      },
@@ -1744,11 +1744,11 @@
      {
       "h": "50:50 ipucu (joker) ne zaman kullanılmalı?",
       "p": [
-       "50:50 ipucu, dört şıktan iki yanlışını ekrandan kaldırır ve seni iki şık arasında bırakır. Bir turda en fazla 4 ipucu kullanabilirsin ve her soruda yalnızca bir tane. İlk ipucu ücretsizdir; sonraki üç ipucu ▶ işaretli düğmeyle, kısa bir reklam izleyerek açılır ve izlemek tamamen isteğe bağlıdır. İpucu kullanmak puanını düşürmez. Ayrıca her turda bir kez, yine kısa bir reklamla süreye +10 saniye ekleyebilirsin."
+       "50:50 ipucu, dört şıktan iki yanlışını ekrandan kaldırır ve seni iki şık arasında bırakır. Bir turda en fazla 4 ipucu kullanabilirsin, her soruda ise yalnızca bir tane. İlk ipucu ücretsizdir; sonraki üç ipucu ▶ işaretli düğmeyle, kısa bir reklam izleyerek açılır ve izlemek tamamen isteğe bağlıdır. İpucu kullanmak puanını düşürmez. Ayrıca her turda bir kez, yine kısa bir reklamla süreye +10 saniye ekleyebilirsin."
       ],
       "items": [
        "Ücretsiz ipucunu erken harcama. Kolay sorular 100, zor sorular 200 puan getirir; ipucunun en çok işe yaradığı yer son beş zor sorudur.",
-       "İki şık arasında kaldıysan önce kendin ele. Emin olduğun bir yanlış şık varsa ipucu yerine o bilgiyi kullan; ipucunu tamamen fikrin olmadığı sorulara sakla.",
+       "İki şık arasında kaldıysan önce kendin elemeyi dene. Emin olduğun bir yanlış şık varsa ipucu yerine o bilgiyi kullan; ipucunu tamamen fikrin olmadığı sorulara sakla.",
        "Serin 3'ü geçtiyse ipucunun değeri artar: bir yanlış cevap seri bonusunu da sıfırlar.",
        "Ani ölümde tek hata oyunu bitirdiği için ipucu daha da kıymetlidir; seriyi uzatmak için emin olmadığın ilk soruda kullan.",
        "Zamana karşı modunda 50:50 ipucu yoktur; orada yalnızca +10 saniye düğmesi bulunur.",
@@ -1800,7 +1800,7 @@
     "eyebrow": "Exclusive Quiz guide",
     "h1": "Exclusive Quiz tips: how to play and score more",
     "lead": "Once you know how a round works and where the points come from, your record gets a lot closer.",
-    "intro": "Our Exclusive Quiz tips start with the basics: you pick a category, answer 15 questions with 20 seconds each and try to find the right one of four answers. But two players with the same number of correct answers can end up with very different scores, because points depend on difficulty, speed and streak. This trivia game guide explains how a round works, how scoring is calculated, what the four game modes do, how to learn from wrong answers and when to use the 50:50 hint.",
+    "intro": "Our Exclusive Quiz tips start with the basics: you pick a category, then answer 15 questions, with 20 seconds and four options for each one. But two players with the same number of correct answers can end up with very different scores, because points depend on difficulty, speed and streak. This trivia game guide explains how a round works, how scoring is calculated, what the four game modes do, how to learn from wrong answers and when to use the 50:50 hint.",
     "sections": [
      {
       "h": "How a round of Exclusive Quiz works",
@@ -1813,14 +1813,14 @@
      {
       "h": "How scoring works in this trivia game",
       "p": [
-       "In Exclusive Quiz, every correct answer is worth three parts. The first is difficulty: an easy question is worth 100 points, a medium one 150 and a hard one 200. The second is speed: the faster you answer, the bigger your speed bonus, up to +50, shrinking in line with the time left. The third is your streak: once you have 3 or more correct answers in a row, each correct answer adds a +25 streak bonus.",
+       "In Exclusive Quiz, every correct answer is scored in three parts. The first is difficulty: an easy question is worth 100 points, a medium one 150 and a hard one 200. The second is speed: the faster you answer, the bigger your speed bonus, up to +50, shrinking in line with the time left. The third is your streak: once you have 3 or more correct answers in a row, each correct answer adds a +25 streak bonus.",
        "An example: you are on a streak of four and answer a medium question with 10 seconds left. You get 150 base points, a 25 speed bonus because half your time is left, and a 25 streak bonus, for 200 points in total. A wrong answer or a timeout scores nothing and resets your streak."
       ]
      },
      {
       "h": "Game modes",
       "items": [
-       "Daily challenge: everyone answers the same 15 questions today. You get one attempt per day, and playing every day grows your daily streak.",
+       "Daily challenge: every day, everyone answers the same 15 questions. You get one attempt per day, and playing every day grows your daily streak.",
        "Sudden death: an endless run of questions that climbs from easy to hard. The first mistake ends the run, and your score is how many you got right in a row. Once per run you can watch a short ad for a second chance.",
        "Time attack: answer as many questions as you can in 60 seconds. Every wrong answer costs 5 seconds. Points here come from difficulty and streak only; there is no speed bonus, because speed is already the whole game.",
        "My mistakes: a retry round of up to 15 questions you previously answered wrong or ran out of time on, sorted from easy to hard. Get one right and it leaves the list."
@@ -1850,7 +1850,7 @@
      {
       "h": "Quick tips for a new record",
       "items": [
-       "Answer the easy questions fast; that is where speed bonus is easiest to collect.",
+       "Answer the easy questions fast; that is where the speed bonus is easiest to collect.",
        "Do not rush the hard questions. Getting a 200-point question right is worth far more than a few seconds of speed bonus.",
        "Start with the category you know best and set your record there, then move on to Mixed rounds.",
        "Play the Daily challenge every day to keep your daily streak going and see questions from different topics.",
@@ -1892,12 +1892,12 @@
     "eyebrow": "Guía de Exclusive Quiz",
     "h1": "Consejos de Exclusive Quiz: cómo se juega y cómo sumar más",
     "lead": "Si sabes cómo funciona una ronda y de dónde salen los puntos, tu récord queda mucho más cerca.",
-    "intro": "Estos consejos de Exclusive Quiz empiezan por lo básico: eliges una categoría, respondes 15 preguntas con 20 segundos cada una y buscas la respuesta correcta entre cuatro opciones. Antes de seguir, un aviso importante: el juego está en inglés y turco, y por ahora no tiene preguntas en español. Si te defiendes en inglés, esta guía te explica cómo funciona una ronda, cómo se calculan los puntos, qué hace cada modo, cómo aprender de las respuestas incorrectas y cuándo usar la pista 50:50. Dos jugadores con el mismo número de aciertos pueden sumar puntos muy distintos, porque cuentan la dificultad, la velocidad y la racha.",
+    "intro": "Estos consejos de Exclusive Quiz empiezan por lo básico: eliges una categoría, respondes 15 preguntas con 20 segundos cada una y buscas la respuesta correcta entre cuatro opciones. Antes de seguir, un aviso importante: el juego está en inglés y turco, y por ahora no tiene preguntas en español. Además, dos jugadores con el mismo número de aciertos pueden sumar puntos muy distintos, porque también cuentan la dificultad, la velocidad y la racha. Si te defiendes en inglés, esta guía te explica cómo funciona una ronda, cómo se calculan los puntos, qué hace cada modo, cómo aprender de las respuestas incorrectas y cuándo usar la pista 50:50.",
     "sections": [
      {
       "h": "Cómo funciona una ronda de Exclusive Quiz",
       "p": [
-       "En la pantalla principal eliges una de diez categorías: geografía, ciencia, historia, naturaleza, deportes, cultura general, cine, música, literatura o tecnología. También puedes elegir el modo mixto para recibir preguntas al azar de todas las categorías. Como la app está en inglés y turco, en pantalla verás los nombres en uno de esos dos idiomas.",
+       "En la pantalla principal eliges una de diez categorías: geografía, ciencia, historia, naturaleza, deportes, cultura general, cine, música, literatura o tecnología. También puedes elegir la opción mixta para recibir preguntas al azar de todas las categorías. Como la app está en inglés y turco, en pantalla verás los nombres en uno de esos dos idiomas.",
        "Cada ronda tiene 15 preguntas que van de fácil a difícil: primero 5 fáciles, luego 5 medias y al final 5 difíciles. Tienes 20 segundos por pregunta y eliges una de cuatro respuestas. Cuando aciertas aparece una breve explicación, así ves por qué la respuesta es correcta o aprendes algo nuevo. Si se acaba el tiempo, la pregunta cuenta como fallada.",
        "Las preguntas no se repiten seguidas: el juego sigue eligiendo preguntas nuevas hasta que hayas visto todas las de esa dificultad. Si crees que una pregunta está mal, puedes reportarla con un toque."
       ]
@@ -1905,14 +1905,14 @@
      {
       "h": "Cómo se calculan los puntos en este juego de preguntas",
       "p": [
-       "En Exclusive Quiz cada acierto suma tres partes. La primera es la dificultad: una pregunta fácil vale 100 puntos, una media 150 y una difícil 200. La segunda es la velocidad: cuanto antes respondas, mayor es el bonus de velocidad, hasta +50, que baja en proporción al tiempo que queda. La tercera es la racha: a partir de 3 aciertos seguidos, cada acierto suma un bonus de racha de +25.",
-       "Un ejemplo: llevas una racha de cuatro aciertos y respondes una pregunta media con 10 segundos restantes. Recibes 150 puntos base, 25 de bonus de velocidad porque te queda la mitad del tiempo y 25 de bonus de racha: 200 puntos en total. Una respuesta incorrecta o un tiempo agotado no suma nada y reinicia la racha."
+       "En Exclusive Quiz, el valor de cada acierto tiene tres partes. La primera es la dificultad: una pregunta fácil vale 100 puntos, una media 150 y una difícil 200. La segunda es la velocidad: cuanto antes respondas, mayor es el bonus de velocidad, hasta +50, que baja en proporción al tiempo que queda. La tercera es la racha: a partir de 3 aciertos seguidos, cada acierto suma un bonus de racha de +25.",
+       "Un ejemplo: llevas una racha de cuatro aciertos y respondes una pregunta media con 10 segundos restantes. Recibes 150 puntos base, 25 de bonus de velocidad porque te queda la mitad del tiempo y 25 de bonus de racha: 200 puntos en total. Si fallas o se agota el tiempo, no sumas nada y la racha vuelve a cero."
       ]
      },
      {
       "h": "Modos de juego",
       "items": [
-       "Desafío diario (Daily challenge): hoy todos responden las mismas 15 preguntas. Tienes un intento al día, y jugar cada día alarga tu racha diaria.",
+       "Desafío diario (Daily challenge): cada día todos responden las mismas 15 preguntas. Tienes un intento al día, y jugar cada día alarga tu racha diaria.",
        "Muerte súbita (Sudden death): una serie de preguntas sin fin que va de fácil a difícil. El primer error termina la partida y tu puntuación es el número de aciertos seguidos. Una vez por partida puedes ver un anuncio corto para tener una segunda oportunidad.",
        "Contrarreloj (Time attack): responde bien todas las preguntas que puedas en 60 segundos. Cada fallo te quita 5 segundos. Aquí los puntos dependen solo de la dificultad y la racha; no hay bonus de velocidad, porque la velocidad ya es todo el juego.",
        "Mis errores (My mistakes): una ronda de repaso de hasta 15 preguntas que fallaste o en las que se te acabó el tiempo, ordenadas de fácil a difícil. Si aciertas una, sale de la lista."
@@ -1921,8 +1921,8 @@
      {
       "h": "Aprender de las respuestas incorrectas",
       "p": [
-       "Cuando fallas en Exclusive Quiz, el juego no te muestra la opción correcta. Es intencionado: si la respuesta apareciera enseguida, la memorizarías y seguirías sin más. En cambio, la pregunta pasa a tu lista de errores y tienes que encontrar la respuesta tú mismo. Una nota breve en pantalla te lo recuerda.",
-       "Jugar a menudo el modo de errores es la forma más sencilla de ampliar tu cultura general paso a paso. Si fallaste una pregunta, piensa un poco en el tema antes de que vuelva a salir; descarta las opciones una por una y busca por qué cada respuesta incorrecta lo es. Cuando aciertes, lee la explicación. La pregunta sale de la lista, y la tarjeta del modo en la pantalla principal muestra cuántas preguntas te siguen esperando."
+       "Cuando fallas en Exclusive Quiz, el juego no te muestra la opción correcta. Es intencionado: si la respuesta apareciera enseguida, la memorizarías y seguirías sin más. En cambio, la pregunta pasa a tu lista de Mis errores y tienes que encontrar la respuesta tú mismo. Una nota breve en pantalla te lo recuerda.",
+       "Jugar a menudo a Mis errores es la forma más sencilla de ampliar tu cultura general paso a paso. Si fallaste una pregunta, piensa un poco en el tema antes de que vuelva a salir; descarta las opciones una por una y busca por qué cada respuesta incorrecta lo es. Cuando aciertes, lee la explicación. La pregunta sale de la lista, y la tarjeta del modo en la pantalla principal muestra cuántas preguntas te siguen esperando."
       ]
      },
      {
@@ -1934,7 +1934,7 @@
        "No gastes pronto la pista gratis. Las preguntas fáciles valen 100 puntos y las difíciles 200, así que la pista rinde más en las cinco últimas.",
        "Si dudas entre dos respuestas, intenta descartar una tú primero. Guarda la pista para las preguntas en las que no tienes ni idea.",
        "Cuando tu racha pasa de 3, la pista vale más: un fallo también borra tu bonus de racha.",
-       "En muerte súbita un solo error termina la partida, así que las pistas valen todavía más; úsala en la primera pregunta que te genere dudas.",
+       "En muerte súbita un solo error termina la partida, así que cada pista vale todavía más; úsala en la primera pregunta que te genere dudas.",
        "En contrarreloj no hay pista 50:50; allí solo está el botón de +10 segundos.",
        "Guarda los +10 segundos para preguntas en las que sientes que sabes la respuesta pero necesitas un momento para recordarla."
       ]
@@ -1994,13 +1994,13 @@
       "h": "Bu şıklı genel kültür soruları nasıl seçildi?",
       "p": [
        "Exclusive Quiz'in soru bankasında her kategoride 600'den fazla soru var ve her soru kolay, orta ya da zor olarak işaretli. Bu sayfa için yalnızca zamanla eskimeyen sorular seçildi: rekorlar, nüfuslar ya da \"bugünkü\" durumlar gibi değişebilecek bilgiler bilerek dışarıda bırakıldı.",
-       "Zorluk etiketleri uygulamadaki tur düzenini yansıtır. Kolay sorular çoğu kişinin bir yerden duyduğu bilgilerdir, orta sorular biraz okuma ister, zor sorular ise kategorinin meraklılarını hedefler. Kendini ölçmek istiyorsan her kategoride üç sorudan kaçını bildiğini not et; zor soruları bilemiyorsan bu çok normal."
+       "Zorluk etiketleri uygulamadaki tur düzenini yansıtır. Kolay sorular çoğu kişinin bir yerden duyduğu bilgilerdir, orta sorular biraz okuma ister, zor sorular ise kategorinin meraklılarını hedefler. Kendini ölçmek istiyorsan her kategoride üç sorudan kaçını bildiğini not et; zor soruları bilememen gayet normal."
       ]
      },
      {
       "h": "Coğrafya soruları",
       "p": [
-       "Bayraklar, başkentler, dağlar ve göller: coğrafya soruları çoğu zaman haritaya bir kez dikkatle bakmış olmayı ödüllendirir.",
+       "Bayraklar, başkentler, dağlar ve göller: coğrafya soruları çoğu zaman haritaya bir kez dikkatle bakmış olanı ödüllendirir.",
        "1. Kolay: Hangi ülkenin bayrağı ortasında tek bir kırmızı daire bulunan beyaz bir bayraktır? A) Güney Kore; B) Japonya; C) Çin; D) Bangladeş.",
        "2. Orta: İnka şehri Machu Picchu hangi ülkededir? A) Şili; B) Bolivya; C) Peru; D) Ekvador.",
        "3. Zor: Dünyanın en uzun tatlı su gölü olan Afrika gölü hangisidir? A) Çad Gölü; B) Malavi Gölü; C) Victoria Gölü; D) Tanganika Gölü."
@@ -2022,7 +2022,7 @@
       "items": [
        "1. Doğru cevap: C) Karbondioksit. Gaz basınç altında çözünmüştür; şişe açılınca kabarcıklar hâlinde kaçar.",
        "2. Doğru cevap: C) Nükleer füzyon (kaynaşma). Güneş'in çekirdeğinde hidrojen çekirdekleri yaklaşık 15 milyon °C'de kaynaşıp helyuma dönüşür.",
-       "3. Doğru cevap: A) Polonyum ve radyum. Polonyum, Marie'nin anavatanı Polonya'nın adıyla anıldı."
+       "3. Doğru cevap: A) Polonyum ve radyum. Polonyum, adını Marie'nin anavatanı Polonya'dan aldı."
       ]
      },
      {
@@ -2036,7 +2036,7 @@
       "items": [
        "1. Doğru cevap: C) 1939. İkinci Dünya Savaşı, Almanya'nın 1 Eylül 1939'da Polonya'yı işgal etmesiyle başladı.",
        "2. Doğru cevap: D) Bayeux Duvar Halısı. Yaklaşık 70 m uzunluğundadır ve savaştan önce bir uğursuzluk işareti olarak Halley Kuyruklu Yıldızı'nı gösterir.",
-       "3. Doğru cevap: B) Wittenberg. Geleneğe göre onları 31 Ekim 1517'de Şato Kilisesi'nin kapısına çaktı."
+       "3. Doğru cevap: B) Wittenberg. Rivayete göre tezlerini 31 Ekim 1517'de Şato Kilisesi'nin kapısına çaktı."
       ]
      },
      {
@@ -2056,7 +2056,7 @@
      {
       "h": "Spor soruları",
       "p": [
-       "Spor soruları kural bilgisini, olimpiyat tarihini ve efsane oyuncuları karıştırır.",
+       "Spor soruları kural bilgisini, olimpiyat tarihini ve efsane oyuncuları bir araya getirir.",
        "1. Kolay: Fileyle ayrılmış bir masada küçük raketler ve hafif bir topla oynanan spor hangisidir? A) Squash; B) Badminton; C) Masa tenisi; D) Padel.",
        "2. Orta: Michael Jordan ve Magic Johnson'lı ABD erkek basketbol \"Rüya Takımı\" olimpiyat altınını hangi yıl kazandı? A) 1996; B) 1992; C) 1984; D) 2000.",
        "3. Zor: FIFA'nın yılın en güzel golüne verdiği ödül hangi oyuncunun adını taşır? A) Pelé; B) Ferenc Puskás; C) Alfredo Di Stéfano; D) Bobby Charlton."
@@ -2078,7 +2078,7 @@
       "items": [
        "1. Doğru cevap: C) Edvard Munch. Munch, 1893–1910 arasında Çığlık'ın birkaç farklı versiyonunu yaptı.",
        "2. Doğru cevap: B) Meksika. Meksika'nın bir Fransız ordusunu yendiği 1862 Puebla Muharebesi'ni anar.",
-       "3. Doğru cevap: A) İbrahim Müteferrika. İbrahim Müteferrika ilk Türkçe kitabı olan bir sözlüğü 1729'da bastı."
+       "3. Doğru cevap: A) İbrahim Müteferrika. İbrahim Müteferrika'nın bastığı ilk Türkçe kitap, 1729'da çıkan bir sözlüktü."
       ]
      },
      {
@@ -2090,7 +2090,7 @@
        "3. Zor: Steven Spielberg'in hangi filmi En İyi Film Oscar'ını kazandı? A) Jaws; B) E.T.; C) Schindler'in Listesi; D) Er Ryan'ı Kurtarmak."
       ],
       "items": [
-       "1. Doğru cevap: B) Alfred Hitchcock. Kendi filmlerinin çoğunda kısa bir görünüm (kamera hücresi) yaptı.",
+       "1. Doğru cevap: B) Alfred Hitchcock. Filmlerinin çoğunda kısa bir kameo rolüyle göründü.",
        "2. Doğru cevap: A) DeLorean. Doktor Brown zaman makinesini paslanmaz çelik bir DeLorean DMC-12'den yapar.",
        "3. Doğru cevap: C) Schindler'in Listesi. Schindler'in Listesi 1994'te yedi Oscar kazandı; Er Ryan'ı Kurtarmak ise En İyi Film'i Aşık Shakespeare'e kaptırdı."
       ]
@@ -2105,7 +2105,7 @@
       ],
       "items": [
        "1. Doğru cevap: A) Meksika. Mariachi müzisyenleri çoğu zaman gümüş süslemeli charro kıyafetleri ve geniş sombrerolar giyer.",
-       "2. Doğru cevap: C) 12. On iki yarım ses, bir Do'dan sonrakine kadar olan beyaz ve siyah tuşlara karşılık gelir.",
+       "2. Doğru cevap: C) 12. On iki yarım ses, bir Do'dan bir sonraki Do'ya uzanan on iki adımdır; her adım yan yana iki tuş (beyaz ya da siyah) arasındaki aralıktır.",
        "3. Doğru cevap: A) Fidelio. Beethoven eseri birkaç kez elden geçirdi; son sürümü 1814'te sahnelendi."
       ]
      },
@@ -2120,7 +2120,7 @@
       "items": [
        "1. Doğru cevap: B) Ernest Hemingway. Balıkçı Santiago'yu anlatan bu kısa roman, Hemingway'in Nobel kazanmasına katkı sağladı.",
        "2. Doğru cevap: B) Konuşan bir cırcır böceği. Disney, 1940 tarihli filminde karaktere Jiminy Cricket adını verdi.",
-       "3. Doğru cevap: B) Decameron. Giovanni Boccaccio onu 1348'deki Kara Ölüm'den sonra yazdı."
+       "3. Doğru cevap: B) Decameron. Giovanni Boccaccio eseri 1348'deki Kara Ölüm'den sonra yazdı."
       ]
      },
      {
@@ -2170,8 +2170,8 @@
       "a": "Uygulamadaki her tur kolaydan zora ilerler: 5 kolay, 5 orta ve 5 zor soru. Zor sorular daha çok puan getirir; bu sayfada da her kategoride bu üç seviyeden birer soru var."
      },
      {
-      "q": "Bilgi yarışması soruları olarak arkadaşlarımla kullanabilir miyim?",
-      "a": "Tabii. Soruları sesli oku, herkes cevabını bir kâğıda yazsın, sonra cevap listesine birlikte bakın. Açıklamaları okumak tartışmayı da kısaltır."
+      "q": "Bu soruları arkadaşlarımla bilgi yarışmasında kullanabilir miyim?",
+      "a": "Tabii. Soruları sesli oku, herkes cevabını bir kâğıda yazsın, sonra cevap listesine birlikte bakın. Açıklamalar olası tartışmaları da tatlıya bağlar."
      },
      {
       "q": "Uygulamada kaç kategori var?",
@@ -2182,7 +2182,7 @@
       "a": "Evet, Google Play'den ücretsiz indirilir. Uygulama reklam içerir; ek 50:50 ipucu için reklam izlemek isteğe bağlıdır."
      },
      {
-      "q": "Bir sorunun cevabı hatalıysa ne yapabilirim?",
+      "q": "Bir cevabın hatalı olduğunu düşünüyorsan ne yapabilirsin?",
       "a": "Uygulamada cevaptan sonra çıkan kartta soruyu tek dokunuşla bildirebilirsin."
      }
     ]
@@ -2192,7 +2192,7 @@
     "description": "30 multiple choice general knowledge questions and answers in 10 categories, from easy to hard, each with a short explanation from the app.",
     "crumb": "Trivia questions",
     "eyebrow": "Exclusive Quiz guide",
-    "h1": "General knowledge questions and answers: 30 multiple choice trivia questions",
+    "h1": "General knowledge questions and answers: 30 multiple-choice trivia questions",
     "lead": "Answer first, then check the answer key.",
     "intro": "Here are 30 general knowledge questions and answers from 10 categories: one easy, one medium and one hard question in each. Every question comes from the Exclusive Quiz question bank, with the same options and explanations you see in the app. In each section, read the four options, settle on your answer, then check the list below. Running a quiz night? Read the questions aloud and keep the answers for the end.",
     "sections": [
@@ -2234,15 +2234,15 @@
      {
       "h": "History questions",
       "p": [
-       "In history questions, knowing where and why something happened helps more than memorising dates.",
+       "In history questions, knowing where and why something happened helps more than memorizing dates.",
        "1. Easy: In which year did World War II begin? A) 1914; B) 1937; C) 1939; D) 1941.",
        "2. Medium: Which famous embroidered cloth tells the story of the Norman conquest of England? A) The Shroud of Turin; B) The Book of Kells; C) The Domesday Book; D) The Bayeux Tapestry.",
        "3. Hard: In which German town did Martin Luther publish his 95 theses? A) Berlin; B) Wittenberg; C) Worms; D) Leipzig."
       ],
       "items": [
-       "1. Answer: C) 1939. World War II began when Germany invaded Poland on 1 September 1939.",
+       "1. Answer: C) 1939. World War II began when Germany invaded Poland on September 1, 1939.",
        "2. Answer: D) The Bayeux Tapestry. It is about 70 m long and shows Halley's Comet as an omen before the battle.",
-       "3. Answer: B) Wittenberg. Tradition says he nailed them to the door of the Castle Church on 31 October 1517."
+       "3. Answer: B) Wittenberg. Tradition says he nailed them to the door of the Castle Church on October 31, 1517."
       ]
      },
      {
@@ -2311,7 +2311,7 @@
       ],
       "items": [
        "1. Answer: A) Mexico. Mariachi musicians often wear silver-studded charro suits and wide sombreros.",
-       "2. Answer: C) 12. The twelve semitones correspond to the white and black keys from one C to the next.",
+       "2. Answer: C) 12. An octave spans twelve semitone steps from one C to the next; each step is the gap between two neighboring keys, white or black.",
        "3. Answer: A) Fidelio. Beethoven revised it several times; the final version premiered in 1814."
       ]
      },
@@ -2340,11 +2340,11 @@
       "items": [
        "1. Answer: C) Japan. The first Shinkansen line, between Tokyo and Osaka, opened in 1964 for the Tokyo Olympics.",
        "2. Answer: C) Helicopter. Drawn in the 1480s, the aerial screw was meant to rise by spinning a linen-covered spiral.",
-       "3. Answer: C) Karel Čapek. The play \"R.U.R.\" used \"robot\" from the Czech \"robota\", meaning forced labour; his brother Josef suggested the word."
+       "3. Answer: C) Karel Čapek. The play \"R.U.R.\" used \"robot\" from the Czech \"robota\", meaning forced labor; his brother Josef suggested the word."
       ]
      },
      {
-      "h": "Easy vs hard multiple choice questions",
+      "h": "Easy vs. hard multiple-choice questions",
       "p": [
        "Easy questions usually ask for one fact: a flag, a year, a name. In hard questions the options sit close together; Victoria, Malawi and Tanganyika are all lakes in the same region, and Kafka and Čapek both lived in Prague. That is why ruling out the options you are sure about is as useful as knowing the answer outright.",
        "When you miss a question, reading the explanation pays off the next time something similar comes up. Anyone who learns about the Battle of Puebla once will not miss the Cinco de Mayo question again."
@@ -2361,8 +2361,8 @@
        "With a streak of 3 or more, every correct answer earns a +25 streak bonus.",
        "The 50:50 hint removes two wrong options; the first hint in a round is free and up to three more unlock with an optional short ad.",
        "Questions do not repeat back to back; new ones are picked until you have seen every question of that difficulty.",
-       "The daily challenge gives everyone the same 15 questions each day, while sudden death and time attack change the pace.",
-       "The app plays offline with no account, and you can switch between English and Turkish questions in the game."
+       "The daily challenge gives everyone the same 15 questions each day, while Sudden death and Time attack change the pace.",
+       "The app works offline with no account needed, and you can switch between English and Turkish questions in the game."
       ]
      }
     ],
@@ -2517,7 +2517,7 @@
       ],
       "items": [
        "1. Respuesta: A) México. Los mariachis suelen vestir trajes de charro con adornos plateados y sombreros de ala ancha.",
-       "2. Respuesta: C) 12. Los doce semitonos corresponden a las teclas blancas y negras que hay de un do al siguiente.",
+       "2. Respuesta: C) 12. Una octava abarca doce pasos de semitono de un do al siguiente; cada paso es la distancia entre dos teclas vecinas, blancas o negras.",
        "3. Respuesta: A) Fidelio. Beethoven la revisó varias veces; la versión final se estrenó en 1814."
       ]
      },
@@ -2552,7 +2552,7 @@
      {
       "h": "Preguntas fáciles y difíciles: qué cambia",
       "p": [
-       "Las preguntas fáciles suelen pedir un solo dato: una bandera, un año, un nombre. En las difíciles las opciones se parecen mucho; Victoria, Malaui y Tanganica son lagos de la misma región, y Kafka y Čapek vivieron en la misma ciudad. Por eso descartar las opciones que seguro son incorrectas sirve tanto como saber la respuesta.",
+       "Las preguntas fáciles suelen pedir un solo dato: una bandera, un año, un nombre. En las difíciles las opciones se parecen mucho; Victoria, Malaui y Tanganica son lagos de la misma región, y Kafka y Čapek vivieron en la misma ciudad. Por eso, descartar las opciones que sabes con seguridad que son incorrectas sirve tanto como saber la respuesta.",
        "Cuando fallas una pregunta, leer la explicación te ayuda la próxima vez que aparezca algo parecido. Quien aprende una vez lo de la batalla de Puebla ya no falla la pregunta del Cinco de Mayo."
       ]
      },
@@ -2563,8 +2563,8 @@
        "Después de cada acierto ves una breve explicación. Si fallas, la opción correcta no se muestra: la pregunta pasa a \"Mis errores\" para que encuentres la respuesta por tu cuenta más tarde. Cuando la aciertas, sale de la lista."
       ],
       "items": [
-       "Puntos: 100 por una pregunta fácil, 150 por una media y 200 por una difícil, más un bono de rapidez de hasta +50.",
-       "Con una racha de 3 aciertos o más, cada respuesta correcta suma +25 de bono de racha.",
+       "Puntos: 100 por una pregunta fácil, 150 por una media y 200 por una difícil, más un bonus de velocidad de hasta +50.",
+       "Con una racha de 3 aciertos o más, cada respuesta correcta suma +25 de bonus de racha.",
        "La pista 50:50 quita dos opciones incorrectas; la primera pista de cada ronda es gratis y hasta tres más se desbloquean con un anuncio corto opcional.",
        "Las preguntas no se repiten seguidas; se eligen preguntas nuevas hasta que hayas visto todas las de ese nivel.",
        "En el desafío diario todos reciben las mismas 15 preguntas cada día; muerte súbita y contrarreloj cambian el ritmo.",
@@ -2606,32 +2606,32 @@
     "eyebrow": "Exclusive Quiz rehberi",
     "h1": "Genel kültür nasıl geliştirilir? Günde 10 dakikalık bir yöntem",
     "lead": "Az ama her gün: bilgi birikimle büyür.",
-    "intro": "Genel kültür nasıl geliştirilir sorusunun kısa cevabı şu: az ama düzenli çalışarak. Saatlerce ansiklopedi okumak yerine her gün 10 dakika ayırıp yeni bilgiyi görmek, eskisini tekrar etmek ve bilemediklerini not etmek çok daha kalıcı bir birikim sağlar. Bu rehberde genel kültürü artırmak için uygulayabileceğin adım adım bir yöntem, haftalık bir plan ve bu yönteme uyan bir bilgi yarışması uygulamasının hangi özelliklerinin işine yarayacağı var.",
+    "intro": "Genel kültür nasıl geliştirilir sorusunun kısa cevabı şu: az ama düzenli çalışarak. Saatlerce ansiklopedi okumak yerine her gün 10 dakika ayırıp yeni bilgiyi görmek, eskisini tekrar etmek ve bilemediklerini not etmek çok daha kalıcı bir birikim sağlar. Bu rehberde genel kültürü artırmak için adım adım uygulayabileceğin bir yöntem, haftalık bir plan ve bir bilgi yarışması uygulamasının bu yöntemde hangi özellikleriyle işine yarayacağını bulacaksın.",
     "sections": [
      {
       "h": "Neden günde 10 dakika?",
       "p": [
-       "Genel kültür, birbirinden bağımsız binlerce küçük bilginin birikimidir. Bu tür bilgiyi tek oturumda yığmak yerine kısa ve sık oturumlara bölmek, hem sürdürmesi kolay hem de akılda kalıcıdır. On dakika, bir otobüs yolculuğuna ya da kahve molasına sığar; bu yüzden \"bugün vaktim yok\" bahanesi pek işlemez.",
-       "Önemli olan süreyi uzatmak değil, zinciri koparmamaktır. Haftada bir gün iki saat çalışan biri yerine her gün 10 dakika ayıran biri, aynı bilgiyle daha çok kez karşılaştığı için daha fazlasını hatırlar."
+       "Genel kültür, birbirinden bağımsız binlerce küçük bilginin birikimidir. Bu tür bilgiyi tek oturumda yığmak yerine kısa ve sık oturumlara yaymak hem daha kolay sürdürülür hem de akılda daha iyi kalır. On dakika, bir otobüs yolculuğuna ya da kahve molasına sığar; bu yüzden \"bugün vaktim yok\" bahanesi pek işlemez.",
+       "Önemli olan süreyi uzatmak değil, zinciri koparmamaktır. Her gün 10 dakika ayıran biri, haftada bir gün iki saat çalışan birine göre aynı bilgiyle daha sık karşılaşır ve bu yüzden daha fazlasını hatırlar."
       ],
       "items": [
        "İlk 2 dakika: dün ya da birkaç gün önce bilemediğin soruları tekrar et.",
        "Sonraki 5 dakika: yeni sorular çöz ya da yeni bir konu oku.",
-       "Son 3 dakika: bugün öğrendiğin ve seni şaşırtan bir iki bilgiyi kısa notlarla yaz."
+       "Son 3 dakika: bugün öğrendiğin ve seni şaşırtan bir iki bilgiyi kısaca not al."
       ]
      },
      {
       "h": "Aralıklı tekrar: unutmaya başladığın anda hatırla",
       "p": [
        "Aralıklı tekrar, bir bilgiyi giderek uzayan aralıklarla yeniden görmek demektir: öğrendiğin günün ertesi, birkaç gün sonra, sonra bir hafta sonra. Bilgiyi tam unutmak üzereyken hatırlamaya çalışmak, onu her seferinde biraz daha sağlamlaştırır. Bu, öğrenme üzerine yapılan çalışmalarda en sık tekrarlanan bulgulardan biridir.",
-       "Uygulamada bunu karmaşık bir sistemle yapmana gerek yok. Bilemediğin soruları bir listede topla ve listeyi düzenli olarak yeniden çöz. Doğru bildiğin soruyu listeden çıkar, hâlâ bilemediğini bırak. Liste zamanla küçülür ve geriye gerçekten zor olanlar kalır."
+       "Bunun için karmaşık bir sisteme gerek yok. Bilemediğin soruları bir listede topla ve listeyi düzenli olarak yeniden çöz. Doğru bildiğin soruyu listeden çıkar, hâlâ bilemediğini bırak. Liste zamanla küçülür ve geriye gerçekten zor olanlar kalır."
       ]
      },
      {
       "h": "Kategorileri dengele",
       "p": [
-       "Çoğumuz zaten sevdiğimiz konulara yöneliriz: futbolu seven spor sorularını, film meraklısı sinema sorularını çözer. Bu keyiflidir ama genel kültürü artırmak için zayıf olduğun alanlara da düzenli olarak zaman ayırman gerekir. Genel kültür kelimesindeki \"genel\" tam olarak bunu anlatır.",
-       "Basit bir kural işe yarar: her gün bir güçlü, bir zayıf kategoriye bak. Zayıf kategoride az doğru yapmak cesaret kırıcı olabilir; o yüzden önce kolay sorulardan başla, bildiklerin arttıkça zorlara geç."
+       "Çoğumuz zaten sevdiğimiz konulara yöneliriz: futbolu seven spor sorularını, film meraklısı sinema sorularını çözer. Bu keyiflidir ama genel kültürü artırmak için zayıf olduğun alanlara da düzenli olarak zaman ayırman gerekir. Genel kültür ifadesindeki \"genel\" tam olarak bunu anlatır.",
+       "Basit bir kural işe yarar: her gün bir güçlü, bir zayıf kategoriye bak. Zayıf kategoride az soru bilmek cesaret kırıcı olabilir; o yüzden önce kolay sorulardan başla, bildiklerin arttıkça zorlara geç."
       ],
       "items": [
        "Coğrafya ve tarihi birlikte çalış: bir olayın nerede yaşandığını bilmek, ne zaman yaşandığını hatırlamayı kolaylaştırır.",
@@ -2664,7 +2664,7 @@
       "h": "Arkadaşlarla bilgi yarışması yap",
       "p": [
        "Bilgiyi başkasına sormak ya da anlatmak, onu kendi aklında da sağlamlaştırır. Arkadaşlarınla ya da ailenle yapacağın küçük bir bilgi yarışması, çalışmayı oyuna dönüştürür. Herkes sırayla soru okur, cevaplar kâğıda yazılır, sonunda puanlar toplanır.",
-       "Ortak bir ölçü de motivasyonu artırır. Aynı soruları cevaplayıp skorları karşılaştırmak, kimin hangi kategoride güçlü olduğunu gösterir ve bir sonraki hafta için hedef koyar."
+       "Ortak bir ölçü de motivasyonu artırır. Aynı soruları cevaplayıp skorları karşılaştırmak, kimin hangi kategoride güçlü olduğunu gösterir ve sana bir sonraki hafta için bir hedef verir."
       ]
      },
      {
@@ -2676,7 +2676,7 @@
        "Yanlışlarım: yanlış cevapladığın ya da süresi dolan sorular burada toplanır. Yanlış cevapta doğru şık gösterilmez, cevabı tekrar turunda kendin bulursun; doğru bildiğin soru listeden çıkar.",
        "Günlük yarışma: her gün herkese aynı 15 soru gelir ve günde tek hakkın vardır. Her gün oynadıkça günlük serin büyür; arkadaşlarınla aynı soruların skorunu karşılaştırabilirsin.",
        "10 kategori ve karışık tur: Coğrafya, Bilim, Tarih, Doğa, Spor, Genel kültür, Sinema, Müzik, Edebiyat ve Teknoloji arasında seçim yaparak kategorileri dengeleyebilirsin.",
-       "Kısa açıklamalar: doğru bildiğin her sorunun ardından kısa bir açıklama çıkar; bu da okumaya devam etmek için iyi bir ipucu verir.",
+       "Kısa açıklamalar: doğru bildiğin her sorunun ardından kısa bir açıklama çıkar; bu da okumaya devam etmen için iyi bir başlangıç noktasıdır.",
        "Kategori rekorları: her kategoride ayrı kişisel rekor tutulur, böylece zayıf alanlarını görebilirsin.",
        "Tekrarsız sorular: aynı sorular arka arkaya gelmez; bir zorluk seviyesindeki tüm soruları görene kadar yeni sorular seçilir.",
        "Kolaydan zora tur: her tur 5 kolay, 5 orta ve 5 zor sorudan oluşur, her soru için 20 saniyen var.",
@@ -2698,8 +2698,8 @@
      {
       "h": "İlerlemeni ölç",
       "p": [
-       "İlerlemeyi görmek, devam etmenin en iyi yakıtıdır. Her kategoride en iyi skorunu ve yanlış listenin boyunu takip et. Liste küçülüyorsa ve zayıf kategorilerdeki skorların yükseliyorsa yöntem işliyor demektir.",
-       "Aynı zamanda gerçek hayatta fark ettiğin anları da say: bir haberde geçen ülkeyi haritada hemen bulmak, bir filmde geçen tarihî olayı tanımak. Genel kültürün asıl amacı yarışma kazanmak değil, dünyayı biraz daha iyi anlamaktır."
+       "İlerlemeyi görmek, devam etmenin en iyi yakıtıdır. Her kategoride en iyi skorunu ve Yanlışlarım listesinin uzunluğunu takip et. Liste küçülüyorsa ve zayıf kategorilerdeki skorların yükseliyorsa yöntem işliyor demektir.",
+       "Gerçek hayattaki küçük başarı anlarını da say: bir haberde geçen ülkeyi haritada hemen bulmak, bir filmde geçen tarihî olayı tanımak. Genel kültürün asıl amacı yarışma kazanmak değil, dünyayı biraz daha iyi anlamaktır."
       ]
      },
      {
@@ -2741,15 +2741,15 @@
     "description": "How to improve general knowledge in 10 minutes a day: spaced repetition, balanced topics, learning from mistakes, reading habits and quizzing with friends.",
     "crumb": "Improve general knowledge",
     "eyebrow": "Exclusive Quiz guide",
-    "h1": "How to improve general knowledge: a 10-minutes-a-day method",
-    "lead": "A little every day: what you know grows by adding up.",
+    "h1": "How to improve general knowledge: a 10-minute-a-day method",
+    "lead": "A little every day: that is how knowledge adds up.",
     "intro": "The short answer to how to improve general knowledge is this: a little, but regularly. Instead of reading an encyclopedia for hours, spend 10 minutes a day seeing something new, revisiting what you learned before and writing down what you missed. This guide gives you a practical step-by-step method, a weekly plan and a look at which features of a trivia app actually help you follow it.",
     "sections": [
      {
       "h": "Why 10 minutes a day?",
       "p": [
        "General knowledge is thousands of small, separate facts added together. Splitting that kind of learning into short, frequent sessions is easier to keep up and easier to remember than cramming. Ten minutes fits into a bus ride or a coffee break, so \"no time today\" rarely holds up.",
-       "What matters is not the length of a session but not breaking the chain. Someone who studies 10 minutes every day meets the same facts more often than someone who studies two hours once a week, and remembers more of them."
+       "What matters is not how long each session lasts but keeping the chain unbroken. Someone who studies 10 minutes every day meets the same facts more often than someone who studies two hours once a week, and remembers more of them."
       ],
       "items": [
        "First 2 minutes: revisit questions you missed yesterday or a few days ago.",
@@ -2767,12 +2767,12 @@
      {
       "h": "Balance your categories",
       "p": [
-       "Most of us drift towards topics we already like: football fans answer sports questions, film buffs answer film questions. That is fun, but to broaden what you know you also need regular time on the areas where you are weak. That is what the \"general\" in general knowledge means.",
+       "Most of us drift toward topics we already like: football fans answer sports questions, film buffs answer film questions. That is fun, but to broaden what you know you also need regular time on the areas where you are weak. That is what the \"general\" in general knowledge means.",
        "A simple rule works: every day, look at one strong category and one weak one. Getting few right in a weak category can be discouraging, so start with easy questions and move to harder ones as you learn more."
       ],
       "items": [
        "Study geography and history together: knowing where something happened makes it easier to remember when.",
-       "In science and nature, ask \"why\"; people who understand the mechanism remember longer than people who memorise the answer.",
+       "In science and nature, ask \"why\"; people who understand the mechanism remember longer than people who memorize the answer.",
        "In film, music and literature, learn the period and country along with the work.",
        "In fast-changing areas like technology and sports, focus on lasting facts: inventions, rules, historic firsts."
       ]
@@ -2800,7 +2800,7 @@
      {
       "h": "Quiz with friends",
       "p": [
-       "Asking or explaining a fact to someone else makes it stick in your own mind as well. A small quiz with friends or family turns study into a game. Everyone takes turns reading a question, answers go on paper and scores are added up at the end.",
+       "Quizzing someone on a fact, or explaining it to them, makes it stick in your own mind as well. A small quiz with friends or family turns study into a game. Everyone takes turns reading a question, answers go on paper and scores are added up at the end.",
        "A shared yardstick also helps motivation. Answering the same questions and comparing scores shows who is strong in which category and gives you a target for next week."
       ]
      },
@@ -2817,7 +2817,7 @@
        "Category records: a personal best is kept for each category, so you can see where you are weaker.",
        "No back-to-back repeats: new questions are picked until you have seen every question of that difficulty.",
        "Easy-to-hard rounds: every round has 5 easy, 5 medium and 5 hard questions, with 20 seconds for each.",
-       "Time attack and sudden death: 60-second runs or runs that end at the first mistake when you want a change of pace."
+       "Time attack and Sudden death: 60-second runs or runs that end at the first mistake when you want a change of pace."
       ]
      },
      {
@@ -2836,16 +2836,16 @@
       "h": "Track your progress",
       "p": [
        "Seeing progress is the best fuel for keeping going. Track your best score in each category and the length of your mistakes list. If the list is shrinking and your scores in weak categories are rising, the method is working.",
-       "Count real-life moments too: finding a country from the news on the map straight away, or recognising a historical event in a film. The real point of general knowledge is not winning quizzes but understanding the world a little better."
+       "Count real-life moments too: finding a country from the news on the map straight away, or recognizing a historical event in a film. The real point of general knowledge is not winning quizzes but understanding the world a little better."
       ]
      },
      {
       "h": "Common mistakes",
       "items": [
-       "Loading too much in one session and then taking a week off.",
-       "Only answering questions in your favourite categories.",
+       "Cramming too much into one session and then taking a week off.",
+       "Only answering questions in your favorite categories.",
        "Glancing at the answer to a missed question and moving on without revisiting it.",
-       "Memorising facts that change (records, populations, current titles) and neglecting lasting ones.",
+       "Memorizing facts that change (records, populations, current titles) and neglecting lasting ones.",
        "Rushing; thinking about a question is part of remembering the answer."
       ]
      }
@@ -2860,7 +2860,7 @@
       "a": "Combine a few things rather than relying on one source: answering questions shows your gaps, short reading adds new facts, and quizzing with friends makes you repeat them."
      },
      {
-      "q": "Should I memorise the questions I get wrong?",
+      "q": "Should I memorize the questions I get wrong?",
       "a": "Try to learn the reason instead. If you know the story behind an answer, you can also handle a similar question. Then try it again within a few days."
      },
      {
@@ -2880,7 +2880,7 @@
     "eyebrow": "Guía de Exclusive Quiz",
     "h1": "Cómo mejorar la cultura general: un método de 10 minutos al día",
     "lead": "Poco pero cada día: lo que sabes crece sumando.",
-    "intro": "La respuesta corta a cómo mejorar la cultura general es esta: poco, pero con constancia. En lugar de leer una enciclopedia durante horas, dedica 10 minutos al día a ver algo nuevo, repasar lo que ya aprendiste y apuntar lo que fallaste. En esta guía tienes un método práctico paso a paso, un plan semanal y qué funciones de un juego de preguntas te ayudan de verdad a seguirlo.",
+    "intro": "La respuesta corta a cómo mejorar la cultura general es esta: poco, pero con constancia. En lugar de leer una enciclopedia durante horas, dedica 10 minutos al día a ver algo nuevo, repasar lo que ya aprendiste y apuntar lo que fallaste. En esta guía tienes un método práctico paso a paso, un plan semanal y un repaso de las funciones de un juego de preguntas que de verdad te ayudan a seguirlo.",
     "sections": [
      {
       "h": "¿Por qué 10 minutos al día?",
@@ -2904,7 +2904,7 @@
      {
       "h": "Equilibra las categorías",
       "p": [
-       "Casi todos tendemos a los temas que ya nos gustan: quien sigue el fútbol responde preguntas de deportes y quien ama el cine, preguntas de cine. Es divertido, pero para saber un poco de todo también hay que dedicar tiempo a las áreas flojas. Eso es justo lo que significa \"general\".",
+       "Casi todos nos inclinamos por los temas que ya nos gustan: quien sigue el fútbol responde preguntas de deportes y quien ama el cine, preguntas de cine. Es divertido, pero para saber un poco de todo también hay que dedicar tiempo a las áreas flojas. Eso es justo lo que significa \"general\".",
        "Una regla sencilla funciona: cada día, una categoría fuerte y una débil. Acertar poco en una categoría débil puede desanimar, así que empieza por las preguntas fáciles y pasa a las difíciles a medida que aprendes."
       ],
       "items": [
@@ -2937,18 +2937,18 @@
      {
       "h": "Juega a las preguntas con amigos",
       "p": [
-       "Preguntar o explicar un dato a otra persona también lo fija en tu memoria. Un pequeño juego de preguntas con amigos o con la familia convierte el estudio en un juego. Cada uno lee una pregunta por turnos, las respuestas se apuntan en un papel y al final se suman los puntos.",
+       "Preguntar o explicar un dato a otra persona también lo fija en tu memoria. Una pequeña ronda de preguntas con amigos o con la familia convierte el estudio en un juego. Cada uno lee una pregunta por turnos, las respuestas se apuntan en un papel y al final se suman los puntos.",
        "Tener una medida común también motiva. Responder las mismas preguntas y comparar resultados muestra quién es fuerte en cada categoría y te da un objetivo para la semana siguiente."
       ]
      },
      {
       "h": "Apps para mejorar la cultura general: cómo ayuda Exclusive Quiz",
       "p": [
-       "Un juego de preguntas es una forma sencilla de llevar este método al día a día, siempre que te haga repasar y no olvide tus errores. Exclusive Quiz es un juego de preguntas de cultura general que hacemos nosotros; dentro de la app las preguntas están en inglés y turco. Estas funciones encajan con los pasos anteriores:"
+       "Un juego de preguntas es una forma sencilla de llevar este método al día a día, siempre que te haga repasar y no olvide tus errores. Exclusive Quiz es un juego de preguntas de cultura general creado por nuestro estudio; dentro de la app las preguntas están en inglés y turco. Estas funciones encajan con los pasos anteriores:"
       ],
       "items": [
        "Mis errores: aquí se reúnen las preguntas que fallaste o en las que se te acabó el tiempo. Tras un fallo no se muestra la opción correcta, así que la encuentras tú en una ronda de repaso; cuando la aciertas, sale de la lista.",
-       "Desafío diario: todos reciben las mismas 15 preguntas cada día y hay un intento por día. Si juegas a diario, crece tu racha diaria, y puedes comparar resultados con amigos sobre las mismas preguntas.",
+       "Desafío diario: todos reciben las mismas 15 preguntas cada día y hay un intento por día. Si juegas a diario, tu racha diaria crece, y puedes comparar resultados con amigos sobre las mismas preguntas.",
        "10 categorías y rondas mixtas: elige entre Geografía, Ciencia, Historia, Naturaleza, Deportes, Cultura general, Cine, Música, Literatura y Tecnología para equilibrar tu práctica.",
        "Explicaciones breves: después de cada acierto aparece una breve explicación, una buena pista para seguir leyendo.",
        "Récords por categoría: se guarda tu mejor marca en cada categoría, así ves dónde estás más flojo.",
@@ -2983,7 +2983,7 @@
        "Responder solo preguntas de tus categorías favoritas.",
        "Mirar la respuesta de una pregunta fallada y seguir sin volver a ella.",
        "Memorizar datos que cambian (récords, poblaciones, títulos actuales) y descuidar los que duran.",
-       "Ir con prisa; pensar una pregunta forma parte de recordar la respuesta."
+       "Ir con prisa; pensar en una pregunta forma parte de recordar la respuesta."
       ]
      }
     ],
