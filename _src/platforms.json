@@ -30,7 +30,8 @@
   "legion-charge": {
    "package": "com.exclusivellm.legioncharge",
    "android": "test",
-   "ios": "yok"
+   "ios": "yakinda",
+   "appstore_id": "6840451740"
   },
   "neon-eco-grid": {
    "package": "com.exclusivellm.neonecogrid",
