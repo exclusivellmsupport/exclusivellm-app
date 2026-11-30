@@ -150,5 +150,11 @@
  "x-appstore-1201": {"package": null, "platform": "x", "hedef": "site", "dil": "tr", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) kaydırmalı görsel paylaşımı, 01.12.2026"},
  "x-appstore-1201-en": {"package": null, "platform": "x", "hedef": "site", "dil": "en", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) kaydırmalı görsel paylaşımı, 01.12.2026"},
  "ig-appstore-1201": {"package": null, "platform": "instagram", "hedef": "site", "dil": "tr", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) kaydırmalı görsel paylaşımı, 01.12.2026"},
- "fb-appstore-1130": {"package": null, "platform": "facebook", "hedef": "site", "dil": "tr", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) Facebook kaydırmalı gönderisi ilk yorum, 30.11.2026"}
+ "fb-appstore-1130": {"package": null, "platform": "facebook", "hedef": "site", "dil": "tr", "not": "'Yakında App Store'da' 5 iOS oyunu (BlockNest, CookTour, Sudora, Topple Isles, Wordsky) Facebook kaydırmalı gönderisi ilk yorum, 30.11.2026"},
+ "yt-exstudio-1201": {"package": "com.exclusivellm.mediastudio", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "ExStudio \"Bad Times\" vokal kapatma kısası (Google Play), 1.12.2026"},
+ "yt-exstudio-1201-en": {"package": "com.exclusivellm.mediastudio", "platform": "youtube", "hedef": "play", "dil": "en", "not": "ExStudio \"Bad Times\" vokal kapatma kısası (Google Play), 1.12.2026"},
+ "x-exstudio-1201": {"package": "com.exclusivellm.mediastudio", "platform": "x", "hedef": "play", "dil": "tr", "not": "ExStudio \"Bad Times\" vokal kapatma kısası (Google Play), 1.12.2026"},
+ "x-exstudio-1201-en": {"package": "com.exclusivellm.mediastudio", "platform": "x", "hedef": "play", "dil": "en", "not": "ExStudio \"Bad Times\" vokal kapatma kısası (Google Play), 1.12.2026"},
+ "ig-exstudio-1201": {"package": "com.exclusivellm.mediastudio", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "ExStudio \"Bad Times\" vokal kapatma kısası (Google Play), 1.12.2026"},
+ "fb-exstudio-1201": {"package": "com.exclusivellm.mediastudio", "platform": "facebook", "hedef": "play", "dil": "tr", "not": "ExStudio \"Bad Times\" vokal kapatma kısası (Google Play), 1.12.2026"}
 }
