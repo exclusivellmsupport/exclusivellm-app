@@ -12,8 +12,8 @@
   "hash": "039ba0c7e34642a75da31bf53d7b3376607dae18"
  },
  "block-four/index.html": {
-  "date": "2026-11-29",
-  "hash": "3eb87b03141928900b60565d56b30b4523a5ed82"
+  "date": "2026-11-30",
+  "hash": "3eebcef7633aa87d04abee803599f1284b033709"
  },
  "block-puzzle-games/index.html": {
   "date": "2026-11-28",
@@ -24,8 +24,8 @@
   "hash": "0a43e5cce0789d69170b179b648ca656db2696c7"
  },
  "blocknest/index.html": {
-  "date": "2026-11-29",
-  "hash": "c71b10ca4c45e8d0f800c76bf72d375192a6e525"
+  "date": "2026-11-30",
+  "hash": "5fd5091ff52cac2cd192fbf1a51f0447932b276e"
  },
  "color-sort-tips/index.html": {
   "date": "2026-11-29",
@@ -44,8 +44,8 @@
   "hash": "d06fec411500952363c2b8811bb725b87224d8bb"
  },
  "en/block-four/index.html": {
-  "date": "2026-11-29",
-  "hash": "53ef7ec16a769a6eed3144847d75cfa097d7ad39"
+  "date": "2026-11-30",
+  "hash": "93cf5812872f4c0eaf9123c44afd0a7b2eb83423"
  },
  "en/block-puzzle-games/index.html": {
   "date": "2026-11-28",
@@ -56,8 +56,8 @@
   "hash": "8f3cc94b99d7b7a07088c89ee784fdc28783574f"
  },
  "en/blocknest/index.html": {
-  "date": "2026-11-29",
-  "hash": "9242fd00d311cd2325f0c4fe1e247b47a36280fc"
+  "date": "2026-11-30",
+  "hash": "09c2f06949cfd9f947c9aa1affb91be63d042d86"
  },
  "en/color-sort-tips/index.html": {
   "date": "2026-11-29",
@@ -68,12 +68,12 @@
   "hash": "a1844931ff52126ee7f6b7320f3927416cbbf629"
  },
  "en/exclusive-quiz/index.html": {
-  "date": "2026-11-29",
-  "hash": "940cc5b336ab1e537a44aebc9ec712e4a2ac00f1"
+  "date": "2026-11-30",
+  "hash": "7a76c3d09d9e1a3b2f86c26177375b185481d835"
  },
  "en/exstudio/index.html": {
-  "date": "2026-11-29",
-  "hash": "8f5e9ca6774db7f6753b1299d078601df93a6d30"
+  "date": "2026-11-30",
+  "hash": "f77ecb288e9272a66e552f1b8705be63f0608afe"
  },
  "en/falling-blocks-guide/index.html": {
   "date": "2026-11-29",
@@ -119,6 +119,10 @@
   "date": "2026-11-29",
   "hash": "4c8964fb22d65d09be0479d500f0d852fb401383"
  },
+ "en/privacy/index.html": {
+  "date": "2026-11-30",
+  "hash": "2efc9f5eafedc19834abaec0f497dbb23f61751d"
+ },
  "en/updates/index.html": {
   "date": "2026-11-29",
   "hash": "1ca0dcf39f2f1d7515fe9b6112f88a6395928dbe"
@@ -128,8 +132,8 @@
   "hash": "895b7ddb1d9d5b937d240803c38ac45935a6bb7d"
  },
  "en/woodora-classic/index.html": {
-  "date": "2026-11-29",
-  "hash": "0b54e51dbc9db466dfa4956781ca44e2170a6f50"
+  "date": "2026-11-30",
+  "hash": "e2fa9ef2fa95a05f39a679b4b6e0101441576afb"
  },
  "es/8x8-vs-10x10-block-puzzle/index.html": {
   "date": "2026-11-28",
@@ -144,8 +148,8 @@
   "hash": "b11971de1e14dde76e01c59a2c4ecbce246013bc"
  },
  "es/block-four/index.html": {
-  "date": "2026-11-29",
-  "hash": "65365adaa69fa6e525c8a58c9b65abad8c3c3291"
+  "date": "2026-11-30",
+  "hash": "651c93914593abd21c026f5d815e41f078298542"
  },
  "es/block-puzzle-games/index.html": {
   "date": "2026-11-28",
@@ -168,12 +172,12 @@
   "hash": "26306bf4b1cc831448f55326918be664abe02f3f"
  },
  "es/exclusive-quiz/index.html": {
-  "date": "2026-11-29",
-  "hash": "aa93b1913dc85d90637b8d0e7817ab79b77c24fe"
+  "date": "2026-11-30",
+  "hash": "ecad8c3bcb4668d5ff6c9478617fda7872b44e77"
  },
  "es/exstudio/index.html": {
-  "date": "2026-11-29",
-  "hash": "63ac2549fb02530dd2908b9f48985e190290892d"
+  "date": "2026-11-30",
+  "hash": "652995d4d599f99b8f8c57fe53906ee518271e6c"
  },
  "es/falling-blocks-guide/index.html": {
   "date": "2026-11-29",
@@ -219,6 +223,10 @@
   "date": "2026-11-29",
   "hash": "e36c13579f1889a6e6dc83d3b91a5139ef3b6f12"
  },
+ "es/privacy/index.html": {
+  "date": "2026-11-30",
+  "hash": "aaa4d729a988213834e5e985eb0c732260396276"
+ },
  "es/updates/index.html": {
   "date": "2026-11-29",
   "hash": "6a6a4a1aecacad8055b82b226fcd36a632eb2542"
@@ -236,12 +244,12 @@
   "hash": "2be9b35c7e3d987bdcd5058222ede49a0ac68daa"
  },
  "exclusive-quiz/index.html": {
-  "date": "2026-11-29",
-  "hash": "c5dae6a3565761aeeb499a310924ae3454ff7426"
+  "date": "2026-11-30",
+  "hash": "c95a8c09f9cacba77509459a65470e9fd170588a"
  },
  "exstudio/index.html": {
-  "date": "2026-11-29",
-  "hash": "35499e3dfbf74e809d72a7a262c299db8b158993"
+  "date": "2026-11-30",
+  "hash": "73f31b1d004b31b4810ec15f33a04b61f59c9abd"
  },
  "falling-blocks-guide/index.html": {
   "date": "2026-11-29",
@@ -291,6 +299,10 @@
   "date": "2026-11-29",
   "hash": "4a03ded76acdc7e0a6e8604554e449cfa81ce2b3"
  },
+ "privacy/index.html": {
+  "date": "2026-11-30",
+  "hash": "6b8177e776769739e3db268b47d155b76015bf0a"
+ },
  "updates/index.html": {
   "date": "2026-11-29",
   "hash": "84725e8dc0edb7a1527893b1c71a23a93baf5d4a"
@@ -300,7 +312,7 @@
   "hash": "42e56e1ac8b84fda9be25f69e0f8dff00d8d2b3e"
  },
  "woodora-classic/index.html": {
-  "date": "2026-11-29",
-  "hash": "1c1826ea4f7c695ad53e89eacd788f1022fe9050"
+  "date": "2026-11-30",
+  "hash": "3596e8c467b89fc3aa17331443a120c4e458c8df"
  }
 }

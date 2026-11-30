@@ -4,3 +4,5 @@
 exclude:
   - README.md
   - .gitignore
+include:
+  - .well-known

@@ -8,6 +8,7 @@ Kullanım:  python _src/build.py
 """
 from __future__ import annotations
 
+import base64
 import copy
 import hashlib
 import html
@@ -505,6 +506,24 @@ def get_extras(app: dict, lang: str) -> tuple[str, str]:
 PRIVACY_LABEL = {"tr": "Gizlilik politikası", "en": "Privacy policy", "es": "Política de privacidad"}
 
 
+def yt_thumb(vid: str) -> str:
+    """YouTube küçük resmi sitenin kendisinden verilir (KVKK denetimi 30.11.2026): i.ytimg.com'dan yüklenince her
+    ziyaretçinin IP'si sayfa açılır açılmaz Google'a gidiyordu. Resim ilk üretimde img/yt/<vid>.jpg'ye indirilir."""
+    if not re.fullmatch(r"[\w-]{6,20}", vid):
+        raise SystemExit(f"Geçersiz YouTube kimliği: {vid}")
+    out = ROOT / "img" / "yt" / f"{vid}.jpg"
+    if not out.exists():
+        import urllib.request
+        try:
+            with urllib.request.urlopen(f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg", timeout=30) as r:
+                data = r.read()
+        except OSError as e:
+            raise SystemExit(f"YouTube küçük resmi indirilemedi ({vid}): {e} — PowerShell'den çalıştır (Bash'in ağı yok)")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_bytes(data)
+    return f"/img/yt/{vid}.jpg"
+
+
 def h1_sub(app: dict, lang: str) -> str:
     """H1'deki anahtar kelimeli alt başlık (24.11.2026): apps.json "h1_sub", yoksa başlığın ':' ile ' | ' arası."""
     t = app[lang]
@@ -533,7 +552,7 @@ def game_main(app: dict, lang: str, apps: list[dict], has_guide: bool = False, u
       <div class="wrap">
         <div class="head center"><span class="eyebrow">{esc(ui["eyebrow_play"])}</span><h2 class="title">{esc(ui["video"])}</h2></div>
         <div class="yt" data-id="{vid}" data-title="{name}" role="button" tabindex="0" aria-label="{esc(ui["watch"])}">
-          <img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="{name} {esc(ui["video"].lower())}" loading="lazy" width="480" height="360">
+          <img src="{yt_thumb(vid)}" alt="{name} {esc(ui["video"].lower())}" loading="lazy" width="480" height="360">
           <button type="button" aria-label="{esc(ui["watch"])}"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
         </div>
       </div>
@@ -1072,6 +1091,51 @@ def build_indir_page(apps: list[dict], lang: str, out_dir: Path) -> str:
     return BASE[lang] + INDIR_PATH
 
 
+# --- /privacy/ : sitenin gizlilik / KVKK aydınlatma metni (güvenlik ve KVKK denetimi 30.11.2026) ----------------
+# Metin _src/privacy.json'da (TR/EN/ES). Veri işleme değişirse (yeni analitik, form, çerez, hizmet sağlayıcı) metin aynı
+# işte güncellenir ve "updated" ilerletilir. Altbilgideki "Gizlilik ve KVKK" bağlantısı buraya gelir.
+PRIVACY_PATH = "privacy/"
+
+
+def build_privacy_page(lang: str, out_dir: Path) -> str:
+    data = json.loads((SRC / "privacy.json").read_text(encoding="utf-8"))
+    t = data[lang]
+    soup = page_soup(lang)
+    set_lang_switch(soup, lang, PRIVACY_PATH)
+    for a in soup.select("header a[href^='#'], footer a[href^='#']"):
+        a["href"] = BASE[lang] + a["href"]
+    trail = f'<a href="{BASE[lang]}">{esc(UI[lang]["home"])}</a><span>›</span><span>{esc(t["crumb"])}</span>'
+    body = "".join(f'<h2>{esc(s["h"])}</h2>\n{s["html"]}\n' for s in t["sections"])
+    main = (f'\n  <main id="top" class="gp">\n    <section class="gp-hero"><div class="wrap">'
+            f'<nav class="crumb" aria-label="breadcrumb">{trail}</nav>'
+            f'<span class="eyebrow">{esc(t["eyebrow"])}</span><h1>{esc(t["h1"])}</h1>'
+            f'<p class="lead">{esc(t["lead"])}</p>'
+            f'<p class="intro">{esc(t["updated_label"])}: <time datetime="{data["updated"]}">{fmt_date(data["updated"], lang)}</time></p>'
+            f'</div></section>\n    <section class="gp-sec"><div class="wrap legal">\n{body}</div></section>\n  </main>\n')
+    soup.find("main").replace_with(BeautifulSoup(main, "html.parser"))
+    set_head(soup, lang, PRIVACY_PATH, t["title"], t["description"], "og-exclusivellm.jpg",
+             [crumbs_ld(lang, [(t["crumb"], DOMAIN + BASE[lang] + PRIVACY_PATH)])])
+    write(out_dir / PRIVACY_PATH / "index.html", soup)
+    return BASE[lang] + PRIVACY_PATH
+
+
+SECURITY_TXT_EXPIRES = "2027-11-30"  # RFC 9116: en fazla 1 yıl sonrası; dolmadan ilerletilir (build uyarır)
+
+
+def write_security_txt() -> None:
+    """RFC 9116: açık bulan iyi niyetli kişinin bize ulaşacağı adres (/.well-known/security.txt)."""
+    exp = SECURITY_TXT_EXPIRES
+    if (date.fromisoformat(exp) - date.today()).days < 45:
+        print(f"UYARI: security.txt {exp} tarihinde doluyor; SECURITY_TXT_EXPIRES'ı bir yıl ilerlet")
+    p = ROOT / ".well-known" / "security.txt"
+    p.parent.mkdir(exist_ok=True)
+    p.write_text("Contact: mailto:support@exclusivellm.app\n"
+                 f"Expires: {exp}T00:00:00.000Z\n"
+                 "Preferred-Languages: tr, en\n"
+                 f"Canonical: {DOMAIN}/.well-known/security.txt\n"
+                 f"Policy: {DOMAIN}/en/privacy/\n", encoding="utf-8")
+
+
 def games_json(apps: list[dict]) -> None:
     """Oyun içi 'Diğer oyunlarımız' ekranı bu dosyayı okur (yalnızca üretimdeki oyunlar)."""
     data = {"version": 1, "updated": date.today().isoformat(), "site": DOMAIN + "/", "games": [
@@ -1168,8 +1232,17 @@ def write_go_pages(targets: dict[str, dict]) -> None:
                       f'document.querySelector("main p").textContent='
                       f'{json.dumps(GO_TEXT_IOS[t["lang"]] if t["ios"].startswith(APPSTORE_PREFIX) else msg_site)};'
                       f'document.querySelector("main a").href=I}}')
+        script = (f'(function(){{var u={js},d=0,g=function(){{if(!d){{d=1;location.replace(u)}}}},X=XMLHttpRequest.prototype,o=X.open;\n'
+                  f'X.open=function(m,a){{if(String(a).indexOf("/cdn-cgi/rum")>-1)this.addEventListener("loadend",function(){{setTimeout(g,50)}});return o.apply(this,arguments)}};\n'
+                  f'{ios_js}setTimeout(g,2500)}})();')
+        # CSP (güvenlik denetimi 30.11.2026): yalnızca bu sayfanın kendi betiği (hash) ve Cloudflare istatistiği çalışır
+        sha = base64.b64encode(hashlib.sha256(script.encode("utf-8")).digest()).decode()
+        csp = (f"default-src 'none'; script-src 'sha256-{sha}' https://static.cloudflareinsights.com; "
+               "connect-src https://cloudflareinsights.com; img-src 'self'; style-src 'unsafe-inline'; "
+               "base-uri 'none'; form-action 'none'")
         page = f"""<!doctype html>
 <html lang="{t['lang']}"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="{csp}">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer-when-downgrade">
@@ -1183,9 +1256,7 @@ def write_go_pages(targets: dict[str, dict]) -> None:
 main{{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;text-align:center;padding:0 16px}}
 a{{color:#7cc4ff}}</style></head>
 <body><main><p>{msg}</p><a href="{url}">{tap}</a></main>
-<script>(function(){{var u={js},d=0,g=function(){{if(!d){{d=1;location.replace(u)}}}},X=XMLHttpRequest.prototype,o=X.open;
-X.open=function(m,a){{if(String(a).indexOf("/cdn-cgi/rum")>-1)this.addEventListener("loadend",function(){{setTimeout(g,50)}});return o.apply(this,arguments)}};
-{ios_js}setTimeout(g,2500)}})();</script>
+<script>{script}</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{json.dumps({"token": CF_TOKEN})}'></script>
 </body></html>
 """
@@ -1247,7 +1318,9 @@ def build() -> list[str]:
         urls.append(build_guides_index(pages, lang, out_dir))
         urls.append(build_updates_page(updates, lang, apps, out_dir))
         urls.append(build_indir_page(apps, lang, out_dir))
+        urls.append(build_privacy_page(lang, out_dir))
     games_json(apps)
+    write_security_txt()
     write_go_pages(go)  # sitemap'e girmez; noindex (önizleme kartı için tarayıcı botlarına açık)
     # sitemap + robots
     today = date.today().isoformat()

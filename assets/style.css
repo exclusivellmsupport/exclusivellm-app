@@ -694,3 +694,14 @@ body.has-getbar { padding-bottom: 72px; }
 .pchip.soon { background: rgba(251,191,36,.10); color: #fcd34d; box-shadow: inset 0 0 0 1px rgba(251,191,36,.34); }
 .pchip.soon i { border: 2px solid #fcd34d; width: 6px; height: 6px; }
 a.pchip.on:hover { background: rgba(52,209,122,.2); }
+
+/* Gizlilik / KVKK aydınlatma metni (/privacy/, 30.11.2026) */
+.legal { max-width: 800px; }
+.legal h2 { font-size: 22px; margin: 38px 0 12px; }
+.legal h2:first-child { margin-top: 0; }
+.legal p, .legal li { color: var(--muted); }
+.legal p { margin: 0 0 12px; }
+.legal ul { margin: 0 0 14px; padding-left: 22px; display: grid; gap: 8px; }
+.legal strong { color: var(--text); }
+.legal a { color: var(--cyan); word-break: break-word; }
+.legal code { font-size: .92em; color: var(--text); background: var(--surface-2); padding: 1px 6px; border-radius: 6px; }

@@ -1,0 +1,5 @@
+Inter — Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+Sora — Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font)
+
+These fonts are licensed under the SIL Open Font License, Version 1.1.
+Full license text: https://openfontlicense.org/open-font-license-official-text/
