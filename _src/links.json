@@ -6,6 +6,8 @@
  "yt-blockfour": {"package": "com.firat.blokrota", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "YouTube genel"},
  "yt-blocknest-en": {"package": "com.exclusivellm.blocknest", "platform": "youtube", "hedef": "play", "dil": "en", "not": "YouTube genel, EN video"},
  "yt-woodoraclassic-en": {"package": "com.exclusivellm.woodoraclassic", "platform": "youtube", "hedef": "play", "dil": "en", "not": "YouTube genel, EN video"},
+ "yt-woodoraclassic-1130": {"package": "com.exclusivellm.woodoraclassic", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "1.0.24 3B bloklu tanıtım videosu (TR)"},
+ "yt-woodoraclassic-1130-en": {"package": "com.exclusivellm.woodoraclassic", "platform": "youtube", "hedef": "play", "dil": "en", "not": "1.0.24 3D block promo video (EN)"},
  "yt-blockfour-en": {"package": "com.firat.blokrota", "platform": "youtube", "hedef": "play", "dil": "en", "not": "YouTube genel, EN video"},
  "x-blocknest": {"package": "com.exclusivellm.blocknest", "platform": "x", "hedef": "play", "dil": "tr", "not": "X genel (ilk yanıt)"},
  "x-woodoraclassic": {"package": "com.exclusivellm.woodoraclassic", "platform": "x", "hedef": "play", "dil": "tr", "not": "X genel"},
