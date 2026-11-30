@@ -61,6 +61,12 @@
    "android": "test",
    "ios": "yakinda",
    "appstore_id": "6840401586"
+  },
+  "quizmora": {
+   "package": "com.exclusivellm.quizmora",
+   "android": "test",
+   "ios": "yakinda",
+   "appstore_id": "6840744032"
   }
  }
 }

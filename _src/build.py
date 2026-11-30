@@ -52,6 +52,7 @@ FEATURE_ONE_FOR_ALL = {  # yalnızca logo/marka yazısı olan, her dilde aynı k
 FEATURE_MISSING_OK = {  # (grafik, dil): uygulamada o dil yok, İngilizcesi gösterilir
     ("wordsky-feature.jpg", "es"): "Wordsky yalnızca TR/EN",
     ("quiz-feature.jpg", "es"): "Exclusive Quiz yalnızca TR/EN",
+    ("quizmora-feature.jpg", "es"): "Quizmora yalnızca TR/EN",
 }
 _FEATURE_RE = re.compile(r"([\w-]+-feature)\.jpg")
 
@@ -1144,7 +1145,8 @@ def go_targets(apps: list[dict]) -> tuple[dict[str, dict], list[str]]:
         if plat == "app" and code.endswith(("-ios", "-ios-en")) and not ios_target:
             # iOS sürümündeki "Arkadaşına gönder" kodu, uygulama henüz App Store'da değilken iPhone'da Play'e
             # gitmesin: iPhone/iPad'de site sayfası açılır (Android'de hedef aynen kalır)
-            st_slug = next((s for s, v in PLATFORMS.items() if v.get("package") == pkg), "")
+            # uygulama sayfası yalnızca üretimdeki (apps.json) uygulamada var; kapalı testte ana sayfa (30.11.2026)
+            st_slug = app["slug"] if app else ""
             ios_target = DOMAIN + ("/" if lang == "tr" else f"/{lang}/") + (st_slug + "/" if st_slug else "")
         out[code] = {"target": target, "lang": lang, "hedef": hedef, "title": title, "image": image, "desc": desc,
                      "ios": ios_target}
