@@ -76,6 +76,8 @@
  "app-blocknest-ios-en": {"package": "com.exclusivellm.blocknest", "platform": "app", "hedef": "otomatik", "dil": "en", "not": "iOS sürümünde Arkadaşına gönder (ayarlar; 1.0.0 incelemede); App Store'a çıkınca hedef App Store olacak, 28.11.2026"},
  "app-quiz": {"package": "com.exclusivellm.quiz", "platform": "app", "hedef": "otomatik", "dil": "tr", "not": "uygulama içi Arkadaşına meydan oku (sonuç ekranı, 2.9.0), 26.11.2026"},
  "app-quiz-en": {"package": "com.exclusivellm.quiz", "platform": "app", "hedef": "otomatik", "dil": "en", "not": "uygulama içi Arkadaşına meydan oku (sonuç ekranı, 2.9.0), 26.11.2026"},
+ "app-quiz-ios": {"package": "com.exclusivellm.quiz", "platform": "app", "hedef": "otomatik", "dil": "tr", "not": "iOS sürümünde Arkadaşına meydan oku (sonuç ekranı); App Store'a çıkınca hedef App Store olacak, 30.11.2026"},
+ "app-quiz-ios-en": {"package": "com.exclusivellm.quiz", "platform": "app", "hedef": "otomatik", "dil": "en", "not": "iOS sürümünde Arkadaşına meydan oku (sonuç ekranı); App Store'a çıkınca hedef App Store olacak, 30.11.2026"},
  "fb-studyo-1123": {"package": null, "platform": "facebook", "hedef": "site", "dil": "tr", "not": "Facebook Sayfası gönderisi, 23.11.2026"},
  "fb-exclusivequiz-1123": {"package": "com.exclusivellm.quiz", "platform": "facebook", "hedef": "play", "dil": "tr", "not": "Facebook Sayfası gönderisi, 23.11.2026"},
  "fb-exclusivequiz-1123b": {"package": "com.exclusivellm.quiz", "platform": "facebook", "hedef": "play", "dil": "tr", "not": "Facebook Sayfası gönderisi, 23.11.2026"},
