@@ -1,6 +1,8 @@
 {
  "_aciklama": "Paylaşım başına kısa linkler: exclusivellm.app/go/<kod>/ (build.py go_targets). Kod biçimi <platform>-<uygulama>[-<AAGG>][-en]: yt / x / ig / tt / fb. Platform: youtube|x|instagram|tiktok|facebook. hedef: play (yalnız üretimdeki uygulama, apps.json) | site. dil: tr|en. Yayına giren kod SİLİNMEZ, DEĞİŞTİRİLMEZ. Yeni paylaşım = yeni kod + panel kaydında link_code; sonra python _src/build.py ve site deposuna gönder. Uygulama içi paylaşım (23.11.2026): kod app-<uygulama>[-en], platform app, hedef otomatik (üretimdeyse Play+UTM utm_medium=share, değilse site); uygulamaya gömülüdür, asla değiştirilmez.",
  "deneme": {"package": null, "platform": "deneme", "hedef": "site", "dil": "tr", "not": "ölçüm denemesi (21.11.2026); raporlarda sayılmaz"},
+ "yt-neonecogrid": {"package": "com.exclusivellm.neonecogrid", "platform": "youtube", "hedef": "otomatik", "dil": "tr", "not": "YouTube genel, TR üretim tanıtımı (Play Video alanı), 30.11.2026"},
+ "yt-neonecogrid-en": {"package": "com.exclusivellm.neonecogrid", "platform": "youtube", "hedef": "otomatik", "dil": "en", "not": "YouTube genel, EN üretim tanıtımı (Play Video alanı), 30.11.2026"},
  "yt-blocknest": {"package": "com.exclusivellm.blocknest", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "YouTube genel (uzun video açıklaması / sabit yorum)"},
  "yt-woodoraclassic": {"package": "com.exclusivellm.woodoraclassic", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "YouTube genel"},
  "yt-blockfour": {"package": "com.firat.blokrota", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "YouTube genel"},
