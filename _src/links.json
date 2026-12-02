@@ -161,5 +161,6 @@
  "x-exstudio-1201": {"package": "com.exclusivellm.mediastudio", "platform": "x", "hedef": "play", "dil": "tr", "not": "ExStudio \"Bad Times\" vokal kapatma kısası (Google Play), 1.12.2026"},
  "x-exstudio-1201-en": {"package": "com.exclusivellm.mediastudio", "platform": "x", "hedef": "play", "dil": "en", "not": "ExStudio \"Bad Times\" vokal kapatma kısası (Google Play), 1.12.2026"},
  "ig-exstudio-1201": {"package": "com.exclusivellm.mediastudio", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "ExStudio \"Bad Times\" vokal kapatma kısası (Google Play), 1.12.2026"},
- "fb-exstudio-1201": {"package": "com.exclusivellm.mediastudio", "platform": "facebook", "hedef": "play", "dil": "tr", "not": "ExStudio \"Bad Times\" vokal kapatma kısası (Google Play), 1.12.2026"}
+ "fb-exstudio-1201": {"package": "com.exclusivellm.mediastudio", "platform": "facebook", "hedef": "play", "dil": "tr", "not": "ExStudio \"Bad Times\" vokal kapatma kısası (Google Play), 1.12.2026"},
+ "ig-neonecogrid-1202": {"package": "com.exclusivellm.neonecogrid", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "Neon Eco-Grid B tanıtımı Reels + Hikâye bağlantı çıkartması (Google Play), 02.12.2026"}
 }
