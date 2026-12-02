@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29",
+ "updated": "2026-12-02",
  "site": "https://exclusivellm.app/",
  "games": [
   {
@@ -116,6 +116,29 @@
     "tr": "https://exclusivellm.app/exstudio/",
     "en": "https://exclusivellm.app/en/exstudio/",
     "es": "https://exclusivellm.app/es/exstudio/"
+   }
+  },
+  {
+   "slug": "neon-eco-grid",
+   "name": "Neon Eco-Grid",
+   "package": "com.exclusivellm.neonecogrid",
+   "icon": "https://exclusivellm.app/img/neonecogrid.png",
+   "icon512": "https://exclusivellm.app/img/neonecogrid.png",
+   "feature": "https://exclusivellm.app/img/neonecogrid-feature.jpg",
+   "features": {
+    "tr": "https://exclusivellm.app/img/neonecogrid-feature-tr.jpg",
+    "en": "https://exclusivellm.app/img/neonecogrid-feature.jpg",
+    "es": "https://exclusivellm.app/img/neonecogrid-feature-es.jpg"
+   },
+   "tagline": {
+    "tr": "Birleştir, güçlen, şehri aydınlat.",
+    "en": "Merge. Power up. Light the city.",
+    "es": "Fusiona. Potencia. Ilumina la ciudad."
+   },
+   "page": {
+    "tr": "https://exclusivellm.app/neon-eco-grid/",
+    "en": "https://exclusivellm.app/en/neon-eco-grid/",
+    "es": "https://exclusivellm.app/es/neon-eco-grid/"
    }
   }
  ]

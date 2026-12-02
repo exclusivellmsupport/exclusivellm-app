@@ -35,7 +35,7 @@
   },
   "neon-eco-grid": {
    "package": "com.exclusivellm.neonecogrid",
-   "android": "test",
+   "android": "play",
    "ios": "yok"
   },
   "topple-isles": {

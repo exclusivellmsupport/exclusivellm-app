@@ -5,8 +5,16 @@
   <link href="https://exclusivellm.app/es/updates/"/>
   <link rel="self" href="https://exclusivellm.app/es/updates/feed.xml"/>
   <id>https://exclusivellm.app/es/updates/</id>
-  <updated>2026-11-28T12:00:00Z</updated>
+  <updated>2026-12-02T12:00:00Z</updated>
   <author><name>Exclusive LLM</name><email>support@exclusivellm.app</email></author>
+  <entry>
+    <title>Neon Eco-Grid 1.1.6: Neon Eco-Grid ya está en Google Play</title>
+    <link href="https://exclusivellm.app/es/updates/#neon-eco-grid-1-1-6"/>
+    <id>https://exclusivellm.app/es/updates/#neon-eco-grid-1-1-6</id>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <category term="Neon Eco-Grid"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Fusiona generadores e ilumina ciudades neón con energía limpia: 36 generadores en 12 familias de energía&lt;/li&gt;&lt;li&gt;Una vuelta al mundo de 72 ciudades y después colonias espaciales; 12 distritos en cada ciudad&lt;/li&gt;&lt;li&gt;Investigación cuántica: fusión automática, apertura automática de cajas y más ganancias sin conexión&lt;/li&gt;&lt;li&gt;Sin conexión y sin cuenta; 12 idiomas en el juego, español incluido&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>ExStudio 1.2.12: ExStudio ya está en Google Play</title>
     <link href="https://exclusivellm.app/es/updates/#exstudio-1-2-12"/>

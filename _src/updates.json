@@ -9,6 +9,39 @@
  ],
  "entries": [
   {
+   "app": "neon-eco-grid",
+   "version": "1.1.6",
+   "date": "2026-12-02",
+   "type": "launch",
+   "tr": {
+    "title": "Neon Eco-Grid Google Play'de",
+    "items": [
+     "Jeneratörleri birleştir, neon şehirleri temiz enerjiyle aydınlat: 12 enerji ailesinde 36 jeneratör",
+     "72 şehirlik dünya turu, ardından uzay kolonileri; her şehirde 12 bölge",
+     "Kuantum araştırma: otomatik birleştirme, otomatik kutu açma ve daha uzun offline kazanç",
+     "İnternetsiz, hesap gerekmez; oyunda 12 dil"
+    ]
+   },
+   "en": {
+    "title": "Neon Eco-Grid is on Google Play",
+    "items": [
+     "Merge generators and light up neon cities with clean energy: 36 generators in 12 energy families",
+     "A 72-city world tour, then space colonies; 12 districts in every city",
+     "Quantum research: auto-merge, auto-open crates and longer offline earnings",
+     "Plays offline, no account needed; 12 languages in the game"
+    ]
+   },
+   "es": {
+    "title": "Neon Eco-Grid ya está en Google Play",
+    "items": [
+     "Fusiona generadores e ilumina ciudades neón con energía limpia: 36 generadores en 12 familias de energía",
+     "Una vuelta al mundo de 72 ciudades y después colonias espaciales; 12 distritos en cada ciudad",
+     "Investigación cuántica: fusión automática, apertura automática de cajas y más ganancias sin conexión",
+     "Sin conexión y sin cuenta; 12 idiomas en el juego, español incluido"
+    ]
+   }
+  },
+  {
    "app": "exstudio",
    "version": "1.2.12",
    "date": "2026-11-28",

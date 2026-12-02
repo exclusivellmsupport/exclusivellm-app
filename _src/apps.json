@@ -1159,5 +1159,230 @@
         }
       ]
     }
+  },
+  {
+    "slug": "neon-eco-grid",
+    "name": "Neon Eco-Grid",
+    "package": "com.exclusivellm.neonecogrid",
+    "category": "CasualGame",
+    "icon": "neonecogrid.png",
+    "feature": "neonecogrid-feature.jpg",
+    "shots": {
+      "tr": [
+        "neonecogrid-tr-1.webp",
+        "neonecogrid-tr-2.webp",
+        "neonecogrid-tr-3.webp",
+        "neonecogrid-tr-4.webp",
+        "neonecogrid-tr-5.webp",
+        "neonecogrid-tr-6.webp"
+      ],
+      "en": [
+        "neonecogrid-en-1.webp",
+        "neonecogrid-en-2.webp",
+        "neonecogrid-en-3.webp",
+        "neonecogrid-en-4.webp",
+        "neonecogrid-en-5.webp"
+      ],
+      "es": [
+        "neonecogrid-es-1.webp",
+        "neonecogrid-es-2.webp",
+        "neonecogrid-es-3.webp",
+        "neonecogrid-es-4.webp",
+        "neonecogrid-es-5.webp"
+      ]
+    },
+    "video": {
+      "tr": "JjHRd0e8anA",
+      "en": "X5YlrUmRJp0",
+      "es": "X5YlrUmRJp0"
+    },
+    "languages": [
+      "tr",
+      "en",
+      "es",
+      "de",
+      "fr",
+      "it",
+      "pt",
+      "ru",
+      "ja",
+      "ko",
+      "zh",
+      "id"
+    ],
+    "tr": {
+      "title": "Neon Eco-Grid: Birleştirme ve Boşta Enerji Oyunu",
+      "description": "Jeneratörleri birleştir, karanlık neon şehirleri temiz enerjiyle aydınlat. 72 şehirlik dünya turu, kuantum araştırma, internetsiz oyun. Google Play'de ücretsiz.",
+      "tagline": "Birleştir, güçlen, şehri aydınlat.",
+      "intro": "Neon Eco-Grid, karanlık neon şehirlere temiz enerji götürdüğün bir birleştirme ve boşta (idle) oyunu. Güneş panelleriyle başlarsın, aynı jeneratörleri birleştirip rüzgâra, hidroya, füzyona ve ötesine yükselirsin. Her birleştirme şebekene güç katar, her güç eşiği bir bölgeyi ışıl ışıl yakar. Oyun kapalıyken de şebeken enerji üretmeye devam eder.",
+      "tags": [
+        "Birleştirme",
+        "Boşta oyun",
+        "Şehir kurma"
+      ],
+      "sections": [
+        {
+          "h": "Nasıl oynanır?",
+          "items": [
+            "Aynı jeneratörleri birleştirerek daha güçlü bir jeneratör elde et.",
+            "12 enerji ailesinde 36 jeneratör var: Güneş, Rüzgâr, Biyogaz, Hidro, Jeotermal, Gelgit, Hidrojen, Plazma, Füzyon, Yörünge, Sıfır Nokta ve daha fazlası.",
+            "Her şehirde 12 bölge var; güç eşiklerini geçtikçe bölgeler tek tek aydınlanır.",
+            "Şebekeni bir sonraki şehre taşı, Kuantum Çekirdek kazan ve araştırmaları aç."
+          ]
+        },
+        {
+          "h": "Dünya yolculuğu",
+          "items": [
+            "Şehirden ülkeye, ülkeden kıtaya: 72 şehirlik bir dünya turu, ardından uzay kolonileri.",
+            "Her ülke ve kıta kalıcı güç bonusu verir.",
+            "Uçan araçlar, yağmur, projektörler ve neon tabelalarla şehirler hayata döner."
+          ]
+        }
+      ],
+      "features": [
+        "12 enerji ailesinde 36 animasyonlu jeneratör",
+        "Her şehirde 12 aydınlatılacak bölge",
+        "72 şehirlik dünya turu ve uzay kolonileri",
+        "Otomatik birleştirme, otomatik kutu açma ve daha uzun offline kazanç araştırmaları",
+        "Günlük görevler, 7 günlük giriş serisi, şans çarkı ve güç dalgaları",
+        "45 kademeli başarım",
+        "Oyun kapalıyken de enerji üretimi, hesap gerekmez",
+        "Oyunda 12 dil: Türkçe, İngilizce, İspanyolca, Almanca, Fransızca, İtalyanca, Portekizce, Rusça, Japonca, Korece, Çince ve Endonezce"
+      ],
+      "faq": [
+        {
+          "q": "Neon Eco-Grid ücretsiz mi?",
+          "a": "Evet, Google Play'den ücretsiz indirilir."
+        },
+        {
+          "q": "İnternet olmadan oynanır mı?",
+          "a": "Evet. Oyun internetsiz oynanır ve hesap gerektirmez."
+        },
+        {
+          "q": "Oyun kapalıyken ne olur?",
+          "a": "Şebeken oyun kapalıyken de enerji üretmeye devam eder. Kuantum araştırmalarıyla offline kazanç süresini uzatabilirsin."
+        },
+        {
+          "q": "Kaç şehir var?",
+          "a": "72 şehirlik bir dünya turu var, ardından uzay kolonileri gelir. Her şehirde aydınlatılacak 12 bölge bulunur."
+        }
+      ]
+    },
+    "en": {
+      "title": "Neon Eco-Grid: Merge Idle Energy Game",
+      "description": "Merge generators and light up dark neon cities with clean energy. A 72-city world tour, quantum research, plays offline. Free on Google Play.",
+      "tagline": "Merge. Power up. Light the city.",
+      "intro": "Neon Eco-Grid is a merge and idle game where you bring clean energy to dark neon cities. Start with solar panels, merge matching generators and climb to wind, hydro, fusion and beyond. Every merge boosts your grid and every power milestone lights up a new district. Your grid keeps producing energy while you are away.",
+      "tags": [
+        "Merge",
+        "Idle game",
+        "City builder"
+      ],
+      "sections": [
+        {
+          "h": "How to play",
+          "items": [
+            "Merge matching generators to get a stronger one.",
+            "There are 36 generators in 12 energy families: Solar, Wind, Biogas, Hydro, Geothermal, Tidal, Hydrogen, Plasma, Fusion, Orbital, Zero Point and more.",
+            "Each city has 12 districts that light up one by one as you hit power milestones.",
+            "Transfer your grid to the next city, earn Quantum Cores and unlock research."
+          ]
+        },
+        {
+          "h": "A journey around the world",
+          "items": [
+            "From city to country to continent: a 72-city world tour, then space colonies.",
+            "Every country and continent grants a permanent power bonus.",
+            "Flying cars, rain, searchlights and neon signs bring the skyline to life."
+          ]
+        }
+      ],
+      "features": [
+        "36 animated generators in 12 energy families",
+        "12 districts to light up in every city",
+        "A 72-city world tour and space colonies",
+        "Research for auto-merge, auto-open crates and longer offline earnings",
+        "Daily missions, a 7-day login streak, a lucky wheel and power surges",
+        "45 achievement tiers",
+        "Energy keeps flowing while you are away, no account needed",
+        "12 languages in the game: English, Turkish, Spanish, German, French, Italian, Portuguese, Russian, Japanese, Korean, Chinese and Indonesian"
+      ],
+      "faq": [
+        {
+          "q": "Is Neon Eco-Grid free?",
+          "a": "Yes, it is free to download on Google Play."
+        },
+        {
+          "q": "Can I play offline?",
+          "a": "Yes. The game plays without internet and needs no account."
+        },
+        {
+          "q": "What happens while I am away?",
+          "a": "Your grid keeps producing energy while the game is closed. Quantum research lets you extend your offline earnings."
+        },
+        {
+          "q": "How many cities are there?",
+          "a": "There is a 72-city world tour, followed by space colonies. Every city has 12 districts to light up."
+        }
+      ]
+    },
+    "es": {
+      "title": "Neon Eco-Grid: juego idle de fusionar energía",
+      "description": "Fusiona generadores e ilumina oscuras ciudades neón con energía limpia. Vuelta al mundo de 72 ciudades, investigación cuántica, sin conexión. Gratis en Google Play.",
+      "tagline": "Fusiona. Potencia. Ilumina la ciudad.",
+      "intro": "Neon Eco-Grid es un juego de fusionar e idle en el que llevas energía limpia a oscuras ciudades neón. Empieza con paneles solares, fusiona generadores iguales y sube a eólica, hidráulica, fusión y más allá. Cada fusión potencia tu red y cada meta de energía ilumina un nuevo distrito. Tu red sigue produciendo energía mientras no juegas.",
+      "tags": [
+        "Fusionar",
+        "Juego idle",
+        "Construir ciudades"
+      ],
+      "sections": [
+        {
+          "h": "Cómo jugar",
+          "items": [
+            "Fusiona generadores iguales para conseguir uno más fuerte.",
+            "Hay 36 generadores en 12 familias de energía: Solar, Eólica, Biogás, Hidráulica, Geotérmica, Mareomotriz, Hidrógeno, Plasma, Fusión, Orbital, Punto Cero y más.",
+            "Cada ciudad tiene 12 distritos que se encienden uno a uno al alcanzar metas de energía.",
+            "Traslada tu red a la siguiente ciudad, gana Núcleos Cuánticos y desbloquea investigaciones."
+          ]
+        },
+        {
+          "h": "Un viaje por el mundo",
+          "items": [
+            "De ciudad a país y de país a continente: una vuelta al mundo de 72 ciudades y después colonias espaciales.",
+            "Cada país y continente da un bono de energía permanente.",
+            "Coches voladores, lluvia, focos y carteles neón dan vida al horizonte."
+          ]
+        }
+      ],
+      "features": [
+        "36 generadores animados en 12 familias de energía",
+        "12 distritos que iluminar en cada ciudad",
+        "Una vuelta al mundo de 72 ciudades y colonias espaciales",
+        "Investigación de fusión automática, apertura automática de cajas y más ganancias sin conexión",
+        "Misiones diarias, racha de 7 días, ruleta de la suerte y oleadas de energía",
+        "45 niveles de logros",
+        "La energía sigue llegando mientras no juegas, sin cuenta",
+        "12 idiomas en el juego: español, inglés, turco, alemán, francés, italiano, portugués, ruso, japonés, coreano, chino e indonesio"
+      ],
+      "faq": [
+        {
+          "q": "¿Neon Eco-Grid es gratis?",
+          "a": "Sí, se descarga gratis en Google Play."
+        },
+        {
+          "q": "¿Puedo jugar sin conexión?",
+          "a": "Sí. El juego funciona sin internet y no necesita cuenta."
+        },
+        {
+          "q": "¿Qué pasa mientras no juego?",
+          "a": "Tu red sigue produciendo energía con el juego cerrado. La investigación cuántica te permite ampliar las ganancias sin conexión."
+        },
+        {
+          "q": "¿Cuántas ciudades hay?",
+          "a": "Hay una vuelta al mundo de 72 ciudades y después colonias espaciales. Cada ciudad tiene 12 distritos que iluminar."
+        }
+      ]
+    }
   }
 ]
