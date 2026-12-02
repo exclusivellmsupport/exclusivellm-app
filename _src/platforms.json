@@ -15,12 +15,14 @@
   "woodora-classic": {
    "package": "com.exclusivellm.woodoraclassic",
    "android": "play",
-   "ios": "yok"
+   "ios": "yok",
+   "appstore_id": "6840594297"
   },
   "exclusive-quiz": {
    "package": "com.exclusivellm.quiz",
    "android": "play",
-   "ios": "yok"
+   "ios": "yakinda",
+   "appstore_id": "6841020065"
   },
   "exstudio": {
    "package": "com.exclusivellm.mediastudio",
