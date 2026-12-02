@@ -1136,15 +1136,55 @@ def write_security_txt() -> None:
                  f"Policy: {DOMAIN}/en/privacy/\n", encoding="utf-8")
 
 
+def _appstore_id(slug: str) -> str:
+    """platforms.json'da App Store'da yayında (ios=appstore) olan uygulamanın sayısal kimliği, değilse boş."""
+    st = PLATFORMS.get(slug) or {}
+    return str(st.get("appstore_id", "")) if st.get("ios") == "appstore" else ""
+
+
+def _ios_only_games(prod: set[str]) -> list[dict]:
+    """App Store'da yayında ama Play'de henüz üretimde olmayan uygulamalar (02.12.2026). Ad, simge ve kısa tanıtım
+    ana sayfadaki 'Yolda' kartından (data-status="<slug>") okunur. Android istemcileri bu listeyi okumaz (Play'de
+    kapalı test sayfası herkese kapalı); yalnızca iOS'taki Godot şeridi 'games' + 'ios_only' birlikte gösterir."""
+    soup = BeautifulSoup((SRC / "index.html").read_text(encoding="utf-8"), "html.parser")
+    out = []
+    for slug, st in PLATFORMS.items():
+        if slug in prod or not _appstore_id(slug):
+            continue
+        stat = soup.select_one(f'[data-status="{slug}"]')
+        card = stat.find_parent("article") if stat else None
+        h3 = card.select_one("h3") if card else None
+        icon = card.select_one(".head-row img") if card else None
+        if not (h3 and icon):
+            raise SystemExit(f"games.json: '{slug}' App Store'da ama index.html'de 'Yolda' kartı yok (ad/simge okunamadı)")
+        pill = h3.select_one(".soon-pill")
+        if pill:
+            pill.extract()
+        tagline = {}
+        for l in LANGS:
+            sp = card.select_one(f"p span.{l}")
+            if sp:
+                first = re.split(r"(?<=[.!?])\s", sp.get_text(" ", strip=True), maxsplit=1)[0]
+                tagline[l] = first
+        out.append({"slug": slug, "name": h3.get_text(" ", strip=True), "package": st["package"],
+                    "icon": f"{DOMAIN}/{icon['src'].lstrip('/')}", "tagline": tagline,
+                    "appstore": _appstore_id(slug)})
+    return out
+
+
 def games_json(apps: list[dict]) -> None:
-    """Oyun içi 'Diğer oyunlarımız' ekranı bu dosyayı okur (yalnızca üretimdeki oyunlar)."""
+    """Oyun içi 'Diğer oyunlarımız' ekranı bu dosyayı okur (yalnızca üretimdeki oyunlar).
+    'appstore' (02.12.2026): uygulama App Store'da yayındaysa sayısal kimliği. iOS'taki şerit yalnızca bu alanı olan
+    oyunları gösterir ve App Store'a gider; durum platforms.json'dan (günlük görev günceller) gelir."""
     data = {"version": 1, "updated": date.today().isoformat(), "site": DOMAIN + "/", "games": [
         {"slug": a["slug"], "name": a["name"], "package": a["package"], "icon": f"{DOMAIN}/img/{a['icon']}",
          "icon512": f"{DOMAIN}/img/press/{a['icon'].rsplit('.', 1)[0]}-icon-512.png" if (ROOT / "img" / "press" / f"{a['icon'].rsplit('.', 1)[0]}-icon-512.png").exists() else f"{DOMAIN}/img/{a['icon']}",
          "feature": f"{DOMAIN}/img/{a['feature']}",
          "features": {l: f"{DOMAIN}/img/{feature_for(a['feature'], l)}" for l in LANGS},
          "tagline": {l: a[l]["tagline"] for l in LANGS if l in a},
-         "page": {l: DOMAIN + BASE[l] + a["slug"] + "/" for l in LANGS}} for a in apps]}
+         "page": {l: DOMAIN + BASE[l] + a["slug"] + "/" for l in LANGS},
+         **({"appstore": _appstore_id(a["slug"])} if _appstore_id(a["slug"]) else {})} for a in apps]}
+    data["ios_only"] = _ios_only_games({a["slug"] for a in apps})
     data["updated"] = stable_date("games.json", json.dumps(data, ensure_ascii=False))
     (ROOT / "games.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
