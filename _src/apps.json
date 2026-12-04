@@ -1384,5 +1384,262 @@
         }
       ]
     }
+  },
+  {
+    "slug": "legion-charge",
+    "name": "Legion Charge",
+    "package": "com.exclusivellm.legioncharge",
+    "category": "StrategyGame",
+    "icon": "legioncharge.png",
+    "feature": "legioncharge-feature.jpg",
+    "shots": {
+      "tr": [
+        "legioncharge-tr-1.webp",
+        "legioncharge-tr-2.webp",
+        "legioncharge-tr-3.webp",
+        "legioncharge-tr-4.webp",
+        "legioncharge-tr-5.webp",
+        "legioncharge-tr-6.webp",
+        "legioncharge-tr-7.webp",
+        "legioncharge-tr-8.webp"
+      ],
+      "en": [
+        "legioncharge-en-1.webp",
+        "legioncharge-en-2.webp",
+        "legioncharge-en-3.webp",
+        "legioncharge-en-4.webp",
+        "legioncharge-en-5.webp",
+        "legioncharge-en-6.webp",
+        "legioncharge-en-7.webp",
+        "legioncharge-en-8.webp"
+      ],
+      "es": [
+        "legioncharge-es-1.webp",
+        "legioncharge-es-2.webp",
+        "legioncharge-es-3.webp",
+        "legioncharge-es-4.webp",
+        "legioncharge-es-5.webp",
+        "legioncharge-es-6.webp",
+        "legioncharge-es-7.webp",
+        "legioncharge-es-8.webp"
+      ]
+    },
+    "video": {
+      "tr": "4unnj5n3384",
+      "en": "NwxhRxECNoY",
+      "es": "NwxhRxECNoY"
+    },
+    "languages": [
+      "tr",
+      "en",
+      "es"
+    ],
+    "tr": {
+      "title": "Legion Charge: Ordu Koşusu ve Strateji Oyunu",
+      "description": "Kapılardan geçip ordunu büyüt, düşman ordularını ez, devleri devir. 5 diyarda 50 bölüm, savaş becerileri, Haftalık Hücum. Google Play'de ücretsiz.",
+      "tagline": "Kapıyı seç, ordunu büyüt, devi devir.",
+      "intro": "Legion Charge, seçtiğin her kapının ordunu değiştirdiği bir ordu koşusu ve strateji oyunu. Asker ekle, çarp, kılıççıları kalkancıya çevir ya da gizemli kapıda şansını dene. Kapılar art arda gelir; hızlı düşün, çünkü tek yanlış seçim savaşı kaybettirebilir. Her savaştan önce düşmanın gücünü oku ve doğru orduyu kur.",
+      "tags": [
+        "Strateji",
+        "Ordu koşusu",
+        "Taktik savaş"
+      ],
+      "sections": [
+        {
+          "h": "Nasıl oynanır?",
+          "items": [
+            "Yol boyunca kapıları seç: asker ekle, çarp, birlik türünü değiştir ya da gizemli kapıyı dene.",
+            "Kılıççı, okçu ve kalkancı farklı savaşır: okçular ogreleri ve devleri uzaktan yıpratır, kalkanlar düşman oklarını durdurur, kılıçlar kalabalığı getirir.",
+            "Her bölümde bir ara dev ve büyük bir son dev var. Kaldırılan gürze dikkat et: HÜCUM ile sersemlet, inerken KALKAN DUVARI'nı kaldır, üstüne OK YAĞMURU yağdır.",
+            "HÜCUM, OK YAĞMURU ve KALKAN DUVARI her savaşta birer kez kullanılır; zamanlama kazananı belirler."
+          ]
+        },
+        {
+          "h": "5 diyar, 50 bölüm",
+          "items": [
+            "Kıyı Köprüsü, Yeşil Vadi, Karlı Geçit, Altın Çöl ve Kor Diyarı.",
+            "Tuzaklar, akıncı kolları, esir varilleri, silah sandıkları ve geri dönüşü olmayan koridorlar.",
+            "Altın kazan, ordunu geliştir, komutan rütbeleri al, bayraklar topla, günlük ödülleri kap."
+          ]
+        },
+        {
+          "h": "Haftalık Hücum",
+          "items": [
+            "10. bölümden sonra açılır: herkes için aynı yol, her hafta yeni bir kural.",
+            "Bronz, gümüş ve altın madalyalar; haftalık sıralamada haftanın ilk 3'ü özel bir sancak kazanır."
+          ]
+        }
+      ],
+      "features": [
+        "5 diyarda 50 bölüm",
+        "Kılıççı, okçu ve kalkancı birlikleri",
+        "Her bölümde ara dev ve son dev",
+        "HÜCUM, OK YAĞMURU ve KALKAN DUVARI savaş becerileri",
+        "Ordu geliştirme, komutan rütbeleri, bayraklar ve günlük ödüller",
+        "Haftalık Hücum: haftalık kural, madalyalar ve haftalık sıralama",
+        "Google Play Games ile 15 başarım ve 3 sıralama",
+        "İnternetsiz oynanır, hesap gerekmez; oyunda Türkçe, İngilizce ve İspanyolca"
+      ],
+      "faq": [
+        {
+          "q": "Legion Charge ücretsiz mi?",
+          "a": "Evet, Google Play'den ücretsiz indirilir."
+        },
+        {
+          "q": "İnternet olmadan oynanır mı?",
+          "a": "Evet. Oyun internetsiz oynanır ve hesap gerektirmez."
+        },
+        {
+          "q": "Kaç bölüm var?",
+          "a": "5 diyarda 50 bölüm var: Kıyı Köprüsü, Yeşil Vadi, Karlı Geçit, Altın Çöl ve Kor Diyarı."
+        },
+        {
+          "q": "Haftalık Hücum nedir?",
+          "a": "10. bölümden sonra açılan haftalık mod. Herkes aynı yolda yarışır, her hafta yeni bir kural gelir; bronz, gümüş ve altın madalyalar kazanılır, haftanın ilk 3'ü özel bir sancak alır."
+        },
+        {
+          "q": "Reklamlar savaşı böler mi?",
+          "a": "Hayır. Ödüllü reklamlar her zaman isteğe bağlıdır ve hiçbir reklam savaşı bölmez."
+        }
+      ]
+    },
+    "en": {
+      "title": "Legion Charge: Army Run Strategy Game",
+      "description": "Grow your army through gates, crush enemy hordes and topple mighty giants. 50 levels in 5 realms, battle skills, Weekly Charge. Free on Google Play.",
+      "tagline": "Pick the gate. Grow the army. Topple the giant.",
+      "intro": "Legion Charge is an army run and strategy game where every gate you choose changes your army. Add soldiers, multiply them, turn swordsmen into shieldbearers or gamble on a mystery gate. The gates come quickly, so think fast: one wrong choice can cost you the battle. Read the enemy force before each battle and build the right army.",
+      "tags": [
+        "Strategy",
+        "Army run",
+        "Tactical battles"
+      ],
+      "sections": [
+        {
+          "h": "How to play",
+          "items": [
+            "Pick gates along the road: add soldiers, multiply them, switch unit types or try the mystery gate.",
+            "Swordsmen, archers and shieldbearers fight differently: archers wear down ogres and giants from afar, shields stop enemy arrows, swords bring the mass.",
+            "Every level has a mid-level giant and a great final giant. Watch for the raised maul: use CHARGE to stagger it, raise the SHIELD WALL as it comes down and rain arrows on it.",
+            "CHARGE, ARROW RAIN and SHIELD WALL can each be used once per battle; timing decides who walks away."
+          ]
+        },
+        {
+          "h": "5 realms, 50 levels",
+          "items": [
+            "Coastal Bridge, Green Valley, Snowy Pass, Golden Desert and Ember Realm.",
+            "Traps, raider columns, prisoner barrels, weapon crates and corridors with no way back.",
+            "Earn gold, upgrade your army, buy commander ranks, collect banners and claim daily rewards."
+          ]
+        },
+        {
+          "h": "Weekly Charge",
+          "items": [
+            "Unlocks after level 10: the same road for everyone, a new twist every week.",
+            "Bronze, silver and gold medals; the week's top 3 on the weekly leaderboard win a special banner."
+          ]
+        }
+      ],
+      "features": [
+        "50 levels in 5 realms",
+        "Swordsmen, archers and shieldbearers",
+        "A mid-level giant and a final giant in every level",
+        "CHARGE, ARROW RAIN and SHIELD WALL battle skills",
+        "Army upgrades, commander ranks, banners and daily rewards",
+        "Weekly Charge: a weekly twist, medals and a weekly leaderboard",
+        "15 achievements and 3 leaderboards with Google Play Games",
+        "Plays offline, no account needed; Turkish, English and Spanish in the game"
+      ],
+      "faq": [
+        {
+          "q": "Is Legion Charge free?",
+          "a": "Yes, it is free to download on Google Play."
+        },
+        {
+          "q": "Can I play offline?",
+          "a": "Yes. The game plays without internet and needs no account."
+        },
+        {
+          "q": "How many levels are there?",
+          "a": "There are 50 levels in 5 realms: Coastal Bridge, Green Valley, Snowy Pass, Golden Desert and Ember Realm."
+        },
+        {
+          "q": "What is the Weekly Charge?",
+          "a": "A weekly mode that unlocks after level 10. Everyone races on the same road with a new twist every week; you earn bronze, silver and gold medals, and the week's top 3 win a special banner."
+        },
+        {
+          "q": "Do ads interrupt battles?",
+          "a": "No. Rewarded ads are always optional and no ad ever interrupts a battle."
+        }
+      ]
+    },
+    "es": {
+      "title": "Legion Charge: juego de estrategia y carrera de ejércitos",
+      "description": "Haz crecer tu ejército por las puertas, aplasta hordas y derriba gigantes. 50 niveles en 5 reinos, habilidades de batalla, Carga Semanal. Gratis en Google Play.",
+      "tagline": "Elige la puerta. Haz crecer el ejército. Derriba al gigante.",
+      "intro": "Legion Charge es un juego de estrategia y carrera de ejércitos en el que cada puerta que eliges cambia tu ejército. Suma soldados, multiplícalos, convierte espadachines en escuderos o arriésgate con una puerta misteriosa. Las puertas llegan seguidas, así que piensa rápido: una mala elección puede costarte la batalla. Mira la fuerza enemiga antes de cada batalla y forma el ejército adecuado.",
+      "tags": [
+        "Estrategia",
+        "Carrera de ejércitos",
+        "Batallas tácticas"
+      ],
+      "sections": [
+        {
+          "h": "Cómo jugar",
+          "items": [
+            "Elige puertas por el camino: suma soldados, multiplícalos, cambia el tipo de unidad o prueba la puerta misteriosa.",
+            "Espadachines, arqueros y escuderos luchan de forma distinta: los arqueros desgastan ogros y gigantes desde lejos, los escudos frenan las flechas y las espadas aportan la masa.",
+            "Cada nivel tiene un gigante a mitad de camino y un gran gigante final. Vigila la maza: usa CARGA para aturdirlo, levanta el MURO DE ESCUDOS cuando baje y lanza una LLUVIA DE FLECHAS.",
+            "CARGA, LLUVIA DE FLECHAS y MURO DE ESCUDOS se usan una vez por batalla cada una; el momento lo decide todo."
+          ]
+        },
+        {
+          "h": "5 reinos, 50 niveles",
+          "items": [
+            "Puente Costero, Valle Verde, Paso Nevado, Desierto Dorado y Reino de Brasa.",
+            "Trampas, columnas de saqueadores, barriles de prisioneros, cajas de armas y pasillos sin vuelta atrás.",
+            "Gana oro, mejora tu ejército, compra rangos de comandante, colecciona banderas y reclama premios diarios."
+          ]
+        },
+        {
+          "h": "Carga Semanal",
+          "items": [
+            "Se desbloquea tras el nivel 10: el mismo camino para todos y un nuevo giro cada semana.",
+            "Medallas de bronce, plata y oro; los 3 mejores de la clasificación semanal ganan un estandarte especial."
+          ]
+        }
+      ],
+      "features": [
+        "50 niveles en 5 reinos",
+        "Espadachines, arqueros y escuderos",
+        "Un gigante a mitad de camino y un gigante final en cada nivel",
+        "Habilidades de batalla CARGA, LLUVIA DE FLECHAS y MURO DE ESCUDOS",
+        "Mejoras del ejército, rangos de comandante, banderas y premios diarios",
+        "Carga Semanal: un giro semanal, medallas y clasificación semanal",
+        "15 logros y 3 clasificaciones con Google Play Juegos",
+        "Se juega sin conexión y sin cuenta; turco, inglés y español en el juego"
+      ],
+      "faq": [
+        {
+          "q": "¿Legion Charge es gratis?",
+          "a": "Sí, se descarga gratis en Google Play."
+        },
+        {
+          "q": "¿Puedo jugar sin conexión?",
+          "a": "Sí. El juego funciona sin internet y no necesita cuenta."
+        },
+        {
+          "q": "¿Cuántos niveles hay?",
+          "a": "Hay 50 niveles en 5 reinos: Puente Costero, Valle Verde, Paso Nevado, Desierto Dorado y Reino de Brasa."
+        },
+        {
+          "q": "¿Qué es la Carga Semanal?",
+          "a": "Un modo semanal que se desbloquea tras el nivel 10. Todos compiten en el mismo camino con un nuevo giro cada semana; se ganan medallas de bronce, plata y oro, y los 3 mejores de la semana ganan un estandarte especial."
+        },
+        {
+          "q": "¿Los anuncios interrumpen las batallas?",
+          "a": "No. Los anuncios con recompensa son siempre opcionales y ningún anuncio interrumpe una batalla."
+        }
+      ]
+    }
   }
 ]

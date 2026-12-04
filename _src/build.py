@@ -128,15 +128,15 @@ def check_names(apps: list[dict]) -> list[str]:
 HOME = {
     "tr": {
         "title": "Exclusive LLM: Ücretsiz Bulmaca ve Zekâ Oyunları (Android)",
-        "description": "Android için ücretsiz bulmaca ve zekâ oyunları: BlockFour, BlockNest, Woodora Classic, Exclusive Quiz, Neon Eco-Grid; video, ses ve fotoğraf için ExStudio. Ölçülü reklam, sade tasarım.",
+        "description": "Android için ücretsiz bulmaca ve zekâ oyunları: BlockFour, BlockNest, Woodora Classic, Exclusive Quiz, Neon Eco-Grid, Legion Charge; video, ses ve fotoğraf için ExStudio. Ölçülü reklam, sade tasarım.",
     },
     "en": {
         "title": "Exclusive LLM: Free Puzzle & Brain Games for Android",
-        "description": "Free puzzle and brain games for Android: BlockFour, BlockNest, Woodora Classic, Exclusive Quiz and Neon Eco-Grid, plus ExStudio for video, audio and photo. Measured ads, clean design.",
+        "description": "Free puzzle and brain games for Android: BlockFour, BlockNest, Woodora Classic, Exclusive Quiz, Neon Eco-Grid and Legion Charge, plus ExStudio for video, audio and photo. Measured ads, clean design.",
     },
     "es": {
         "title": "Exclusive LLM: juegos de puzzles gratis para Android",
-        "description": "Juegos de puzzles y de lógica gratis para Android: BlockFour, BlockNest, Woodora Classic, Exclusive Quiz y Neon Eco-Grid, y ExStudio para video, audio y fotos.",
+        "description": "Juegos de puzzles y de lógica gratis para Android: BlockFour, BlockNest, Woodora Classic, Exclusive Quiz, Neon Eco-Grid y Legion Charge, y ExStudio para video, audio y fotos.",
     },
 }
 UI = {

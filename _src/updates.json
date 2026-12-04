@@ -9,6 +9,39 @@
  ],
  "entries": [
   {
+   "app": "legion-charge",
+   "version": "1.1.0",
+   "date": "2026-12-04",
+   "type": "launch",
+   "tr": {
+    "title": "Legion Charge Google Play'de",
+    "items": [
+     "Kapılardan geçip ordunu büyüt, düşman ordularını ez, devleri devir: 5 diyarda 50 bölüm",
+     "Kılıççı, okçu ve kalkancı; HÜCUM, OK YAĞMURU ve KALKAN DUVARI becerileri",
+     "Haftalık Hücum: herkes için aynı yol, her hafta yeni kural, madalyalar ve haftalık sıralama",
+     "İnternetsiz, hesap gerekmez; oyunda Türkçe, İngilizce ve İspanyolca"
+    ]
+   },
+   "en": {
+    "title": "Legion Charge is on Google Play",
+    "items": [
+     "Grow your army through gates, crush enemy hordes and topple giants: 50 levels in 5 realms",
+     "Swordsmen, archers and shieldbearers; CHARGE, ARROW RAIN and SHIELD WALL skills",
+     "Weekly Charge: the same road for everyone, a new twist every week, medals and a weekly leaderboard",
+     "Plays offline, no account needed; Turkish, English and Spanish in the game"
+    ]
+   },
+   "es": {
+    "title": "Legion Charge ya está en Google Play",
+    "items": [
+     "Haz crecer tu ejército por las puertas, aplasta hordas y derriba gigantes: 50 niveles en 5 reinos",
+     "Espadachines, arqueros y escuderos; habilidades CARGA, LLUVIA DE FLECHAS y MURO DE ESCUDOS",
+     "Carga Semanal: el mismo camino para todos, un nuevo giro cada semana, medallas y clasificación semanal",
+     "Sin conexión y sin cuenta; turco, inglés y español en el juego"
+    ]
+   }
+  },
+  {
    "app": "neon-eco-grid",
    "version": "1.1.6",
    "date": "2026-12-02",

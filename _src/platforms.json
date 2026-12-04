@@ -31,7 +31,7 @@
   },
   "legion-charge": {
    "package": "com.exclusivellm.legioncharge",
-   "android": "test",
+   "android": "play",
    "ios": "yakinda",
    "appstore_id": "6840451740"
   },

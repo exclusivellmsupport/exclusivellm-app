@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "site": "https://exclusivellm.app/",
  "games": [
   {
@@ -139,6 +139,29 @@
     "tr": "https://exclusivellm.app/neon-eco-grid/",
     "en": "https://exclusivellm.app/en/neon-eco-grid/",
     "es": "https://exclusivellm.app/es/neon-eco-grid/"
+   }
+  },
+  {
+   "slug": "legion-charge",
+   "name": "Legion Charge",
+   "package": "com.exclusivellm.legioncharge",
+   "icon": "https://exclusivellm.app/img/legioncharge.png",
+   "icon512": "https://exclusivellm.app/img/legioncharge.png",
+   "feature": "https://exclusivellm.app/img/legioncharge-feature.jpg",
+   "features": {
+    "tr": "https://exclusivellm.app/img/legioncharge-feature-tr.jpg",
+    "en": "https://exclusivellm.app/img/legioncharge-feature.jpg",
+    "es": "https://exclusivellm.app/img/legioncharge-feature-es.jpg"
+   },
+   "tagline": {
+    "tr": "Kapıyı seç, ordunu büyüt, devi devir.",
+    "en": "Pick the gate. Grow the army. Topple the giant.",
+    "es": "Elige la puerta. Haz crecer el ejército. Derriba al gigante."
+   },
+   "page": {
+    "tr": "https://exclusivellm.app/legion-charge/",
+    "en": "https://exclusivellm.app/en/legion-charge/",
+    "es": "https://exclusivellm.app/es/legion-charge/"
    }
   }
  ],

@@ -5,8 +5,16 @@
   <link href="https://exclusivellm.app/es/updates/"/>
   <link rel="self" href="https://exclusivellm.app/es/updates/feed.xml"/>
   <id>https://exclusivellm.app/es/updates/</id>
-  <updated>2026-12-02T12:00:00Z</updated>
+  <updated>2026-12-04T12:00:00Z</updated>
   <author><name>Exclusive LLM</name><email>support@exclusivellm.app</email></author>
+  <entry>
+    <title>Legion Charge 1.1.0: Legion Charge ya está en Google Play</title>
+    <link href="https://exclusivellm.app/es/updates/#legion-charge-1-1-0"/>
+    <id>https://exclusivellm.app/es/updates/#legion-charge-1-1-0</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <category term="Legion Charge"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Haz crecer tu ejército por las puertas, aplasta hordas y derriba gigantes: 50 niveles en 5 reinos&lt;/li&gt;&lt;li&gt;Espadachines, arqueros y escuderos; habilidades CARGA, LLUVIA DE FLECHAS y MURO DE ESCUDOS&lt;/li&gt;&lt;li&gt;Carga Semanal: el mismo camino para todos, un nuevo giro cada semana, medallas y clasificación semanal&lt;/li&gt;&lt;li&gt;Sin conexión y sin cuenta; turco, inglés y español en el juego&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Neon Eco-Grid 1.1.6: Neon Eco-Grid ya está en Google Play</title>
     <link href="https://exclusivellm.app/es/updates/#neon-eco-grid-1-1-6"/>
