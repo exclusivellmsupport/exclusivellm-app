@@ -53,8 +53,8 @@
    "slug": "woodora-classic",
    "name": "Woodora Classic",
    "package": "com.exclusivellm.woodoraclassic",
-   "icon": "https://exclusivellm.app/img/woodoraclassic.png",
-   "icon512": "https://exclusivellm.app/img/press/woodoraclassic-icon-512.png",
+   "icon": "https://exclusivellm.app/img/woodoraclassic-v2.png",
+   "icon512": "https://exclusivellm.app/img/press/woodoraclassic-v2-icon-512.png",
    "feature": "https://exclusivellm.app/img/woodoraclassic-feature.jpg",
    "features": {
     "tr": "https://exclusivellm.app/img/woodoraclassic-feature.jpg",
