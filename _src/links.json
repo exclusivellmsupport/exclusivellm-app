@@ -167,5 +167,11 @@
  "x-neonecogrid-1204": {"package": "com.exclusivellm.neonecogrid", "platform": "x", "hedef": "play", "dil": "tr", "not": "Neon Eco-Grid B üretim tanıtımı dikey TR (Google Play), 04.12.2026"},
  "yt-neonecogrid-1204": {"package": "com.exclusivellm.neonecogrid", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "Neon Eco-Grid B üretim tanıtımı dikey TR (Google Play), 04.12.2026"},
  "fb-neonecogrid-1204": {"package": "com.exclusivellm.neonecogrid", "platform": "facebook", "hedef": "play", "dil": "tr", "not": "Neon Eco-Grid B üretim tanıtımı dikey TR (Google Play), 04.12.2026"},
- "ig-neonecogrid-1204": {"package": "com.exclusivellm.neonecogrid", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "Neon Eco-Grid Hikâye bağlantı çıkartması (Google Play), 04.12.2026"}
+ "ig-neonecogrid-1204": {"package": "com.exclusivellm.neonecogrid", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "Neon Eco-Grid Hikâye bağlantı çıkartması (Google Play), 04.12.2026"},
+ "x-legioncharge-1205": {"package": "com.exclusivellm.legioncharge", "platform": "x", "hedef": "play", "dil": "tr", "not": "Legion Charge üretim tanıtımı 3D A TR (Google Play), 05.12.2026"},
+ "x-legioncharge-1205-en": {"package": "com.exclusivellm.legioncharge", "platform": "x", "hedef": "play", "dil": "en", "not": "Legion Charge üretim tanıtımı 3D A EN (Google Play), 05.12.2026"},
+ "yt-legioncharge-1205": {"package": "com.exclusivellm.legioncharge", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "Legion Charge K1 Short TR (Google Play), 05.12.2026"},
+ "yt-legioncharge-1205-en": {"package": "com.exclusivellm.legioncharge", "platform": "youtube", "hedef": "play", "dil": "en", "not": "Legion Charge 3D A Short EN (Google Play), 05.12.2026"},
+ "fb-legioncharge-1205": {"package": "com.exclusivellm.legioncharge", "platform": "facebook", "hedef": "play", "dil": "tr", "not": "Legion Charge 3D A Reels TR (Google Play), 05.12.2026"},
+ "ig-legioncharge-1205": {"package": "com.exclusivellm.legioncharge", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "Legion Charge Hikâye bağlantı çıkartması (Google Play), 05.12.2026"}
 }
