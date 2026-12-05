@@ -137,7 +137,7 @@
  },
  "en/updates/index.html": {
   "date": "2026-12-05",
-  "hash": "2eccc7f4f56d819e3971d4996a142003c2210c1a"
+  "hash": "5a7108cc088afd3d464e8cffd834344efd9eb3bb"
  },
  "en/woodora-classic/guide/index.html": {
   "date": "2026-12-05",
@@ -145,7 +145,7 @@
  },
  "en/woodora-classic/index.html": {
   "date": "2026-12-05",
-  "hash": "e81183e827e00fe31271e27fa8c956c47630fb0f"
+  "hash": "9fa1275a70154ca87b4aebfc156817bd92c4fb5c"
  },
  "es/8x8-vs-10x10-block-puzzle/index.html": {
   "date": "2026-12-04",
@@ -253,7 +253,7 @@
  },
  "es/updates/index.html": {
   "date": "2026-12-05",
-  "hash": "8b40a6741134d1378ee017876ea3952482cd8cc3"
+  "hash": "9a0fde084644b5465509bb1ef543522a6825f67b"
  },
  "es/woodora-classic/guide/index.html": {
   "date": "2026-12-05",
@@ -261,7 +261,7 @@
  },
  "es/woodora-classic/index.html": {
   "date": "2026-12-05",
-  "hash": "746d3d10d18041c2a00800618b81620368d8ecdf"
+  "hash": "876fe906a711ebf2dd731b928f4f0e8d337116af"
  },
  "exclusive-quiz/guide/index.html": {
   "date": "2026-12-05",
@@ -341,7 +341,7 @@
  },
  "updates/index.html": {
   "date": "2026-12-05",
-  "hash": "4f939eede81f1763c6eaa3a51edb577e12b418da"
+  "hash": "128a0ae6633ce109cc76bd4defb0a198129b563a"
  },
  "woodora-classic/guide/index.html": {
   "date": "2026-12-05",
@@ -349,6 +349,6 @@
  },
  "woodora-classic/index.html": {
   "date": "2026-12-05",
-  "hash": "b77758b3bd69e05b5776d20aca2588451f23ebd7"
+  "hash": "45e8ded31c635cb9c47c6e0d50a3c5dca9bf07d4"
  }
 }

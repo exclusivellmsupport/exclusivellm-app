@@ -9,6 +9,30 @@
  ],
  "entries": [
   {
+   "app": "woodora-classic",
+   "version": "1.0.24",
+   "date": "2026-11-30",
+   "type": "look",
+   "tr": {
+    "title": "Yeni 3B ahşap bloklar",
+    "items": [
+     "Bloklar yeniden çizildi: daha parlak, daha dolgun, 3B ahşap görünüm"
+    ]
+   },
+   "en": {
+    "title": "New 3D wooden blocks",
+    "items": [
+     "Blocks redrawn with a brighter, fuller, glossy 3D wood look"
+    ]
+   },
+   "es": {
+    "title": "Nuevos bloques de madera en 3D",
+    "items": [
+     "Bloques rediseñados con un aspecto de madera 3D brillante y con más volumen"
+    ]
+   }
+  },
+  {
    "app": "topple-isles",
    "version": "1.0.19",
    "date": "2026-12-05",
