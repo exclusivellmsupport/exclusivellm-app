@@ -1641,5 +1641,232 @@
         }
       ]
     }
+  },
+  {
+    "slug": "topple-isles",
+    "name": "Topple Isles",
+    "package": "com.exclusivellm.toppleisles",
+    "category": "CasualGame",
+    "icon": "toppleisles.png",
+    "feature": "toppleisles-feature.jpg",
+    "shots": {
+      "tr": [
+        "toppleisles-tr-1.webp",
+        "toppleisles-tr-2.webp",
+        "toppleisles-tr-3.webp",
+        "toppleisles-tr-4.webp",
+        "toppleisles-tr-5.webp",
+        "toppleisles-tr-6.webp",
+        "toppleisles-tr-7.webp"
+      ],
+      "en": [
+        "toppleisles-en-1.webp",
+        "toppleisles-en-2.webp",
+        "toppleisles-en-3.webp",
+        "toppleisles-en-4.webp",
+        "toppleisles-en-5.webp",
+        "toppleisles-en-6.webp",
+        "toppleisles-en-7.webp"
+      ],
+      "es": [
+        "toppleisles-es-1.webp",
+        "toppleisles-es-2.webp",
+        "toppleisles-es-3.webp",
+        "toppleisles-es-4.webp",
+        "toppleisles-es-5.webp",
+        "toppleisles-es-6.webp",
+        "toppleisles-es-7.webp"
+      ]
+    },
+    "video": {
+      "tr": "z2DuvTpNgxU",
+      "en": "OV6Dxvz-a1k",
+      "es": "OV6Dxvz-a1k"
+    },
+    "languages": [
+      "tr",
+      "en",
+      "es"
+    ],
+    "tr": {
+      "title": "Topple Isles: Top ile Kule Yıkma Fizik Oyunu",
+      "description": "Topla nişan al, gökyüzü adalarındaki kuleleri yık. 8 dünyada 160 bölüm, ağır gülle, bomba ve üçlü atış. İnternetsiz. Google Play'de ücretsiz.",
+      "tagline": "Nişan al, ateşle, kuleyi yık.",
+      "intro": "Topple Isles, bulutların üstünde süzülen adalarda geçen, rahatlatıcı ama bir o kadar tatmin edici bir fizik oyunu. Kuleye dokun, güllenin yayını gör ve bırak: ahşap lif boyunca kıymıklara ayrılır, taş parçalanır, cam tuzla buz olur. Masayı en az atışla temizle, 3 yıldızı kap.",
+      "tags": [
+        "Fizik",
+        "Kule yıkma",
+        "160 bölüm"
+      ],
+      "sections": [
+        {
+          "h": "Nasıl oynanır?",
+          "items": [
+            "Kuleye dokun ve parmağını sürükle: güllenin yayını görürsün. Bırakınca top ateşlenir.",
+            "Masadaki her bloğu aşağı düşür. Ne kadar az atış, o kadar çok yıldız.",
+            "Zorlu kuleler için ağır gülle, bomba ve üçlü atışı aç."
+          ]
+        },
+        {
+          "h": "8 gökyüzü dünyası, 160 bölüm",
+          "items": [
+            "Çayır Adası, Mercan Koyu, Ayaz Tepe, Kor Kanyonu, Yıldız Burnu, Antik Tapınak, Kristal Mağara ve Gök Limanı.",
+            "Cam, boya kutuları, TNT fıçıları, kaygan buz, kırılmaz çelik, çatlayan mermer ve zincirleme kırılan kristaller.",
+            "Vinçlerden sarkan yükler, dönen masalar, rüzgâr, sallanan adalar, kalkan kapıları ve ikiz kuleler."
+          ]
+        }
+      ],
+      "features": [
+        "8 gökyüzü dünyasında 160 bölüm",
+        "Dokun, nişan al, bırak: güllenin yayını gör",
+        "Ahşap, taş, cam, çelik, mermer ve kristal bloklar",
+        "Ağır gülle, bomba ve üçlü atış",
+        "Masayı en az atışla temizle, 3 yıldız topla",
+        "Google Play Games ile başarımlar ve sıralamalar",
+        "İnternetsiz oynanır, hesap gerekmez; oyunda Türkçe, İngilizce, İspanyolca ve Arapça"
+      ],
+      "faq": [
+        {
+          "q": "Topple Isles ücretsiz mi?",
+          "a": "Evet, Google Play'den ücretsiz indirilir."
+        },
+        {
+          "q": "İnternet olmadan oynanır mı?",
+          "a": "Evet. Oyun internetsiz oynanır ve hesap gerektirmez."
+        },
+        {
+          "q": "Kaç bölüm var?",
+          "a": "8 gökyüzü dünyasında 160 bölüm var: Çayır Adası'ndan Gök Limanı'na."
+        },
+        {
+          "q": "3 yıldızı nasıl alırım?",
+          "a": "Masadaki tüm blokları olabildiğince az atışla düşür. Atış sayın ne kadar azsa o kadar çok yıldız kazanırsın."
+        },
+        {
+          "q": "Reklamlar oyunu böler mi?",
+          "a": "Hayır. Ödüllü reklamlar her zaman isteğe bağlıdır; atışın ortasında reklam çıkmaz."
+        }
+      ]
+    },
+    "en": {
+      "title": "Topple Isles: Cannon Tower Smash Physics Game",
+      "description": "Aim the cannon and topple towers on islands in the sky. 160 levels in 8 worlds, heavy balls, bombs and triple shots. Plays offline. Free on Google Play.",
+      "tagline": "Aim, fire, topple the tower.",
+      "intro": "Topple Isles is a relaxing yet satisfying physics game set on floating islands high above the clouds. Touch the tower, see the arc of your cannonball and let it fly: wood splinters along the grain, stone breaks into chunks and glass shatters. Clear the table in as few shots as you can for 3 stars.",
+      "tags": [
+        "Physics",
+        "Tower smash",
+        "160 levels"
+      ],
+      "sections": [
+        {
+          "h": "How to play",
+          "items": [
+            "Touch the tower and drag: you will see the arc of your cannonball. Release to fire.",
+            "Knock every block off the table. The fewer shots, the more stars.",
+            "Unlock heavy balls, bombs and the triple shot for the toughest towers."
+          ]
+        },
+        {
+          "h": "8 sky worlds, 160 levels",
+          "items": [
+            "Meadow Isle, Coral Bay, Frost Peak, Ember Canyon, Starlight Cape, Ancient Temple, Crystal Hollow and Sky Harbor.",
+            "Glass, paint cans, TNT barrels, slippery ice, unbreakable steel, cracking marble and crystals that shatter in a chain.",
+            "Cargo hanging from cranes, spinning tables, wind, swaying islands, shield gates and twin towers."
+          ]
+        }
+      ],
+      "features": [
+        "160 levels in 8 sky worlds",
+        "Touch, aim, release: see the arc of your shot",
+        "Wood, stone, glass, steel, marble and crystal blocks",
+        "Heavy balls, bombs and the triple shot",
+        "Clear the table in as few shots as you can for 3 stars",
+        "Achievements and leaderboards with Google Play Games",
+        "Plays offline, no account needed; English, Turkish, Spanish and Arabic in the game"
+      ],
+      "faq": [
+        {
+          "q": "Is Topple Isles free?",
+          "a": "Yes, it is free to download on Google Play."
+        },
+        {
+          "q": "Can I play offline?",
+          "a": "Yes. The game plays without internet and needs no account."
+        },
+        {
+          "q": "How many levels are there?",
+          "a": "There are 160 levels in 8 sky worlds, from Meadow Isle to Sky Harbor."
+        },
+        {
+          "q": "How do I get 3 stars?",
+          "a": "Knock every block off the table in as few shots as you can. The fewer shots you use, the more stars you earn."
+        },
+        {
+          "q": "Do ads interrupt the game?",
+          "a": "No. Rewarded ads are always optional and no ad ever appears in the middle of a shot."
+        }
+      ]
+    },
+    "es": {
+      "title": "Topple Isles: juego de física con cañón y torres",
+      "description": "Apunta el cañón y derriba torres en islas del cielo. 160 niveles en 8 mundos, bala pesada, bomba y disparo triple. Sin conexión. Gratis en Google Play.",
+      "tagline": "Apunta, dispara, derriba la torre.",
+      "intro": "Topple Isles es un juego de física relajante y muy satisfactorio en islas flotantes sobre las nubes. Toca la torre, mira la trayectoria de la bala y dispara: la madera se astilla, la piedra se rompe en trozos y el cristal estalla. Limpia la mesa con el menor número de disparos para ganar 3 estrellas.",
+      "tags": [
+        "Física",
+        "Derribar torres",
+        "160 niveles"
+      ],
+      "sections": [
+        {
+          "h": "Cómo jugar",
+          "items": [
+            "Toca la torre y arrastra: verás la trayectoria de la bala. Suelta para disparar.",
+            "Tira cada bloque de la mesa. Cuantos menos disparos, más estrellas.",
+            "Desbloquea la bala pesada, la bomba y el disparo triple para las torres más difíciles."
+          ]
+        },
+        {
+          "h": "8 mundos en el cielo, 160 niveles",
+          "items": [
+            "Isla Pradera, Bahía Coral, Pico Helado, Cañón Ascua, Cabo Estelar, Templo Antiguo, Gruta de Cristal y Puerto Celeste.",
+            "Cristal, botes de pintura, barriles de TNT, hielo resbaladizo, acero irrompible, mármol que se agrieta y cristales que estallan en cadena.",
+            "Cajas colgadas de grúas, mesas giratorias, viento, islas que se balancean, escudos y torres gemelas."
+          ]
+        }
+      ],
+      "features": [
+        "160 niveles en 8 mundos en el cielo",
+        "Toca, apunta y suelta: mira la trayectoria del disparo",
+        "Bloques de madera, piedra, cristal, acero, mármol y cristal brillante",
+        "Bala pesada, bomba y disparo triple",
+        "Limpia la mesa con pocos disparos para ganar 3 estrellas",
+        "Logros y clasificaciones con Google Play Juegos",
+        "Se juega sin conexión y sin cuenta; español, inglés, turco y árabe en el juego"
+      ],
+      "faq": [
+        {
+          "q": "¿Topple Isles es gratis?",
+          "a": "Sí, se descarga gratis en Google Play."
+        },
+        {
+          "q": "¿Puedo jugar sin conexión?",
+          "a": "Sí. El juego funciona sin internet y no necesita cuenta."
+        },
+        {
+          "q": "¿Cuántos niveles hay?",
+          "a": "Hay 160 niveles en 8 mundos en el cielo, de Isla Pradera a Puerto Celeste."
+        },
+        {
+          "q": "¿Cómo consigo 3 estrellas?",
+          "a": "Tira todos los bloques de la mesa con el menor número de disparos. Cuantos menos disparos uses, más estrellas ganas."
+        },
+        {
+          "q": "¿Los anuncios interrumpen el juego?",
+          "a": "No. Los anuncios con recompensa son siempre opcionales y nunca aparece un anuncio en medio de un disparo."
+        }
+      ]
+    }
   }
 ]

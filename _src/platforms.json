@@ -42,7 +42,7 @@
   },
   "topple-isles": {
    "package": "com.exclusivellm.toppleisles",
-   "android": "test",
+   "android": "play",
    "ios": "yakinda",
    "appstore_id": "6840413517"
   },

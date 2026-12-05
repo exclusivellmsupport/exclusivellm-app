@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "site": "https://exclusivellm.app/",
  "games": [
   {
@@ -162,6 +162,29 @@
     "tr": "https://exclusivellm.app/legion-charge/",
     "en": "https://exclusivellm.app/en/legion-charge/",
     "es": "https://exclusivellm.app/es/legion-charge/"
+   }
+  },
+  {
+   "slug": "topple-isles",
+   "name": "Topple Isles",
+   "package": "com.exclusivellm.toppleisles",
+   "icon": "https://exclusivellm.app/img/toppleisles.png",
+   "icon512": "https://exclusivellm.app/img/toppleisles.png",
+   "feature": "https://exclusivellm.app/img/toppleisles-feature.jpg",
+   "features": {
+    "tr": "https://exclusivellm.app/img/toppleisles-feature-tr.jpg",
+    "en": "https://exclusivellm.app/img/toppleisles-feature.jpg",
+    "es": "https://exclusivellm.app/img/toppleisles-feature-es.jpg"
+   },
+   "tagline": {
+    "tr": "Nişan al, ateşle, kuleyi yık.",
+    "en": "Aim, fire, topple the tower.",
+    "es": "Apunta, dispara, derriba la torre."
+   },
+   "page": {
+    "tr": "https://exclusivellm.app/topple-isles/",
+    "en": "https://exclusivellm.app/en/topple-isles/",
+    "es": "https://exclusivellm.app/es/topple-isles/"
    }
   }
  ],

@@ -9,6 +9,39 @@
  ],
  "entries": [
   {
+   "app": "topple-isles",
+   "version": "1.0.19",
+   "date": "2026-12-05",
+   "type": "launch",
+   "tr": {
+    "title": "Topple Isles Google Play'de",
+    "items": [
+     "Topla nişan al, gökyüzü adalarındaki kuleleri yık: 8 dünyada 160 bölüm",
+     "Ahşap, taş, cam, çelik, mermer ve kristal bloklar; ağır gülle, bomba ve üçlü atış",
+     "Masayı en az atışla temizle, 3 yıldız topla; Google Play Games başarımları",
+     "İnternetsiz, hesap gerekmez; oyunda Türkçe, İngilizce, İspanyolca ve Arapça"
+    ]
+   },
+   "en": {
+    "title": "Topple Isles is on Google Play",
+    "items": [
+     "Aim the cannon and topple towers on islands in the sky: 160 levels in 8 worlds",
+     "Wood, stone, glass, steel, marble and crystal blocks; heavy balls, bombs and the triple shot",
+     "Clear the table in as few shots as you can for 3 stars; Google Play Games achievements",
+     "Plays offline, no account needed; English, Turkish, Spanish and Arabic in the game"
+    ]
+   },
+   "es": {
+    "title": "Topple Isles ya está en Google Play",
+    "items": [
+     "Apunta el cañón y derriba torres en islas del cielo: 160 niveles en 8 mundos",
+     "Bloques de madera, piedra, cristal, acero, mármol y cristal brillante; bala pesada, bomba y disparo triple",
+     "Limpia la mesa con pocos disparos para ganar 3 estrellas; logros de Google Play Juegos",
+     "Sin conexión y sin cuenta; español, inglés, turco y árabe en el juego"
+    ]
+   }
+  },
+  {
    "app": "legion-charge",
    "version": "1.1.0",
    "date": "2026-12-04",
