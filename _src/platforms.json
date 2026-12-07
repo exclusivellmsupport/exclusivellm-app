@@ -69,6 +69,12 @@
    "android": "test",
    "ios": "yakinda",
    "appstore_id": "6840744032"
+  },
+  "shorebite": {
+   "package": "com.exclusivellm.shorebite",
+   "android": "test",
+   "ios": "yakinda",
+   "appstore_id": "6843682365"
   }
  }
 }
