@@ -34,6 +34,7 @@
  "ig-neonecogrid": {"package": "com.exclusivellm.neonecogrid", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "Instagram Hikâye bağlantı çıkartması (genel; Neon Eco-Grid öne çıkanı), 02.12.2026"},
  "ig-legioncharge": {"package": "com.exclusivellm.legioncharge", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "Instagram Hikâye bağlantı çıkartması (genel; Legion Charge öne çıkanı), 04.12.2026"},
  "ig-toppleisles": {"package": "com.exclusivellm.toppleisles", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "Instagram Hikâye bağlantı çıkartması (genel; Topple Isles öne çıkanı), 05.12.2026"},
+ "ig-wordsky": {"package": "com.exclusivellm.wordsky", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "Instagram Hikâye bağlantı çıkartması (genel; Wordsky öne çıkanı), 07.12.2026"},
  "ig-yakinda": {"package": null, "platform": "instagram", "hedef": "site", "dil": "tr", "not": "Instagram \"Yakında\" öne çıkanının kalıcı Hikâyesi (kapalı testteki oyunlar → ana sayfa Yolda bölümü), 21.11.2026"},
  "yt-yakinda": {"package": null, "platform": "youtube", "hedef": "site", "dil": "tr", "not": "YouTube \"Yakında: Yeni Oyunlarımız\" oynatma listesi açıklaması (kapalı testteki oyunlar), 21.11.2026"},
  "yt-quiz-1121": {"package": "com.exclusivellm.quiz", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "YouTube 3D A uzun video açıklaması + sabit yorum, 21.11.2026"},

@@ -5,8 +5,16 @@
   <link href="https://exclusivellm.app/updates/"/>
   <link rel="self" href="https://exclusivellm.app/updates/feed.xml"/>
   <id>https://exclusivellm.app/updates/</id>
-  <updated>2026-12-05T12:00:00Z</updated>
+  <updated>2026-12-07T12:00:00Z</updated>
   <author><name>Exclusive LLM</name><email>support@exclusivellm.app</email></author>
+  <entry>
+    <title>Wordsky 1.0.9: Wordsky Google Play&#x27;de</title>
+    <link href="https://exclusivellm.app/updates/#wordsky-1-0-9"/>
+    <id>https://exclusivellm.app/updates/#wordsky-1-0-9</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Wordsky"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Balonla dünyayı gez, gizli kelimeleri bul: 12 bölgede 300 durak&lt;/li&gt;&lt;li&gt;Her kelime Kapadokya&amp;#x27;dan Machu Picchu&amp;#x27;ya resimli manzaraları aydınlatır&lt;/li&gt;&lt;li&gt;Her tahtada gizli kelime, bölge sonunda kartpostal; Fener, Pusula ve Dürbün ipuçları&lt;/li&gt;&lt;li&gt;İnternetsiz; Türkçe ve İngilizce kelime listeleri&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Topple Isles 1.0.19: Topple Isles Google Play&#x27;de</title>
     <link href="https://exclusivellm.app/updates/#topple-isles-1-0-19"/>

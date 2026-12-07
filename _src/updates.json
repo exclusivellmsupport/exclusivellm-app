@@ -9,6 +9,39 @@
  ],
  "entries": [
   {
+   "app": "wordsky",
+   "version": "1.0.9",
+   "date": "2026-12-07",
+   "type": "launch",
+   "tr": {
+    "title": "Wordsky Google Play'de",
+    "items": [
+     "Balonla dünyayı gez, gizli kelimeleri bul: 12 bölgede 300 durak",
+     "Her kelime Kapadokya'dan Machu Picchu'ya resimli manzaraları aydınlatır",
+     "Her tahtada gizli kelime, bölge sonunda kartpostal; Fener, Pusula ve Dürbün ipuçları",
+     "İnternetsiz; Türkçe ve İngilizce kelime listeleri"
+    ]
+   },
+   "en": {
+    "title": "Wordsky is on Google Play",
+    "items": [
+     "Fly a balloon around the world and find hidden words: 300 stops in 12 regions",
+     "Every word lights up painted places from Cappadocia to Machu Picchu",
+     "A secret word on every board, a postcard after every region; Lantern, Compass and Binoculars hints",
+     "Plays offline; English and Turkish word lists"
+    ]
+   },
+   "es": {
+    "title": "Wordsky ya está en Google Play",
+    "items": [
+     "Viaja en globo por el mundo y encuentra palabras ocultas: 300 paradas en 12 regiones",
+     "Cada palabra ilumina paisajes pintados, de Capadocia a Machu Picchu",
+     "Una palabra secreta en cada tablero y una postal al terminar cada región; pistas Farol, Brújula y Prismáticos",
+     "Sin conexión; listas de palabras en inglés y turco (el juego no está en español)"
+    ]
+   }
+  },
+  {
    "app": "woodora-classic",
    "version": "1.0.24",
    "date": "2026-11-30",

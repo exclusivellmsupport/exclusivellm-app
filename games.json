@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "site": "https://exclusivellm.app/",
  "games": [
   {
@@ -185,6 +185,29 @@
     "tr": "https://exclusivellm.app/topple-isles/",
     "en": "https://exclusivellm.app/en/topple-isles/",
     "es": "https://exclusivellm.app/es/topple-isles/"
+   }
+  },
+  {
+   "slug": "wordsky",
+   "name": "Wordsky",
+   "package": "com.exclusivellm.wordsky",
+   "icon": "https://exclusivellm.app/img/wordsky.png",
+   "icon512": "https://exclusivellm.app/img/wordsky.png",
+   "feature": "https://exclusivellm.app/img/wordsky-feature.jpg",
+   "features": {
+    "tr": "https://exclusivellm.app/img/wordsky-feature-tr.jpg",
+    "en": "https://exclusivellm.app/img/wordsky-feature.jpg",
+    "es": "https://exclusivellm.app/img/wordsky-feature.jpg"
+   },
+   "tagline": {
+    "tr": "Kelimeyi bul, manzarayı aydınlat.",
+    "en": "Find the word, light up the view.",
+    "es": "Encuentra la palabra, ilumina el paisaje."
+   },
+   "page": {
+    "tr": "https://exclusivellm.app/wordsky/",
+    "en": "https://exclusivellm.app/en/wordsky/",
+    "es": "https://exclusivellm.app/es/wordsky/"
    }
   }
  ],

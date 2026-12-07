@@ -48,7 +48,7 @@
   },
   "wordsky": {
    "package": "com.exclusivellm.wordsky",
-   "android": "test",
+   "android": "play",
    "ios": "yakinda",
    "appstore_id": "6840421803"
   },

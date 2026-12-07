@@ -1868,5 +1868,243 @@
         }
       ]
     }
+  },
+  {
+    "slug": "wordsky",
+    "name": "Wordsky",
+    "package": "com.exclusivellm.wordsky",
+    "category": "PuzzleGame",
+    "icon": "wordsky.png",
+    "feature": "wordsky-feature.jpg",
+    "shots": {
+      "tr": [
+        "wordsky-tr-1.webp",
+        "wordsky-tr-2.webp",
+        "wordsky-tr-3.webp",
+        "wordsky-tr-4.webp",
+        "wordsky-tr-5.webp",
+        "wordsky-tr-6.webp",
+        "wordsky-tr-7.webp"
+      ],
+      "en": [
+        "wordsky-en-1.webp",
+        "wordsky-en-2.webp",
+        "wordsky-en-3.webp",
+        "wordsky-en-4.webp",
+        "wordsky-en-5.webp",
+        "wordsky-en-6.webp",
+        "wordsky-en-7.webp"
+      ],
+      "es": [
+        "wordsky-en-1.webp",
+        "wordsky-en-2.webp",
+        "wordsky-en-3.webp",
+        "wordsky-en-4.webp",
+        "wordsky-en-5.webp",
+        "wordsky-en-6.webp",
+        "wordsky-en-7.webp"
+      ]
+    },
+    "video": {
+      "tr": "qeuyIozCgNM",
+      "en": "Bq6jeSDbl04",
+      "es": "Bq6jeSDbl04"
+    },
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "tr": {
+      "title": "Wordsky: Kelime Avı Yolculuğu, Balonla Dünyayı Gez",
+      "description": "Gizli kelimeleri bul, resimli manzaraları aydınlat, balonla 12 bölgede 300 durağı gez. Türkçe ve İngilizce kelime listeleri. İnternetsiz. Google Play'de ücretsiz.",
+      "tagline": "Kelimeyi bul, manzarayı aydınlat.",
+      "intro": "Wordsky, sıcak hava balonuyla dünyayı kelime kelime gezdiğin rahatlatıcı bir kelime avı oyunu. Harflerin üzerinde kaydırarak kelimeleri bul: her kelime bir fener, bir pencere ya da gökyüzünden bir parça yakar, sonunda bütün manzara ışıl ışıl olur. Kapadokya'dan Machu Picchu'ya 12 bölgede 300 durak seni bekliyor.",
+      "tags": [
+        "Kelime avı",
+        "Balon yolculuğu",
+        "300 durak"
+      ],
+      "sections": [
+        {
+          "h": "Nasıl oynanır?",
+          "items": [
+            "Harflerin üzerinde kaydırarak listedeki kelimeleri bul. Her kelime manzaranın bir parçasını aydınlatır.",
+            "Artan harfler gizli bir kelime saklar. Onu çöz, durağın mührünü kap.",
+            "Her durakta kelime başına 20 saniyen var. Rahat oynamak istersen süreyi Ayarlar'dan kapat.",
+            "Takılınca Fener, Pusula ve Dürbün ipuçları yardıma koşar."
+          ]
+        },
+        {
+          "h": "12 bölge, 300 durak",
+          "items": [
+            "Kapadokya, İstanbul, Santorini, Venedik, Provence, Sahra, Kyoto, Bali, Amazon, Patagonya, Norveç fiyortları ve Machu Picchu.",
+            "Her bölgenin kendi resimli manzarası, kelime temaları ve müziği var.",
+            "Şekilli tahtalar (kubbe, kemer, kalp, pagoda) ve bölge sonunda albümüne gelen kartpostallar.",
+            "Önce küçük tahtalar ve kısa kelimeler, sonra büyük tahtalar ve zorlu kelimeler."
+          ]
+        }
+      ],
+      "features": [
+        "Balonla 12 bölgede 300 durak",
+        "Her kelime resimli manzarayı biraz daha aydınlatır",
+        "Her tahtada gizli kelime ve durak mührü",
+        "Kubbe, kemer, kalp ve pagoda biçimli tahtalar",
+        "Bölge bitince albüme yeni kartpostal",
+        "Kelime başına 20 saniye; süre Ayarlar'dan kapatılabilir",
+        "Fener, Pusula ve Dürbün ipuçları",
+        "Yazı boyutu, dokunarak seçme, yüksek kontrast, renk körü dostu renkler ve hareketleri azaltma",
+        "İnternetsiz oynanır; Türkçe ve İngilizce kelime listeleri"
+      ],
+      "faq": [
+        {
+          "q": "Wordsky ücretsiz mi?",
+          "a": "Evet, Google Play'den ücretsiz indirilir."
+        },
+        {
+          "q": "İnternet olmadan oynanır mı?",
+          "a": "Evet. Wordsky internetsiz oynanır."
+        },
+        {
+          "q": "Kaç durak var?",
+          "a": "12 bölgede 300 durak var: Kapadokya, İstanbul, Santorini, Venedik, Provence, Sahra, Kyoto, Bali, Amazon, Patagonya, Norveç fiyortları ve Machu Picchu."
+        },
+        {
+          "q": "Süre beni zorluyor, kapatabilir miyim?",
+          "a": "Evet. Her durakta kelime başına 20 saniye var; rahat oynamak istersen süreyi Ayarlar'dan kapatabilirsin."
+        },
+        {
+          "q": "Hangi dillerde oynanır?",
+          "a": "Wordsky'de Türkçe ve İngilizce kelime listeleri var."
+        }
+      ]
+    },
+    "en": {
+      "title": "Wordsky: Word Search Voyage Around the World",
+      "description": "Find hidden words, light up painted places and fly a balloon to 300 stops in 12 regions. English and Turkish word lists. Plays offline. Free on Google Play.",
+      "tagline": "Find the word, light up the view.",
+      "intro": "Wordsky is a relaxing word search game where you travel the world by hot-air balloon, one word at a time. Swipe across the letters to find each word: every word lights a lantern, a window or a slice of sky, until the whole view glows. 300 stops in 12 regions, from Cappadocia to Machu Picchu, are waiting for you.",
+      "tags": [
+        "Word search",
+        "Balloon voyage",
+        "300 stops"
+      ],
+      "sections": [
+        {
+          "h": "How to play",
+          "items": [
+            "Swipe across the letters to find the words on the list. Every word lights up part of the scene.",
+            "Leftover letters spell a secret word. Crack it to earn the stop's stamp.",
+            "Every stop gives you 20 seconds per word. Prefer to relax? Turn the timer off in Settings.",
+            "Lantern, Compass and Binoculars hints help when you get stuck."
+          ]
+        },
+        {
+          "h": "12 regions, 300 stops",
+          "items": [
+            "Cappadocia, Istanbul, Santorini, Venice, Provence, the Sahara, Kyoto, Bali, the Amazon, Patagonia, the Norway fjords and Machu Picchu.",
+            "Each region has its own painted scene, word themes and music.",
+            "Shaped boards (domes, arches, hearts, pagodas) and a postcard for your album at the end of every region.",
+            "Small boards and short words first, bigger boards and trickier words later."
+          ]
+        }
+      ],
+      "features": [
+        "300 stops in 12 regions by balloon",
+        "Every word lights up more of a painted scene",
+        "A secret word and a stop stamp on every board",
+        "Dome, arch, heart and pagoda shaped boards",
+        "A new postcard for your album after every region",
+        "20 seconds per word; turn the timer off in Settings",
+        "Lantern, Compass and Binoculars hints",
+        "Text size, tap-to-select, high contrast, color-blind friendly colors and reduced motion",
+        "Plays offline; English and Turkish word lists"
+      ],
+      "faq": [
+        {
+          "q": "Is Wordsky free?",
+          "a": "Yes, it is free to download on Google Play."
+        },
+        {
+          "q": "Can I play offline?",
+          "a": "Yes. Wordsky plays without internet."
+        },
+        {
+          "q": "How many stops are there?",
+          "a": "There are 300 stops in 12 regions: Cappadocia, Istanbul, Santorini, Venice, Provence, the Sahara, Kyoto, Bali, the Amazon, Patagonia, the Norway fjords and Machu Picchu."
+        },
+        {
+          "q": "Can I turn the timer off?",
+          "a": "Yes. Every stop gives you 20 seconds per word, and you can turn the timer off in Settings if you prefer to relax."
+        },
+        {
+          "q": "Which languages does it support?",
+          "a": "Wordsky has English and Turkish word lists."
+        }
+      ]
+    },
+    "es": {
+      "title": "Wordsky: sopa de letras y viaje en globo por el mundo",
+      "description": "Encuentra palabras ocultas, ilumina paisajes pintados y viaja en globo por 300 paradas en 12 regiones. Listas de palabras en inglés y turco. Sin conexión. Gratis en Google Play.",
+      "tagline": "Encuentra la palabra, ilumina el paisaje.",
+      "intro": "Wordsky es una sopa de letras relajante en la que recorres el mundo en globo, palabra a palabra. Desliza el dedo sobre las letras para encontrar cada palabra: cada una enciende un farol, una ventana o un trozo de cielo, hasta que todo el paisaje brilla. Te esperan 300 paradas en 12 regiones, de Capadocia a Machu Picchu. El juego está en inglés y turco.",
+      "tags": [
+        "Sopa de letras",
+        "Viaje en globo",
+        "300 paradas"
+      ],
+      "sections": [
+        {
+          "h": "Cómo jugar",
+          "items": [
+            "Desliza el dedo sobre las letras para encontrar las palabras de la lista. Cada palabra ilumina una parte del paisaje.",
+            "Las letras sobrantes forman una palabra secreta. Descúbrela para ganar el sello de la parada.",
+            "Cada parada te da 20 segundos por palabra. ¿Prefieres jugar tranquilo? Desactiva el tiempo en Ajustes.",
+            "Las pistas Farol, Brújula y Prismáticos te ayudan cuando te atascas."
+          ]
+        },
+        {
+          "h": "12 regiones, 300 paradas",
+          "items": [
+            "Capadocia, Estambul, Santorini, Venecia, Provenza, el Sáhara, Kioto, Bali, el Amazonas, la Patagonia, los fiordos de Noruega y Machu Picchu.",
+            "Cada región tiene su propio paisaje pintado, temas de palabras y música.",
+            "Tableros con forma (cúpulas, arcos, corazones, pagodas) y una postal para tu álbum al terminar cada región.",
+            "Primero tableros pequeños y palabras cortas, después tableros grandes y palabras más difíciles."
+          ]
+        }
+      ],
+      "features": [
+        "300 paradas en 12 regiones en globo",
+        "Cada palabra ilumina un poco más el paisaje pintado",
+        "Una palabra secreta y un sello en cada tablero",
+        "Tableros con forma de cúpula, arco, corazón y pagoda",
+        "Una postal nueva para tu álbum al terminar cada región",
+        "20 segundos por palabra; el tiempo se puede desactivar en Ajustes",
+        "Pistas Farol, Brújula y Prismáticos",
+        "Tamaño de texto, selección por toque, alto contraste, colores aptos para daltónicos y menos movimiento",
+        "Se juega sin conexión; listas de palabras en inglés y turco (sin español)"
+      ],
+      "faq": [
+        {
+          "q": "¿Wordsky es gratis?",
+          "a": "Sí, se descarga gratis en Google Play."
+        },
+        {
+          "q": "¿Puedo jugar sin conexión?",
+          "a": "Sí. Wordsky funciona sin internet."
+        },
+        {
+          "q": "¿Cuántas paradas hay?",
+          "a": "Hay 300 paradas en 12 regiones, de Capadocia a Machu Picchu."
+        },
+        {
+          "q": "¿Se puede desactivar el tiempo?",
+          "a": "Sí. Cada parada da 20 segundos por palabra, y puedes desactivar el tiempo en Ajustes."
+        },
+        {
+          "q": "¿Está en español?",
+          "a": "No. Wordsky tiene listas de palabras en inglés y turco."
+        }
+      ]
+    }
   }
 ]
