@@ -5,6 +5,8 @@
  "yt-legioncharge-en": {"package": "com.exclusivellm.legioncharge", "platform": "youtube", "hedef": "otomatik", "dil": "en", "not": "YouTube genel, EN üretim tanıtımı 3D A (Play Video alanı), 30.11.2026"},
  "yt-toppleisles": {"package": "com.exclusivellm.toppleisles", "platform": "youtube", "hedef": "otomatik", "dil": "tr", "not": "YouTube genel, TR üretim tanıtımı C z2DuvTpNgxU (Play Video alanı), 05.12.2026"},
  "yt-toppleisles-en": {"package": "com.exclusivellm.toppleisles", "platform": "youtube", "hedef": "otomatik", "dil": "en", "not": "YouTube genel, EN üretim tanıtımı C (Play Video alanı), 05.12.2026"},
+ "yt-wordsky": {"package": "com.exclusivellm.wordsky", "platform": "youtube", "hedef": "otomatik", "dil": "tr", "not": "YouTube genel, TR üretim tanıtımı B (Play Video alanı), 07.12.2026"},
+ "yt-wordsky-en": {"package": "com.exclusivellm.wordsky", "platform": "youtube", "hedef": "otomatik", "dil": "en", "not": "YouTube genel, EN üretim tanıtımı B (Play Video alanı), 07.12.2026"},
  "yt-neonecogrid": {"package": "com.exclusivellm.neonecogrid", "platform": "youtube", "hedef": "otomatik", "dil": "tr", "not": "YouTube genel, TR üretim tanıtımı (Play Video alanı), 30.11.2026"},
  "yt-neonecogrid-en": {"package": "com.exclusivellm.neonecogrid", "platform": "youtube", "hedef": "otomatik", "dil": "en", "not": "YouTube genel, EN üretim tanıtımı (Play Video alanı), 30.11.2026"},
  "yt-blocknest": {"package": "com.exclusivellm.blocknest", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "YouTube genel (uzun video açıklaması / sabit yorum)"},
