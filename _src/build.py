@@ -46,7 +46,7 @@ OG_LOCALE = {"tr": "tr_TR", "en": "en_US", "es": "es_ES"}
 # --- Dil başına öne çıkan grafik (19.11.2026) ----------------------------------------------------------
 # img/<ad>-feature.jpg temel dosyadır; img/<ad>-feature-<dil>.jpg varsa o dilin sayfalarında (görsel, og:image,
 # JSON-LD, games.json) o kullanılır. Yazılı grafik her dilde o dilin yazısıyla görünmeli: denetim aşağıda.
-FEATURE_BASE_LANG = {"woodoraclassic-feature.jpg": "tr", "blockfour-feature.jpg": "tr"}  # belirtilmeyen: "en"
+FEATURE_BASE_LANG = {"woodoraclassic-feature.jpg": "tr", "blockfour-feature.jpg": "tr", "felekora-feature.jpg": "tr"}  # belirtilmeyen: "en"
 FEATURE_ONE_FOR_ALL = {  # yalnızca logo/marka yazısı olan, her dilde aynı kalabilen grafikler
     # toppleisles-feature.jpg 20.11.2026'dan beri dil başına yazılı (Top ile Yık / Cannon Smash / Cañón y Torres)
 }
@@ -54,6 +54,8 @@ FEATURE_MISSING_OK = {  # (grafik, dil): uygulamada o dil yok, İngilizcesi gös
     ("wordsky-feature.jpg", "es"): "Wordsky yalnızca TR/EN",
     ("quiz-feature.jpg", "es"): "Exclusive Quiz yalnızca TR/EN",
     ("quizmora-feature.jpg", "es"): "Quizmora yalnızca TR/EN",
+    ("felekora-feature.jpg", "en"): "Felekora yalnızca TR",
+    ("felekora-feature.jpg", "es"): "Felekora yalnızca TR",
 }
 _FEATURE_RE = re.compile(r"([\w-]+-feature)\.jpg")
 

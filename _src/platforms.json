@@ -75,6 +75,11 @@
    "android": "test",
    "ios": "yakinda",
    "appstore_id": "6843682365"
+  },
+  "felekora": {
+   "package": "com.exclusivellm.felekora",
+   "android": "test",
+   "ios": "yok"
   }
  }
 }
