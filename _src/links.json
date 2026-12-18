@@ -193,5 +193,11 @@
  "yt-legioncharge-1205": {"package": "com.exclusivellm.legioncharge", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "Legion Charge K1 Short TR (Google Play), 05.12.2026"},
  "yt-legioncharge-1205-en": {"package": "com.exclusivellm.legioncharge", "platform": "youtube", "hedef": "play", "dil": "en", "not": "Legion Charge 3D A Short EN (Google Play), 05.12.2026"},
  "fb-legioncharge-1205": {"package": "com.exclusivellm.legioncharge", "platform": "facebook", "hedef": "play", "dil": "tr", "not": "Legion Charge 3D A Reels TR (Google Play), 05.12.2026"},
- "ig-legioncharge-1205": {"package": "com.exclusivellm.legioncharge", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "Legion Charge Hikâye bağlantı çıkartması (Google Play), 05.12.2026"}
+ "ig-legioncharge-1205": {"package": "com.exclusivellm.legioncharge", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "Legion Charge Hikâye bağlantı çıkartması (Google Play), 05.12.2026"},
+ "yt-felekora-1218": {"package": "com.exclusivellm.felekora", "platform": "youtube", "hedef": "otomatik", "dil": "tr", "not": "Felekora iOS yayını oynanış Short TR (iPhone→App Store, Android→site), 18.12.2026"},
+ "x-felekora-1218": {"package": "com.exclusivellm.felekora", "platform": "x", "hedef": "otomatik", "dil": "tr", "not": "Felekora iOS yayını oynanış videosu ilk yanıt (iPhone→App Store, Android→site), 18.12.2026"},
+ "x-felekora-1218g": {"package": "com.exclusivellm.felekora", "platform": "x", "hedef": "otomatik", "dil": "tr", "not": "Felekora iOS yayını görsel gönderisi ilk yanıt (iPhone→App Store, Android→site), 18.12.2026"},
+ "fb-felekora-1218": {"package": "com.exclusivellm.felekora", "platform": "facebook", "hedef": "otomatik", "dil": "tr", "not": "Felekora iOS yayını Reels (iPhone→App Store, Android→site), 18.12.2026"},
+ "fb-felekora-1218g": {"package": "com.exclusivellm.felekora", "platform": "facebook", "hedef": "otomatik", "dil": "tr", "not": "Felekora iOS yayını görsel gönderisi (iPhone→App Store, Android→site), 18.12.2026"},
+ "ig-felekora-1218": {"package": "com.exclusivellm.felekora", "platform": "instagram", "hedef": "otomatik", "dil": "tr", "not": "Felekora iOS Hikâye bağlantı çıkartması (iPhone→App Store, Android→site), 18.12.2026"}
 }
