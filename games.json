@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07",
+ "updated": "2026-12-18",
  "site": "https://exclusivellm.app/",
  "games": [
   {
@@ -211,5 +211,17 @@
    }
   }
  ],
- "ios_only": []
+ "ios_only": [
+  {
+   "slug": "felekora",
+   "name": "Felekora",
+   "package": "com.exclusivellm.felekora",
+   "icon": "https://exclusivellm.app/img/felekora.png",
+   "tagline": {
+    "tr": "Çarkı çevir, harfleri aç, kelimeyi herkesten önce bil.",
+    "en": "Spin the wheel, reveal the letters and solve the word before anyone else."
+   },
+   "appstore": "6846066956"
+  }
+ ]
 }

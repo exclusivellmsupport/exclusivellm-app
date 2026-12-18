@@ -104,12 +104,12 @@
   "hash": "941e9d26b1da864111c68457d5b737119e467597"
  },
  "en/index.html": {
-  "date": "2026-12-13",
-  "hash": "cb11e6b95ec15a28770a342d1ae623f58fef03f6"
+  "date": "2026-12-18",
+  "hash": "ab019b458571778419d4044cd53cf54788a81df8"
  },
  "en/indir/index.html": {
-  "date": "2026-12-13",
-  "hash": "62d6b78600a504d395cfde380de7f550fa6a3300"
+  "date": "2026-12-18",
+  "hash": "d4c84cca0ee758affdd990dba0d2506856a820d0"
  },
  "en/legion-charge/index.html": {
   "date": "2026-12-07",
@@ -224,12 +224,12 @@
   "hash": "4c17b4ae22553949c017938832c840a6e5000e49"
  },
  "es/index.html": {
-  "date": "2026-12-13",
-  "hash": "f881664dea58a066ec21e05645f685a1b8251f6f"
+  "date": "2026-12-18",
+  "hash": "37307d84076cd3da65465baa32700dc66b2551de"
  },
  "es/indir/index.html": {
-  "date": "2026-12-13",
-  "hash": "f4d72deb915fec35cafd9c2f34f77e713c90aeb7"
+  "date": "2026-12-18",
+  "hash": "c243b1b7a799a5a83c3ed026a152da45883eed27"
  },
  "es/legion-charge/index.html": {
   "date": "2026-12-07",
@@ -292,8 +292,8 @@
   "hash": "aa8927a70b898dd53f4e77fb7af6f2b95cec7366"
  },
  "games.json": {
-  "date": "2026-12-07",
-  "hash": "3f2d0fc8888ace7e17d71edc52b5f2500266e9d2"
+  "date": "2026-12-18",
+  "hash": "cbf2a325e5d28bb9a862e03d7ef567f4ac8c191e"
  },
  "general-knowledge-questions/index.html": {
   "date": "2026-12-07",
@@ -316,12 +316,12 @@
   "hash": "e550238dcac14419646eab36dc4c0e72f0773b0c"
  },
  "index.html": {
-  "date": "2026-12-13",
-  "hash": "b40dfcb5e02e49402a4135e23fe73f0d06e96fcf"
+  "date": "2026-12-18",
+  "hash": "5a7338715fb52d105e067eb104a843d05af2dfe9"
  },
  "indir/index.html": {
-  "date": "2026-12-13",
-  "hash": "3f27143da2446c009e37af5d776f0b7f442821ae"
+  "date": "2026-12-18",
+  "hash": "8d5cc1c3dcc2ce80bc61b3d8c36a90356f2d8588"
  },
  "legion-charge/index.html": {
   "date": "2026-12-07",

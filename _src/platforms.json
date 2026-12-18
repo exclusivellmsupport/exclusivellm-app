@@ -79,7 +79,7 @@
   "felekora": {
    "package": "com.exclusivellm.felekora",
    "android": "test",
-   "ios": "yakinda",
+   "ios": "appstore",
    "appstore_id": "6846066956"
   }
  }
