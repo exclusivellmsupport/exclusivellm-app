@@ -9,8 +9,9 @@
   "blocknest": {
    "package": "com.exclusivellm.blocknest",
    "android": "play",
-   "ios": "yakinda",
-   "appstore_id": "6839618683"
+   "ios": "yok",
+   "appstore_id": "6839618683",
+   "ios_birakildi": "2026-12-19 App Store 4.3(a) reddi; kullanıcı iOS'ta bırakma kararı verdi"
   },
   "woodora-classic": {
    "package": "com.exclusivellm.woodoraclassic",
