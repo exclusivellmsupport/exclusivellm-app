@@ -9,6 +9,105 @@
  ],
  "entries": [
   {
+   "app": "exclusive-quiz",
+   "version": "2.9.1 iOS",
+   "date": "2026-12-19",
+   "type": "launch",
+   "tr": {
+    "title": "Exclusive Quiz App Store'da",
+    "items": [
+     "App Store'dan iPhone için ücretsiz indirilebilir",
+     "10 kategoride Türkçe ve İngilizce genel kültür soruları, her doğru cevapta kısa bir açıklama",
+     "Günlük yarışma, Ani ölüm ve Zamana karşı modları",
+     "Yanlışlarım: kaçırdığın sorular seni bekliyor"
+    ]
+   },
+   "en": {
+    "title": "Exclusive Quiz is on the App Store",
+    "items": [
+     "Free to download on the App Store for iPhone",
+     "General knowledge questions in English and Turkish across 10 categories, with a short explanation for every right answer",
+     "Daily challenge, Sudden death and Time attack modes",
+     "My mistakes: the questions you missed wait for you"
+    ]
+   },
+   "es": {
+    "title": "Exclusive Quiz ya está en App Store",
+    "items": [
+     "Descarga gratis en App Store para iPhone",
+     "Preguntas de cultura general en inglés y turco en 10 categorías, con una breve explicación en cada acierto",
+     "Modos Desafío diario, Muerte súbita y Contrarreloj",
+     "Mis errores: las preguntas que fallaste te esperan"
+    ]
+   }
+  },
+  {
+   "app": "topple-isles",
+   "version": "1.0.18 iOS",
+   "date": "2026-12-19",
+   "type": "launch",
+   "tr": {
+    "title": "Topple Isles App Store'da",
+    "items": [
+     "App Store'dan iPhone için ücretsiz indirilebilir",
+     "Topla nişan al, gökyüzü adalarındaki kuleleri yık: 8 dünyada 160 bölüm",
+     "Ahşap, taş, cam, çelik, mermer ve kristal bloklar; ağır gülle, bomba ve üçlü atış",
+     "Masayı en az atışla temizle, 3 yıldız topla; Game Center başarımları"
+    ]
+   },
+   "en": {
+    "title": "Topple Isles is on the App Store",
+    "items": [
+     "Free to download on the App Store for iPhone",
+     "Aim the cannon and topple towers on islands in the sky: 160 levels in 8 worlds",
+     "Wood, stone, glass, steel, marble and crystal blocks; heavy balls, bombs and the triple shot",
+     "Clear the table in as few shots as you can for 3 stars; Game Center achievements"
+    ]
+   },
+   "es": {
+    "title": "Topple Isles ya está en App Store",
+    "items": [
+     "Descarga gratis en App Store para iPhone",
+     "Apunta el cañón y derriba torres en islas del cielo: 160 niveles en 8 mundos",
+     "Bloques de madera, piedra, cristal, acero, mármol y cristal brillante; bala pesada, bomba y disparo triple",
+     "Limpia la mesa con pocos disparos para ganar 3 estrellas; logros de Google Play Juegos"
+    ]
+   }
+  },
+  {
+   "app": "wordsky",
+   "version": "1.0.9 iOS",
+   "date": "2026-12-19",
+   "type": "launch",
+   "tr": {
+    "title": "Wordsky App Store'da",
+    "items": [
+     "App Store'dan iPhone için ücretsiz indirilebilir",
+     "Balonla dünyayı gez, gizli kelimeleri bul: 12 bölgede 300 durak",
+     "Her kelime Kapadokya'dan Machu Picchu'ya resimli manzaraları aydınlatır",
+     "Her tahtada gizli kelime, bölge sonunda kartpostal; Fener, Pusula ve Dürbün ipuçları"
+    ]
+   },
+   "en": {
+    "title": "Wordsky is on the App Store",
+    "items": [
+     "Free to download on the App Store for iPhone",
+     "Fly a balloon around the world and find hidden words: 300 stops in 12 regions",
+     "Every word lights up painted places from Cappadocia to Machu Picchu",
+     "A secret word on every board, a postcard after every region; Lantern, Compass and Binoculars hints"
+    ]
+   },
+   "es": {
+    "title": "Wordsky ya está en App Store",
+    "items": [
+     "Descarga gratis en App Store para iPhone",
+     "Viaja en globo por el mundo y encuentra palabras ocultas: 300 paradas en 12 regiones",
+     "Cada palabra ilumina paisajes pintados, de Capadocia a Machu Picchu",
+     "Una palabra secreta en cada tablero y una postal al terminar cada región; pistas Farol, Brújula y Prismáticos"
+    ]
+   }
+  },
+  {
    "app": "wordsky",
    "version": "1.0.9",
    "date": "2026-12-07",

@@ -69,7 +69,7 @@
  },
  "en/exclusive-quiz/index.html": {
   "date": "2026-12-19",
-  "hash": "2e58e9927b3af4c249d2a7fa3872bf2631d0de48"
+  "hash": "3858916c1caa12fa5a88fd949ed3f9370a595b70"
  },
  "en/exstudio/index.html": {
   "date": "2026-12-07",
@@ -133,11 +133,11 @@
  },
  "en/topple-isles/index.html": {
   "date": "2026-12-19",
-  "hash": "e39523546513722f921680e4c4d9644e5cf8474c"
+  "hash": "e2b266bbab37f219380282dd54766951c16db621"
  },
  "en/updates/index.html": {
-  "date": "2026-12-07",
-  "hash": "3c855c31f21c34f16d5ecf96345afbe543c4cd21"
+  "date": "2026-12-19",
+  "hash": "2060c8bd402db2d47cf8ff617daaae90d4548671"
  },
  "en/woodora-classic/guide/index.html": {
   "date": "2026-12-19",
@@ -149,7 +149,7 @@
  },
  "en/wordsky/index.html": {
   "date": "2026-12-19",
-  "hash": "2a9e2efa9e1485c0bc3842557a584fa0d0e4927d"
+  "hash": "0479c0c72d073cc66f8da18d581bb05fed11f71b"
  },
  "es/8x8-vs-10x10-block-puzzle/index.html": {
   "date": "2026-12-04",
@@ -189,7 +189,7 @@
  },
  "es/exclusive-quiz/index.html": {
   "date": "2026-12-19",
-  "hash": "5429b117ce2ce6fd3bddc1207946b7ce970f85a8"
+  "hash": "3913b6cfd8db8bb638a87ee4403a1b9c3ee06a21"
  },
  "es/exstudio/index.html": {
   "date": "2026-12-07",
@@ -253,11 +253,11 @@
  },
  "es/topple-isles/index.html": {
   "date": "2026-12-19",
-  "hash": "e7a2053cbe66f53d1061b4fef304872efde55039"
+  "hash": "05496706f40d0f914f8225024fdba8ef5912cf0a"
  },
  "es/updates/index.html": {
-  "date": "2026-12-07",
-  "hash": "367b9f95a0e962329b5f82b450da761540dfef55"
+  "date": "2026-12-19",
+  "hash": "f4e7f8470b1c6d01353f07827ff8193e88fb185b"
  },
  "es/woodora-classic/guide/index.html": {
   "date": "2026-12-19",
@@ -269,7 +269,7 @@
  },
  "es/wordsky/index.html": {
   "date": "2026-12-19",
-  "hash": "b359f77dc4eb0814e6fae58a94190fc7f73c10a0"
+  "hash": "c1bce8accaf7606d1ff6f9ffba2b6e14d775fccf"
  },
  "exclusive-quiz/guide/index.html": {
   "date": "2026-12-19",
@@ -277,7 +277,7 @@
  },
  "exclusive-quiz/index.html": {
   "date": "2026-12-19",
-  "hash": "3b19bee1baa72beb38b54e03980342200e39e381"
+  "hash": "3027dae55cc8b39275b4b878e9e1175c5eda0a2b"
  },
  "exstudio/index.html": {
   "date": "2026-12-07",
@@ -345,11 +345,11 @@
  },
  "topple-isles/index.html": {
   "date": "2026-12-19",
-  "hash": "2bd5326528534bc6a21b9bb52464d50ab2e45191"
+  "hash": "ddd96efffd56a26dccfb55169cb3c32e9cd0d30c"
  },
  "updates/index.html": {
-  "date": "2026-12-07",
-  "hash": "aa62d2287c0f24ea664151bcb0d6139398719e47"
+  "date": "2026-12-19",
+  "hash": "3e6df1144be24892bea0e20aa3730d3cf825e7c1"
  },
  "woodora-classic/guide/index.html": {
   "date": "2026-12-19",
@@ -361,6 +361,6 @@
  },
  "wordsky/index.html": {
   "date": "2026-12-19",
-  "hash": "0fd913d2a2c9619c3cbc9fe59ff216673776ec2c"
+  "hash": "352058ca08e05e33ddfa2908dca7f0464b5dbf50"
  }
 }

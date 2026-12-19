@@ -5,8 +5,32 @@
   <link href="https://exclusivellm.app/en/updates/"/>
   <link rel="self" href="https://exclusivellm.app/en/updates/feed.xml"/>
   <id>https://exclusivellm.app/en/updates/</id>
-  <updated>2026-12-07T12:00:00Z</updated>
+  <updated>2026-12-19T12:00:00Z</updated>
   <author><name>Exclusive LLM</name><email>support@exclusivellm.app</email></author>
+  <entry>
+    <title>Exclusive Quiz 2.9.1 iOS: Exclusive Quiz is on the App Store</title>
+    <link href="https://exclusivellm.app/en/updates/#exclusive-quiz-2-9-1-ios"/>
+    <id>https://exclusivellm.app/en/updates/#exclusive-quiz-2-9-1-ios</id>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="Exclusive Quiz"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Free to download on the App Store for iPhone&lt;/li&gt;&lt;li&gt;General knowledge questions in English and Turkish across 10 categories, with a short explanation for every right answer&lt;/li&gt;&lt;li&gt;Daily challenge, Sudden death and Time attack modes&lt;/li&gt;&lt;li&gt;My mistakes: the questions you missed wait for you&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Wordsky 1.0.9 iOS: Wordsky is on the App Store</title>
+    <link href="https://exclusivellm.app/en/updates/#wordsky-1-0-9-ios"/>
+    <id>https://exclusivellm.app/en/updates/#wordsky-1-0-9-ios</id>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="Wordsky"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Free to download on the App Store for iPhone&lt;/li&gt;&lt;li&gt;Fly a balloon around the world and find hidden words: 300 stops in 12 regions&lt;/li&gt;&lt;li&gt;Every word lights up painted places from Cappadocia to Machu Picchu&lt;/li&gt;&lt;li&gt;A secret word on every board, a postcard after every region; Lantern, Compass and Binoculars hints&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Topple Isles 1.0.18 iOS: Topple Isles is on the App Store</title>
+    <link href="https://exclusivellm.app/en/updates/#topple-isles-1-0-18-ios"/>
+    <id>https://exclusivellm.app/en/updates/#topple-isles-1-0-18-ios</id>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="Topple Isles"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Free to download on the App Store for iPhone&lt;/li&gt;&lt;li&gt;Aim the cannon and topple towers on islands in the sky: 160 levels in 8 worlds&lt;/li&gt;&lt;li&gt;Wood, stone, glass, steel, marble and crystal blocks; heavy balls, bombs and the triple shot&lt;/li&gt;&lt;li&gt;Clear the table in as few shots as you can for 3 stars; Game Center achievements&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Wordsky 1.0.9: Wordsky is on Google Play</title>
     <link href="https://exclusivellm.app/en/updates/#wordsky-1-0-9"/>
