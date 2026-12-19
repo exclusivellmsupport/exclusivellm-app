@@ -401,7 +401,33 @@ def live_counts() -> dict:
     return {"games": sum(is_game(a) for a in live), "apps": sum(not is_game(a) for a in live)}
 
 
+# App Store düğmesi (19.12.2026, kullanıcı isteği: "Google Play indirme linkinin yanına iOS'taki uygulamalar için
+# App Store bağlantısı da ekle"). Her sayfada her Play düğmesinin (a.play) hemen yanına, uygulama App Store'da
+# yayındaysa (platforms.json ios=appstore) aynı biçimde bir App Store düğmesi konur. Yayında olmayana konmaz.
+APPSTORE_BTN_TEXT = {"tr": "HEMEN İNDİR", "en": "DOWNLOAD ON THE", "es": "DESCÁRGALO EN"}
+APPLE_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.7c0-2.6 2.1-3.8 2.2-3.9'
+             '-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2'
+             ' 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7'
+             '-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 .1-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>')
+
+
+def add_appstore_buttons(soup: BeautifulSoup, lang: str) -> None:
+    for a in soup.select(f'a.play[href^="{PLAY_PREFIX}"]'):
+        pkg = a["href"][len(PLAY_PREFIX):].split("&")[0]
+        url = appstore_url(pkg)
+        nxt = a.find_next_sibling()
+        if not url or (nxt is not None and "ios" in (nxt.get("class") or [])):
+            continue
+        btn = BeautifulSoup(
+            f'<a class="play ios" href="{url}" target="_blank" rel="noopener" data-appstore="{esc(pkg)}">{APPLE_SVG}'
+            f'<span><small>{esc(APPSTORE_BTN_TEXT[lang])}</small><b>App Store</b></span></a>', "html.parser").a
+        if a.get("data-page"):
+            btn["data-page"] = a["data-page"]
+        a.insert_after(btn)
+
+
 def apply_status(soup: BeautifulSoup, lang: str) -> None:
+    add_appstore_buttons(soup, lang)
     counts = live_counts()
     for el in soup.select("[data-stat]"):
         el["data-count"] = str(counts[el["data-stat"]])

@@ -444,6 +444,7 @@ section { padding: 110px 0; position: relative; }
 .play svg { width: 26px; height: 26px; }
 .play small { display: block; font-size: 10.5px; color: #aaa; line-height: 1; }
 .play b { display: block; font-size: 17px; line-height: 1.2; }
+.play.ios svg { width: 24px; height: 24px; margin-top: -3px; }
 
 /* stats */
 .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }

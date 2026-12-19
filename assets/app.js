@@ -107,6 +107,7 @@
     if (!a) return;
     const lang = document.body.dataset.lang || "tr";
     if (a.dataset.play) track("play_click", { app: a.dataset.play, page: a.dataset.page || "", lang });
+    else if (a.dataset.appstore) track("appstore_click", { app: a.dataset.appstore, page: a.dataset.page || "", lang });
     else if (/instagram\.com|tiktok\.com|youtube\.com|x\.com/.test(a.hostname)) track("social_click", { network: a.hostname.replace(/^www\./, ""), lang });
   });
 
