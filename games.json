@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "site": "https://exclusivellm.app/",
  "games": [
   {
@@ -93,7 +93,8 @@
     "tr": "https://exclusivellm.app/exclusive-quiz/",
     "en": "https://exclusivellm.app/en/exclusive-quiz/",
     "es": "https://exclusivellm.app/es/exclusive-quiz/"
-   }
+   },
+   "appstore": "6841020065"
   },
   {
    "slug": "exstudio",
@@ -185,7 +186,8 @@
     "tr": "https://exclusivellm.app/topple-isles/",
     "en": "https://exclusivellm.app/en/topple-isles/",
     "es": "https://exclusivellm.app/es/topple-isles/"
-   }
+   },
+   "appstore": "6840413517"
   },
   {
    "slug": "wordsky",
@@ -208,10 +210,33 @@
     "tr": "https://exclusivellm.app/wordsky/",
     "en": "https://exclusivellm.app/en/wordsky/",
     "es": "https://exclusivellm.app/es/wordsky/"
-   }
+   },
+   "appstore": "6840421803"
   }
  ],
  "ios_only": [
+  {
+   "slug": "sudora",
+   "name": "Sudora",
+   "package": "com.exclusivellm.sudora",
+   "icon": "https://exclusivellm.app/img/sudora.png",
+   "tagline": {
+    "tr": "Sakin bir 3B tahtada klasik sudoku.",
+    "en": "Classic sudoku on a calm 3D board."
+   },
+   "appstore": "6840426893"
+  },
+  {
+   "slug": "cooktour",
+   "name": "CookTour",
+   "package": "com.exclusivellm.dishtrotter",
+   "icon": "https://exclusivellm.app/img/cooktour.png",
+   "tagline": {
+    "tr": "İstanbul, Roma ve New York'ta sokak lezzetleri pişir, müşterileri sabırları tükenmeden doyur.",
+    "en": "Cook street food in Istanbul, Rome and New York and serve customers before their patience runs out."
+   },
+   "appstore": "6840401586"
+  },
   {
    "slug": "felekora",
    "name": "Felekora",

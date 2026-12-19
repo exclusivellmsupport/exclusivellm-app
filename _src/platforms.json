@@ -21,7 +21,7 @@
   "exclusive-quiz": {
    "package": "com.exclusivellm.quiz",
    "android": "play",
-   "ios": "yakinda",
+   "ios": "appstore",
    "appstore_id": "6841020065"
   },
   "exstudio": {
@@ -43,25 +43,25 @@
   "topple-isles": {
    "package": "com.exclusivellm.toppleisles",
    "android": "play",
-   "ios": "yakinda",
+   "ios": "appstore",
    "appstore_id": "6840413517"
   },
   "wordsky": {
    "package": "com.exclusivellm.wordsky",
    "android": "play",
-   "ios": "yakinda",
+   "ios": "appstore",
    "appstore_id": "6840421803"
   },
   "sudora": {
    "package": "com.exclusivellm.sudora",
    "android": "test",
-   "ios": "yakinda",
+   "ios": "appstore",
    "appstore_id": "6840426893"
   },
   "cooktour": {
    "package": "com.exclusivellm.dishtrotter",
    "android": "test",
-   "ios": "yakinda",
+   "ios": "appstore",
    "appstore_id": "6840401586"
   },
   "quizmora": {
