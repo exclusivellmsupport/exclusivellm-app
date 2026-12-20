@@ -371,7 +371,9 @@ def smart_app_banner(soup: BeautifulSoup, pkg: str) -> None:
 def status_html(slug: str, lang: str) -> str:
     st, tx = PLATFORMS[slug], STATUS_TEXT[lang]
     chips = [f'<span class="pchip {"on" if st["android"] == "play" else "soon"}"><i aria-hidden="true"></i>{esc(tx[st["android"]])}</span>']
-    if st["ios"] == "yakinda":
+    # 20.12.2026 kullanıcı kararı: Play'de yayında olup App Store'da henüz olmayan uygulamada da "App Store'da yakında"
+    # yazar (iOS'u bırakılmış uygulama hariç: platforms.json ios_birakildi).
+    if st["ios"] == "yakinda" or (st["ios"] == "yok" and st["android"] == "play" and not st.get("ios_birakildi")):
         chips.append(f'<span class="pchip soon"><i aria-hidden="true"></i>{esc(tx["yakinda"])}</span>')
     elif st["ios"] == "appstore":
         chips.append(f'<a class="pchip on" href="{APPSTORE_PREFIX}{st["appstore_id"]}" target="_blank" rel="noopener">'
@@ -426,8 +428,24 @@ def add_appstore_buttons(soup: BeautifulSoup, lang: str) -> None:
         a.insert_after(btn)
 
 
+def fill_appstore_only_buttons(soup: BeautifulSoup, lang: str) -> None:
+    """Yalnızca App Store'da yayında olan (Play'de henüz üretimde olmayan) uygulamanın ana sayfa kartındaki
+    <a class="play ios" data-asbtn="<slug>"></a> düğmesini platforms.json'dan doldurur (20.12.2026)."""
+    for a in soup.select("a[data-asbtn]"):
+        slug = a["data-asbtn"]
+        st = PLATFORMS[slug]
+        a["href"] = APPSTORE_PREFIX + str(st["appstore_id"])
+        a["target"], a["rel"] = "_blank", "noopener"
+        a["data-appstore"] = st["package"]
+        a.clear()
+        a.append(BeautifulSoup(f'{APPLE_SVG}<span><small>{esc(APPSTORE_BTN_TEXT[lang])}</small><b>App Store</b></span>',
+                               "html.parser"))
+        del a["data-asbtn"]
+
+
 def apply_status(soup: BeautifulSoup, lang: str) -> None:
     add_appstore_buttons(soup, lang)
+    fill_appstore_only_buttons(soup, lang)
     counts = live_counts()
     for el in soup.select("[data-stat]"):
         el["data-count"] = str(counts[el["data-stat"]])
@@ -448,6 +466,18 @@ def check_platforms(apps: list[dict]) -> list[str]:
     for slug in re.findall(r'data-status="([^"]+)"', tpl):
         if slug not in PLATFORMS:
             errors.append(f"platforms.json: şablondaki '{slug}' kaydı yok")
+    # 20.12.2026 kullanıcı kararı: Play'de ya da App Store'da yayında olan uygulama "Oyunlarımız"da durur; ikisinde de
+    # yayında olmayan "Yolda"da (testcard) kalır. App Store'a ya da Play üretimine geçen kart yukarı taşınmalı.
+    soup = BeautifulSoup(tpl, "html.parser")
+    for card in soup.select("article.testcard"):
+        stat = card.select_one("[data-status]")
+        st = PLATFORMS.get(stat["data-status"], {}) if stat else {}
+        if st.get("android") == "play" or st.get("ios") == "appstore":
+            errors.append(f"index.html: '{stat['data-status']}' yayında (Play ya da App Store) ama 'Yolda' kartında; "
+                          "kartı 'Oyunlarımız'a taşı (App Store'da yalnızsa düğmesi: <a class=\"play ios\" data-asbtn=\"<slug>\"></a>)")
+    for a in soup.select("a[data-asbtn]"):
+        if PLATFORMS.get(a["data-asbtn"], {}).get("ios") != "appstore":
+            errors.append(f"index.html: '{a['data-asbtn']}' App Store'da yayında değil, App Store düğmesi konamaz")
     prod = {a["slug"] for a in apps}
     for slug, st in PLATFORMS.items():
         if st.get("android") not in ("play", "test") or st.get("ios") not in ("yok", "yakinda", "appstore"):

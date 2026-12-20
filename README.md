@@ -20,6 +20,8 @@ Değişiklikten sonra `python _src/build.py` çalıştır; `index.html`, `en/`, 
 Kapalı testteki uygulamanın kartında görselin üstüne rozet konmaz (görseldeki yazıyla çakışıyordu). Etiket uygulama adının yanında durur:
 `<h3>Uygulama Adı <span class="soon-pill"><span class="tr">YAKINDA</span><span class="en">COMING SOON</span></span></h3>` (ES: `PRÓXIMAMENTE`, `i18n_es.json`).
 
+**Sıralama (20.12.2026, kullanıcı kararı):** Play'de üretimde ya da App Store'da yayında olan uygulama "Oyunlarımız"da (`article.app`) durur; ikisinde de yayında olmayan "Yolda"da (`testcard`) kalır. Yalnızca App Store'da olan kartta Play düğmesi ve "hakkında" bağlantısı yoktur; düğme `<a class="play ios" data-asbtn="<slug>"></a>` yazılır, build platforms.json'dan doldurur. App Store'a ya da Play üretimine geçen kart "Yolda"da kalırsa build hata verir. Play'de olup App Store'da olmayan uygulamada "App Store'da yakında" rozeti çıkar (`ios_birakildi` olan hariç).
+
 ## Oyun sayfalarında Play bandı ve QR (20.11.2026)
 `build.py` her oyun sayfasına masaüstü için Play QR kodu (`img/qr/<slug>-<dil>.svg`, `utm_medium=qr`) ve yalnızca Android'de görünen alt bant (`#getbar`, `utm_campaign=site_<slug>_banner`, `assets/app.js`) ekler. QR için `pip install segno`.
 `pages.json` → `hubs`: ek arama sayfaları (ör. `/offline-games/` "İnternetsiz oyunlar").
