@@ -9,6 +9,72 @@
  ],
  "entries": [
   {
+   "app": "sudora",
+   "version": "1.0.6",
+   "date": "2026-12-18",
+   "type": "launch",
+   "tr": {
+    "title": "Sudora Google Play'de",
+    "items": [
+     "Sakin bir 3B tahtada klasik sudoku: Kolaydan Usta'ya 4.860 bulmaca",
+     "Tekniğin adını söyleyen öğretici ipuçları",
+     "Her gün yeni bulmaca ve 200 bulmacalık Yolculuk",
+     "Türkçe, İngilizce, İspanyolca ve Arapça"
+    ]
+   },
+   "en": {
+    "title": "Sudora is on Google Play",
+    "items": [
+     "Classic sudoku on a calm 3D board: 4,860 puzzles from Easy to Master",
+     "Hints that teach by naming the technique",
+     "A new puzzle every day and a 200-puzzle Journey",
+     "English, Turkish, Spanish and Arabic"
+    ]
+   },
+   "es": {
+    "title": "Sudora ya está en Google Play",
+    "items": [
+     "Sudoku clásico en un tablero 3D tranquilo: 4860 retos de Fácil a Maestro",
+     "Pistas que enseñan nombrando la técnica",
+     "Un reto nuevo cada día y un Viaje de 200 retos",
+     "Español, inglés, turco y árabe"
+    ]
+   }
+  },
+  {
+   "app": "cooktour",
+   "version": "1.0.7",
+   "date": "2026-12-18",
+   "type": "launch",
+   "tr": {
+    "title": "CookTour Google Play'de",
+    "items": [
+     "İstanbul, Roma ve New York'ta 60 gün yemek pişirme ve servis",
+     "30 mutfak geliştirmesi ve her günde 3 yıldız hedefi",
+     "Haftanın Mutfağı: herkese aynı vardiya, haftalık sıralama",
+     "Türkçe, İngilizce ve İspanyolca"
+    ]
+   },
+   "en": {
+    "title": "CookTour is on Google Play",
+    "items": [
+     "60 days of cooking and serving in Istanbul, Rome and New York",
+     "30 kitchen upgrades and 3 stars to earn every day",
+     "Kitchen of the Week: the same shift for everyone and a weekly leaderboard",
+     "English, Turkish and Spanish"
+    ]
+   },
+   "es": {
+    "title": "CookTour ya está en Google Play",
+    "items": [
+     "60 días cocinando y sirviendo en Estambul, Roma y Nueva York",
+     "30 mejoras de cocina y 3 estrellas que ganar cada día",
+     "La Cocina de la Semana: el mismo turno para todos y clasificación semanal",
+     "Inglés, turco y español"
+    ]
+   }
+  },
+  {
    "app": "exclusive-quiz",
    "version": "2.9.1 iOS",
    "date": "2026-12-19",

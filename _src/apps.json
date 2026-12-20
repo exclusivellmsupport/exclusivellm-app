@@ -2106,5 +2106,482 @@
         }
       ]
     }
+  },
+  {
+    "slug": "sudora",
+    "name": "Sudora",
+    "package": "com.exclusivellm.sudora",
+    "category": "PuzzleGame",
+    "icon": "sudora.png",
+    "feature": "sudora-feature.jpg",
+    "shots": {
+      "tr": [
+        "sudora-tr-1.webp",
+        "sudora-tr-2.webp",
+        "sudora-tr-3.webp",
+        "sudora-tr-4.webp",
+        "sudora-tr-5.webp",
+        "sudora-tr-6.webp",
+        "sudora-tr-7.webp",
+        "sudora-tr-8.webp"
+      ],
+      "en": [
+        "sudora-en-1.webp",
+        "sudora-en-2.webp",
+        "sudora-en-3.webp",
+        "sudora-en-4.webp",
+        "sudora-en-5.webp",
+        "sudora-en-6.webp",
+        "sudora-en-7.webp",
+        "sudora-en-8.webp"
+      ],
+      "es": [
+        "sudora-es-1.webp",
+        "sudora-es-2.webp",
+        "sudora-es-3.webp",
+        "sudora-es-4.webp",
+        "sudora-es-5.webp",
+        "sudora-es-6.webp",
+        "sudora-es-7.webp",
+        "sudora-es-8.webp"
+      ]
+    },
+    "video": {},
+    "languages": [
+      "tr",
+      "en",
+      "es",
+      "ar"
+    ],
+    "tr": {
+      "title": "Sudora: Sudoku Bulmaca, Sakin 3B Tahtada Klasik Sudoku",
+      "description": "Sakin bir 3B tahtada klasik sudoku: tekniğin adını söyleyen ipuçları, her gün yeni bulmaca, 200 bulmacalık yolculuk ve 4.860 bulmaca. İnternetsiz. Google Play'de ücretsiz.",
+      "tagline": "Klasik sudoku, sakin bir 3B tahtada.",
+      "intro": "Sudora, sakin ve güzel bir 3B tahtada klasik sudoku. Yuvarlatılmış bloklar, yumuşak ışık ve zengin malzemeler koyduğun her rakamı keyifli kılar; kamera tahtaya neredeyse tepeden baktığı için ızgara her zaman kolayca okunur. Takıldığında ipucu cevabı hemen vermez, önce bakman gereken yeri gösterir ve tekniğin adını söyler.",
+      "tags": [
+        "Sudoku",
+        "Mantık bulmacası",
+        "4.860 bulmaca"
+      ],
+      "sections": [
+        {
+          "h": "Nasıl oynanır?",
+          "items": [
+            "Her satıra, sütuna ve 3×3 kutuya 1'den 9'a kadar rakamları birer kez yerleştir.",
+            "Takıldığında ilk ipucu bakman gereken bölgeyi gösterir ve tekniğin adını söyler (Gizli tek, Açık çift, X-Wing gibi). Cevabı yalnızca ikinci dokunuş verir.",
+            "Not modu, otomatik notlar, vurgular, geri al ve silgi hep elinin altında.",
+            "3 hata hakkıyla oyna ya da sınırı kapatıp rahat çöz."
+          ]
+        },
+        {
+          "h": "Kolaydan ustaya 4.860 bulmaca",
+          "items": [
+            "Kolay, Orta, Zor, Uzman ve Usta: zorluk, bulmacanın gerektirdiği en zor tekniğe göre belirlenir.",
+            "Her bulmacanın tek çözümü var ve yalnızca mantıkla çözülür; tahmin gerekmez.",
+            "Her gün herkese aynı Günlük Bulmaca: serini sürdür, takvime mühür topla.",
+            "Sekiz bölümlük 200 bulmacalık Yolculuk yeni temalar ve tahta kenarları açar."
+          ]
+        }
+      ],
+      "features": [
+        "Sakin 3B tahtada klasik sudoku",
+        "Tekniğin adını söyleyen ipuçları",
+        "Kolay, Orta, Zor, Uzman ve Usta: 4.860 bulmaca",
+        "Her gün yeni bir bulmaca ve seri takvimi",
+        "Sekiz bölümlük 200 bulmacalık Yolculuk",
+        "5 tema: Mermer ve Altın, Gece Neonu, Zen Ahşap, Sakura, Derin Deniz",
+        "Notlar, otomatik notlar, vurgular, geri al ve yinele",
+        "Üç yazı boyutu, yüksek kontrast, renk körü dostu renkler ve hareketleri azaltma",
+        "İnternetsiz oynanır; Türkçe, İngilizce, İspanyolca ve Arapça"
+      ],
+      "faq": [
+        {
+          "q": "Sudora ücretsiz mi?",
+          "a": "Evet, Google Play'den ücretsiz indirilir."
+        },
+        {
+          "q": "İnternet olmadan oynanır mı?",
+          "a": "Evet. Sudora internetsiz oynanır ve üyelik gerekmez."
+        },
+        {
+          "q": "Kaç bulmaca var?",
+          "a": "4.860 bulmaca var: Kolay, Orta, Zor, Uzman ve Usta seviyelerinde klasik bulmacalar, Günlük Bulmacalar ve 200 bulmacalık Yolculuk. Her birinin tek çözümü var ve yalnızca mantıkla çözülür."
+        },
+        {
+          "q": "İpuçları nasıl çalışır?",
+          "a": "İlk dokunuş bakman gereken bölgeyi gösterir ve tekniğin adını kısa bir açıklamayla söyler. Cevabı yalnızca ikinci dokunuş verir."
+        },
+        {
+          "q": "Hangi dillerde oynanır?",
+          "a": "Türkçe, İngilizce, İspanyolca ve Arapça."
+        }
+      ]
+    },
+    "en": {
+      "title": "Sudora: Sudoku Puzzle, Classic Sudoku on a Calm 3D Board",
+      "description": "Classic sudoku on a calm 3D board: hints that name the technique, a new daily puzzle, a 200-puzzle journey and 4,860 puzzles. Plays offline. Free on Google Play.",
+      "tagline": "Classic sudoku on a calm 3D board.",
+      "intro": "Sudora is classic sudoku on a calm, beautiful 3D board. Rounded blocks, soft light and rich materials make every number you place feel good, and the camera stays almost straight above the board so the grid is always easy to read. When you get stuck, a hint does not just give the answer: it first shows where to look and names the technique.",
+      "tags": [
+        "Sudoku",
+        "Logic puzzle",
+        "4,860 puzzles"
+      ],
+      "sections": [
+        {
+          "h": "How to play",
+          "items": [
+            "Place the numbers 1 to 9 once in every row, column and 3×3 box.",
+            "Stuck? The first hint shows the area to look at and names the technique (Hidden single, Naked pair, X-Wing and more). Only the second tap gives the answer.",
+            "Notes, auto notes, highlights, undo and an eraser are always at hand.",
+            "Play with a 3-mistake limit, or turn it off and relax."
+          ]
+        },
+        {
+          "h": "4,860 puzzles, Easy to Master",
+          "items": [
+            "Easy, Medium, Hard, Expert and Master: difficulty comes from the hardest technique a puzzle needs.",
+            "Every puzzle has a single solution you can reach with logic alone. No guessing.",
+            "The same Daily Puzzle for everyone each day: keep your streak and collect seals on the calendar.",
+            "An eight-chapter, 200-puzzle Journey unlocks new themes and board edges."
+          ]
+        }
+      ],
+      "features": [
+        "Classic sudoku on a calm 3D board",
+        "Hints that name the technique",
+        "Easy, Medium, Hard, Expert and Master: 4,860 puzzles",
+        "A new daily puzzle and a streak calendar",
+        "An eight-chapter, 200-puzzle Journey",
+        "5 themes: Marble & Gold, Night Neon, Zen Wood, Sakura, Deep Sea",
+        "Notes, auto notes, highlights, undo and redo",
+        "Three text sizes, high contrast, color-blind friendly colors and reduced motion",
+        "Plays offline; English, Turkish, Spanish and Arabic"
+      ],
+      "faq": [
+        {
+          "q": "Is Sudora free?",
+          "a": "Yes, it is free to download on Google Play."
+        },
+        {
+          "q": "Can I play offline?",
+          "a": "Yes. Sudora plays without internet and needs no account."
+        },
+        {
+          "q": "How many puzzles are there?",
+          "a": "There are 4,860 puzzles: classic puzzles at Easy, Medium, Hard, Expert and Master, Daily Puzzles and a 200-puzzle Journey. Each has a single solution you can reach with logic alone."
+        },
+        {
+          "q": "How do the hints work?",
+          "a": "The first tap shows the area to look at and names the technique with a short explanation. Only the second tap gives the answer."
+        },
+        {
+          "q": "Which languages does it support?",
+          "a": "English, Turkish, Spanish and Arabic."
+        }
+      ]
+    },
+    "es": {
+      "title": "Sudora: Sudoku Clásico en un tablero 3D tranquilo",
+      "description": "Sudoku clásico en un tablero 3D tranquilo: pistas que nombran la técnica, un reto nuevo cada día, un viaje de 200 retos y 4860 retos. Sin conexión. Gratis en Google Play.",
+      "tagline": "Sudoku clásico en un tablero 3D tranquilo.",
+      "intro": "Sudora es sudoku clásico en un tablero 3D tranquilo y precioso. Bloques redondeados, luz suave y materiales cuidados hacen que cada número que colocas se sienta bien, y la cámara mira el tablero casi desde arriba para que la cuadrícula siempre se lea con facilidad. Si te atascas, la pista no te da la respuesta sin más: primero te muestra dónde mirar y nombra la técnica.",
+      "tags": [
+        "Sudoku",
+        "Lógica",
+        "4860 retos"
+      ],
+      "sections": [
+        {
+          "h": "Cómo jugar",
+          "items": [
+            "Coloca los números del 1 al 9 una vez en cada fila, columna y caja de 3×3.",
+            "¿Atascado? La primera pista muestra la zona que debes mirar y nombra la técnica (Único oculto, Par desnudo, X-Wing y más). Solo el segundo toque da la respuesta.",
+            "Notas, notas automáticas, resaltados, deshacer y borrar siempre a mano.",
+            "Juega con un límite de 3 errores o desactívalo y juega con calma."
+          ]
+        },
+        {
+          "h": "4860 retos, de Fácil a Maestro",
+          "items": [
+            "Fácil, Medio, Difícil, Experto y Maestro: la dificultad viene de la técnica más difícil que necesita el reto.",
+            "Cada reto tiene una solución única que se alcanza solo con lógica. Nunca hay que adivinar.",
+            "Cada día, el mismo reto diario para todos: mantén tu racha y sella el calendario.",
+            "Un Viaje de 200 retos en ocho capítulos desbloquea temas nuevos y bordes del tablero."
+          ]
+        }
+      ],
+      "features": [
+        "Sudoku clásico en un tablero 3D tranquilo",
+        "Pistas que nombran la técnica",
+        "Fácil, Medio, Difícil, Experto y Maestro: 4860 retos",
+        "Un reto nuevo cada día y calendario de rachas",
+        "Un Viaje de 200 retos en ocho capítulos",
+        "5 temas: Mármol y oro, Neón nocturno, Madera zen, Sakura, Mar profundo",
+        "Notas, notas automáticas, resaltados, deshacer y rehacer",
+        "Tres tamaños de letra, alto contraste, colores aptos para daltónicos y menos movimiento",
+        "Se juega sin conexión; español, inglés, turco y árabe"
+      ],
+      "faq": [
+        {
+          "q": "¿Sudora es gratis?",
+          "a": "Sí, se descarga gratis en Google Play."
+        },
+        {
+          "q": "¿Se puede jugar sin conexión?",
+          "a": "Sí. Sudora se juega sin internet y no necesitas cuenta."
+        },
+        {
+          "q": "¿Cuántos retos hay?",
+          "a": "Hay 4860 retos: retos clásicos en Fácil, Medio, Difícil, Experto y Maestro, retos diarios y un Viaje de 200 retos. Cada uno tiene una solución única que se alcanza solo con lógica."
+        },
+        {
+          "q": "¿Cómo funcionan las pistas?",
+          "a": "El primer toque muestra la zona que debes mirar y nombra la técnica con una breve explicación. Solo el segundo toque da la respuesta."
+        },
+        {
+          "q": "¿En qué idiomas está?",
+          "a": "Español, inglés, turco y árabe."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "cooktour",
+    "name": "CookTour",
+    "package": "com.exclusivellm.dishtrotter",
+    "category": "CasualGame",
+    "icon": "cooktour.png",
+    "feature": "cooktour-feature.jpg",
+    "shots": {
+      "tr": [
+        "cooktour-tr-1.webp",
+        "cooktour-tr-2.webp",
+        "cooktour-tr-3.webp",
+        "cooktour-tr-4.webp",
+        "cooktour-tr-5.webp",
+        "cooktour-tr-6.webp",
+        "cooktour-tr-7.webp",
+        "cooktour-tr-8.webp"
+      ],
+      "en": [
+        "cooktour-en-1.webp",
+        "cooktour-en-2.webp",
+        "cooktour-en-3.webp",
+        "cooktour-en-4.webp",
+        "cooktour-en-5.webp",
+        "cooktour-en-6.webp",
+        "cooktour-en-7.webp",
+        "cooktour-en-8.webp"
+      ],
+      "es": [
+        "cooktour-es-1.webp",
+        "cooktour-es-2.webp",
+        "cooktour-es-3.webp",
+        "cooktour-es-4.webp",
+        "cooktour-es-5.webp",
+        "cooktour-es-6.webp",
+        "cooktour-es-7.webp",
+        "cooktour-es-8.webp"
+      ]
+    },
+    "video": {},
+    "languages": [
+      "tr",
+      "en",
+      "es"
+    ],
+    "tr": {
+      "title": "CookTour: Yemek Yapma Oyunu, İstanbul, Roma ve New York Mutfakları",
+      "description": "İstanbul, Roma ve New York'ta sokak lezzetleri pişir, müşterileri sabırları tükenmeden doyur. 3 şehirde 60 gün, 30 mutfak geliştirmesi ve Haftanın Mutfağı. Google Play'de ücretsiz.",
+      "tagline": "Pişir, servis et, dünyayı gez.",
+      "intro": "CookTour, dünyanın dört bir yanındaki gerçekçi 3B mutfaklarda geçen bir yemek pişirme ve restoran zaman yönetimi oyunu. Aç müşteriler içeri girer, başlarının üstündeki baloncukla sipariş verir ve bekler. Pişir, her yemeği doğru sırayla hazırla ve sabırları tükenmeden servis et.",
+      "tags": [
+        "Yemek pişirme",
+        "Zaman yönetimi",
+        "60 gün"
+      ],
+      "sections": [
+        {
+          "h": "Nasıl oynanır?",
+          "items": [
+            "Müşteri başının üstündeki baloncukla sipariş verir; yemeği tarif sırasıyla hazırla ve servis et.",
+            "Aynı anda en çok üç müşteri bekler: ızgarayı erken yak, içeceği tam zamanında doldur.",
+            "Her günün üç jeton hedefi var. Birine ulaşınca gün geçilir, üçüne ulaşınca 3 yıldız gelir.",
+            "Yanan yemek ve bayatlayan içecek para kaybettirir, kızgın müşteri ödemeden gider."
+          ]
+        },
+        {
+          "h": "3 şehir, 60 gün",
+          "items": [
+            "İstanbul: köfte ekmek, kaşarlı ve kıymalı pide, dürüm döner, patates, ayran ve çay.",
+            "Roma: margarita ve salamlı pizza, domates soslu ya da pestolu makarna, espresso ve tiramisu.",
+            "New York: peynirli burger, sosisli, patates, kola ve milkshake.",
+            "Her şehirde 20 gün; ilk günler istasyonları tek tek öğretir, sonra yoğun saatler gelir."
+          ]
+        }
+      ],
+      "features": [
+        "İstanbul, Roma ve New York'ta 60 gün",
+        "Gerçekçi 3B mutfaklar ve gözünün önünde pişen yemekler",
+        "Aynı anda en çok üç müşteri, sabır süresiyle",
+        "Her günde üç jeton hedefi ve 3 yıldız",
+        "30 mutfak geliştirmesi: hızlı ızgara ve fırın, ek yerler, taze kalan içecekler",
+        "Haftanın Mutfağı: herkese aynı 3 dakikalık vardiya ve haftalık sıralama",
+        "Google Play Oyunlar: 18 başarım, 4 sıralama, bulut kaydı",
+        "Kapatılabilen kısa ipuçları",
+        "İnternetsiz oynanır; Türkçe, İngilizce ve İspanyolca"
+      ],
+      "faq": [
+        {
+          "q": "CookTour ücretsiz mi?",
+          "a": "Evet, Google Play'den ücretsiz indirilir."
+        },
+        {
+          "q": "İnternet olmadan oynanır mı?",
+          "a": "Evet. CookTour internetsiz oynanır."
+        },
+        {
+          "q": "Hangi şehirler var?",
+          "a": "İstanbul, Roma ve New York; her şehirde 20 gün, toplam 60 gün. Yeni şehirler yolda."
+        },
+        {
+          "q": "Haftanın Mutfağı nedir?",
+          "a": "Her hafta herkese aynı yeni 3 dakikalık vardiya. Haftalık sıralamada yükselir, bronz, gümüş ve altın rozet kazanırsın."
+        },
+        {
+          "q": "Hangi dillerde oynanır?",
+          "a": "Türkçe, İngilizce ve İspanyolca."
+        }
+      ]
+    },
+    "en": {
+      "title": "CookTour: World Cooking Game in Istanbul, Rome and New York",
+      "description": "Cook street food in Istanbul, Rome and New York and serve customers before their patience runs out. 60 days in 3 cities, 30 kitchen upgrades and Kitchen of the Week. Free on Google Play.",
+      "tagline": "Cook, serve, tour the world.",
+      "intro": "CookTour is a cooking and restaurant time-management game set in real-looking 3D kitchens around the world. Hungry customers walk in, order with a bubble over their heads and wait. Cook, build each dish in the right order and serve it before their patience runs out.",
+      "tags": [
+        "Cooking",
+        "Time management",
+        "60 days"
+      ],
+      "sections": [
+        {
+          "h": "How to play",
+          "items": [
+            "Customers order with a bubble over their heads; build the dish in recipe order and serve it.",
+            "Up to three customers wait at once: start the grill early and pour drinks just in time.",
+            "Every day has three coin goals. Reach one to pass and all three for 3 stars.",
+            "Burnt food and stale drinks cost money, and an angry customer leaves without paying."
+          ]
+        },
+        {
+          "h": "3 cities, 60 days",
+          "items": [
+            "Istanbul: köfte sandwiches, cheese and minced-meat pide, döner wraps, fries, ayran and Turkish tea.",
+            "Rome: pizza margherita, salami pizza, pasta with tomato sauce or pesto, espresso and tiramisu.",
+            "New York: cheeseburgers, hot dogs, fries, cola and milkshakes.",
+            "20 days in each city; the first days teach one station at a time, then the rush hours arrive."
+          ]
+        }
+      ],
+      "features": [
+        "60 days in Istanbul, Rome and New York",
+        "Real-looking 3D kitchens and food that cooks before your eyes",
+        "Up to three customers at once, each with their own patience",
+        "Three coin goals and 3 stars every day",
+        "30 kitchen upgrades: faster grills and ovens, extra spots, drinks that stay fresh",
+        "Kitchen of the Week: the same 3-minute shift for everyone and a weekly leaderboard",
+        "Google Play Games: 18 achievements, 4 leaderboards, cloud save",
+        "Short hints you can turn off",
+        "Plays offline; English, Turkish and Spanish"
+      ],
+      "faq": [
+        {
+          "q": "Is CookTour free?",
+          "a": "Yes, it is free to download on Google Play."
+        },
+        {
+          "q": "Can I play offline?",
+          "a": "Yes. CookTour plays without internet."
+        },
+        {
+          "q": "Which cities are in the game?",
+          "a": "Istanbul, Rome and New York, with 20 days in each city for 60 days in total. New cities are on the way."
+        },
+        {
+          "q": "What is Kitchen of the Week?",
+          "a": "A new 3-minute shift every week, the same for every player. Climb the weekly leaderboard and win bronze, silver and gold badges."
+        },
+        {
+          "q": "Which languages does it support?",
+          "a": "English, Turkish and Spanish."
+        }
+      ]
+    },
+    "es": {
+      "title": "CookTour: Juego de Cocina en Estambul, Roma y Nueva York",
+      "description": "Cocina comida callejera en Estambul, Roma y Nueva York y sirve a los clientes antes de que se les acabe la paciencia. 60 días en 3 ciudades, 30 mejoras y la Cocina de la Semana. Gratis en Google Play.",
+      "tagline": "Cocina, sirve y recorre el mundo.",
+      "intro": "CookTour es un juego de cocina y de gestión del tiempo en restaurantes, con cocinas 3D realistas de todo el mundo. Los clientes entran con hambre, piden con un bocadillo sobre la cabeza y esperan. Cocina, prepara cada plato en el orden correcto y sírvelo antes de que se les acabe la paciencia.",
+      "tags": [
+        "Cocina",
+        "Gestión del tiempo",
+        "60 días"
+      ],
+      "sections": [
+        {
+          "h": "Cómo jugar",
+          "items": [
+            "Los clientes piden con un bocadillo sobre la cabeza; prepara el plato en el orden de la receta y sírvelo.",
+            "Pueden esperar hasta tres clientes a la vez: enciende la parrilla pronto y sirve las bebidas justo a tiempo.",
+            "Cada día tiene tres metas de monedas. Alcanza una para superarlo y las tres para ganar 3 estrellas.",
+            "La comida quemada y las bebidas pasadas cuestan dinero, y un cliente enfadado se va sin pagar."
+          ]
+        },
+        {
+          "h": "3 ciudades, 60 días",
+          "items": [
+            "Estambul: bocadillos de köfte, pide de queso y de carne picada, wraps de döner, patatas, ayran y té turco.",
+            "Roma: pizza margarita, pizza de salami, pasta con salsa de tomate o pesto, espresso y tiramisú.",
+            "Nueva York: hamburguesas con queso, perritos calientes, patatas, cola y batidos.",
+            "20 días en cada ciudad; los primeros enseñan cada estación una a una y después llegan las horas punta."
+          ]
+        }
+      ],
+      "features": [
+        "60 días en Estambul, Roma y Nueva York",
+        "Cocinas 3D realistas y comida que se cocina ante tus ojos",
+        "Hasta tres clientes a la vez, cada uno con su paciencia",
+        "Tres metas de monedas y 3 estrellas cada día",
+        "30 mejoras: parrillas y hornos más rápidos, más huecos, bebidas que aguantan frescas",
+        "La Cocina de la Semana: el mismo turno de 3 minutos para todos y clasificación semanal",
+        "Google Play Juegos: 18 logros, 4 clasificaciones, guardado en la nube",
+        "Pistas breves que puedes desactivar",
+        "Se juega sin internet; inglés, turco y español"
+      ],
+      "faq": [
+        {
+          "q": "¿CookTour es gratis?",
+          "a": "Sí, se descarga gratis en Google Play."
+        },
+        {
+          "q": "¿Se puede jugar sin conexión?",
+          "a": "Sí. CookTour se juega sin internet."
+        },
+        {
+          "q": "¿Qué ciudades hay?",
+          "a": "Estambul, Roma y Nueva York, con 20 días en cada ciudad: 60 días en total. Vienen nuevas ciudades."
+        },
+        {
+          "q": "¿Qué es la Cocina de la Semana?",
+          "a": "Cada semana, un turno nuevo de 3 minutos, igual para todos. Sube en la clasificación semanal y gana insignias de bronce, plata y oro."
+        },
+        {
+          "q": "¿En qué idiomas está?",
+          "a": "Inglés, turco y español."
+        }
+      ]
+    }
   }
 ]

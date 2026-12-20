@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "site": "https://exclusivellm.app/",
  "games": [
   {
@@ -212,17 +212,28 @@
     "es": "https://exclusivellm.app/es/wordsky/"
    },
    "appstore": "6840421803"
-  }
- ],
- "ios_only": [
+  },
   {
    "slug": "sudora",
    "name": "Sudora",
    "package": "com.exclusivellm.sudora",
    "icon": "https://exclusivellm.app/img/sudora.png",
+   "icon512": "https://exclusivellm.app/img/sudora.png",
+   "feature": "https://exclusivellm.app/img/sudora-feature.jpg",
+   "features": {
+    "tr": "https://exclusivellm.app/img/sudora-feature-tr.jpg",
+    "en": "https://exclusivellm.app/img/sudora-feature.jpg",
+    "es": "https://exclusivellm.app/img/sudora-feature-es.jpg"
+   },
    "tagline": {
-    "tr": "Sakin bir 3B tahtada klasik sudoku.",
-    "en": "Classic sudoku on a calm 3D board."
+    "tr": "Klasik sudoku, sakin bir 3B tahtada.",
+    "en": "Classic sudoku on a calm 3D board.",
+    "es": "Sudoku clásico en un tablero 3D tranquilo."
+   },
+   "page": {
+    "tr": "https://exclusivellm.app/sudora/",
+    "en": "https://exclusivellm.app/en/sudora/",
+    "es": "https://exclusivellm.app/es/sudora/"
    },
    "appstore": "6840426893"
   },
@@ -231,12 +242,27 @@
    "name": "CookTour",
    "package": "com.exclusivellm.dishtrotter",
    "icon": "https://exclusivellm.app/img/cooktour.png",
+   "icon512": "https://exclusivellm.app/img/cooktour.png",
+   "feature": "https://exclusivellm.app/img/cooktour-feature.jpg",
+   "features": {
+    "tr": "https://exclusivellm.app/img/cooktour-feature-tr.jpg",
+    "en": "https://exclusivellm.app/img/cooktour-feature.jpg",
+    "es": "https://exclusivellm.app/img/cooktour-feature-es.jpg"
+   },
    "tagline": {
-    "tr": "İstanbul, Roma ve New York'ta sokak lezzetleri pişir, müşterileri sabırları tükenmeden doyur.",
-    "en": "Cook street food in Istanbul, Rome and New York and serve customers before their patience runs out."
+    "tr": "Pişir, servis et, dünyayı gez.",
+    "en": "Cook, serve, tour the world.",
+    "es": "Cocina, sirve y recorre el mundo."
+   },
+   "page": {
+    "tr": "https://exclusivellm.app/cooktour/",
+    "en": "https://exclusivellm.app/en/cooktour/",
+    "es": "https://exclusivellm.app/es/cooktour/"
    },
    "appstore": "6840401586"
-  },
+  }
+ ],
+ "ios_only": [
   {
    "slug": "felekora",
    "name": "Felekora",
