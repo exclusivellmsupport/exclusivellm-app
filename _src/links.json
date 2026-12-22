@@ -43,6 +43,7 @@
  "ig-cooktour": {"package": "com.exclusivellm.dishtrotter", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "Instagram Hikâye bağlantı çıkartması (genel; CookTour öne çıkanı), 20.12.2026"},
  "yt-cooktour": {"package": "com.exclusivellm.dishtrotter", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "YouTube genel (CookTour oynatma listesi açıklaması), 20.12.2026"},
  "yt-cooktour-en": {"package": "com.exclusivellm.dishtrotter", "platform": "youtube", "hedef": "play", "dil": "en", "not": "YouTube Play tanıtım videosu EN (Play Video alanı), 21.12.2026"},
+ "ig-quizmora": {"package": "com.exclusivellm.quizmora", "platform": "instagram", "hedef": "play", "dil": "tr", "not": "Instagram Hikâye bağlantı çıkartması (genel; Quizmora öne çıkanı), 22.12.2026"},
  "ig-yakinda": {"package": null, "platform": "instagram", "hedef": "site", "dil": "tr", "not": "Instagram \"Yakında\" öne çıkanının kalıcı Hikâyesi (kapalı testteki oyunlar → ana sayfa Yolda bölümü), 21.11.2026"},
  "yt-yakinda": {"package": null, "platform": "youtube", "hedef": "site", "dil": "tr", "not": "YouTube \"Yakında: Yeni Oyunlarımız\" oynatma listesi açıklaması (kapalı testteki oyunlar), 21.11.2026"},
  "yt-quiz-1121": {"package": "com.exclusivellm.quiz", "platform": "youtube", "hedef": "play", "dil": "tr", "not": "YouTube 3D A uzun video açıklaması + sabit yorum, 21.11.2026"},

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "site": "https://exclusivellm.app/",
  "games": [
   {
@@ -260,6 +260,29 @@
     "es": "https://exclusivellm.app/es/cooktour/"
    },
    "appstore": "6840401586"
+  },
+  {
+   "slug": "quizmora",
+   "name": "Quizmora",
+   "package": "com.exclusivellm.quizmora",
+   "icon": "https://exclusivellm.app/img/quizmora.png",
+   "icon512": "https://exclusivellm.app/img/quizmora.png",
+   "feature": "https://exclusivellm.app/img/quizmora-feature.jpg",
+   "features": {
+    "tr": "https://exclusivellm.app/img/quizmora-feature-tr.jpg",
+    "en": "https://exclusivellm.app/img/quizmora-feature.jpg",
+    "es": "https://exclusivellm.app/img/quizmora-feature.jpg"
+   },
+   "tagline": {
+    "tr": "Resme bak, 10 saniyede bil.",
+    "en": "Look at the picture, beat the timer.",
+    "es": "Mira la imagen y gana al reloj."
+   },
+   "page": {
+    "tr": "https://exclusivellm.app/quizmora/",
+    "en": "https://exclusivellm.app/en/quizmora/",
+    "es": "https://exclusivellm.app/es/quizmora/"
+   }
   }
  ],
  "ios_only": [

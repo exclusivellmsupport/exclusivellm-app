@@ -8,32 +8,32 @@
   "hash": "ea7a5667b66b801af1ca1459a0185a6eca8c596c"
  },
  "block-four/guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "269c14ae5e81ac74c374add7a6f47cb55fa32bd4"
+  "date": "2026-12-22",
+  "hash": "e04eec87b65f3a4cf6ce5efc8ac49330ec973c21"
  },
  "block-four/index.html": {
-  "date": "2026-12-20",
-  "hash": "75c0aee99cdda81350cc1e7e9394444185330983"
+  "date": "2026-12-22",
+  "hash": "51579c0432bf787e3bf65d1b9d1d27e327ceb6ac"
  },
  "block-puzzle-games/index.html": {
   "date": "2026-12-20",
   "hash": "2075ee1bcc41a8cc62b51fe6adb0d03d1c38b1ed"
  },
  "blocknest/guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "b1c3ee56c1736a6b8ce265eeec7da71fcd92f713"
+  "date": "2026-12-22",
+  "hash": "e8ead0f9a4d07150620627c2df7fde2ae28e274c"
  },
  "blocknest/index.html": {
-  "date": "2026-12-20",
-  "hash": "058564e18ae5de2aa34635dfb1eab48fef6f74e2"
+  "date": "2026-12-22",
+  "hash": "ad1ecf676281a7bdba615c74274c47ce95514e8d"
  },
  "color-sort-tips/index.html": {
-  "date": "2026-12-20",
-  "hash": "9879d8e32f711a542262af1707db4af0c609df71"
+  "date": "2026-12-22",
+  "hash": "3ab7275f84a3309350ca2fa13aba0cd078324492"
  },
  "cooktour/index.html": {
-  "date": "2026-12-20",
-  "hash": "696b919ed9ffc42091ab76e9a47aee50e8765ec9"
+  "date": "2026-12-22",
+  "hash": "a1402da585c145f0b24b6d893b8f2b34d36f9499"
  },
  "en/8x8-vs-10x10-block-puzzle/index.html": {
   "date": "2026-12-20",
@@ -44,124 +44,128 @@
   "hash": "09a9748cff23435d80acb38d00dfa31b06c64d72"
  },
  "en/block-four/guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "c4404e7e360318ab4bd7807a4691a258502d67d5"
+  "date": "2026-12-22",
+  "hash": "bf09d8287d0ee5c68e5535087a60d6278e726459"
  },
  "en/block-four/index.html": {
-  "date": "2026-12-20",
-  "hash": "23679b0ac8a4e50b16c9a5d0b4021eee01a98593"
+  "date": "2026-12-22",
+  "hash": "977f48eea9da096571d8911ff2025da7e900f828"
  },
  "en/block-puzzle-games/index.html": {
   "date": "2026-12-20",
   "hash": "7b0642b9ffcdd1e0e77caaac149353e100b2ae0b"
  },
  "en/blocknest/guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "ff4c29a33faf1329c235be54f0978b66a2d594fa"
+  "date": "2026-12-22",
+  "hash": "7820db656156527e438aeb8de7bd229b291a8598"
  },
  "en/blocknest/index.html": {
-  "date": "2026-12-20",
-  "hash": "0933b655c5a3f374edeed6bb8bb7189a5e7e9d1a"
+  "date": "2026-12-22",
+  "hash": "a4bc19cdfb340c697c3f5527783a1b2e8f2d8580"
  },
  "en/color-sort-tips/index.html": {
-  "date": "2026-12-20",
-  "hash": "0cbb498c731e1cbb2a4fbcf222a53a731d4b72e2"
+  "date": "2026-12-22",
+  "hash": "f2d5668da301fe1faff1fa9c336a20277cca05af"
  },
  "en/cooktour/index.html": {
-  "date": "2026-12-20",
-  "hash": "57e3570390db5723b7d1d0b33a3eccca4f662678"
+  "date": "2026-12-22",
+  "hash": "1d2f3cfec6ee82b957ee0d433251f4386310155c"
  },
  "en/exclusive-quiz/guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "20e5f9b2eefe0b00ba08ef0b4c184c2b99f62d18"
+  "date": "2026-12-22",
+  "hash": "d7c192295ae7526c8bc0678ccf622f1c0991f1dd"
  },
  "en/exclusive-quiz/index.html": {
-  "date": "2026-12-20",
-  "hash": "fb0b7b83270afddad2afe5772b9c1209c4024215"
+  "date": "2026-12-22",
+  "hash": "5088ba01560b7aa8f56d5c28d1c857435519d106"
  },
  "en/exstudio/index.html": {
-  "date": "2026-12-20",
-  "hash": "bc0bb23633ab27678214f10dfcf64dc5ee0104d5"
+  "date": "2026-12-22",
+  "hash": "2dc7a867aec99d4b7ebadefaa388cbbef9b6977b"
  },
  "en/falling-blocks-guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "04d92ee4eacf7d4c14069934c9df2255fd0920a8"
+  "date": "2026-12-22",
+  "hash": "a2b6d4327ba768b247625e7ac746457f3cb67213"
  },
  "en/games-for-seniors/index.html": {
   "date": "2026-12-20",
   "hash": "fe6ece6df117b3890b6cee5f1cdae097620fa4bd"
  },
  "en/general-knowledge-questions/index.html": {
-  "date": "2026-12-20",
-  "hash": "dd9793b3eaa8990b64fe1fbc697a40d92977393e"
+  "date": "2026-12-22",
+  "hash": "ce8fda78572f5361246036f89b8be9c1ce56ff3c"
  },
  "en/guides/index.html": {
   "date": "2026-11-29",
   "hash": "1bdabd68bf06ce1b4e4ff586b060359c263c2fa0"
  },
  "en/how-to-play-2048/index.html": {
-  "date": "2026-12-20",
-  "hash": "9b3e3b801a2a028debd0e4911dc190265248d9a9"
+  "date": "2026-12-22",
+  "hash": "93603172f21225dbaec2727af08c69a254f4e375"
  },
  "en/how-to-play-block-puzzle/index.html": {
   "date": "2026-12-20",
   "hash": "654e29d19d08e9914de8e7c1b1f53389247b0e4d"
  },
  "en/improve-general-knowledge/index.html": {
-  "date": "2026-12-20",
-  "hash": "53d1002442cc63e48b7184fd701b6d453ff0f16c"
+  "date": "2026-12-22",
+  "hash": "0eb99e1b1c7341850613d66c1ef22c6364c51cea"
  },
  "en/index.html": {
-  "date": "2026-12-20",
-  "hash": "77e83f701805f0e35150aa90feb8e1536b3a2be6"
+  "date": "2026-12-22",
+  "hash": "eeb98f5d5d904aa81b7702d7952ab9bf75b34f35"
  },
  "en/indir/index.html": {
-  "date": "2026-12-20",
-  "hash": "589abd2224274157a8195812fccb9b823c170b0c"
+  "date": "2026-12-22",
+  "hash": "dd0373e618544bb1635732703c250f1b68760645"
  },
  "en/legion-charge/index.html": {
-  "date": "2026-12-20",
-  "hash": "91c65177fa9623ff2549bcff1bf156b206385c40"
+  "date": "2026-12-22",
+  "hash": "1f510c32eb821e1f64da1035fff03b22d809075f"
  },
  "en/neon-eco-grid/index.html": {
-  "date": "2026-12-20",
-  "hash": "c7bc2b98cdf183597a76a36c769f7eaa64ba709a"
+  "date": "2026-12-22",
+  "hash": "66a19803a870e44cb257e3077ac53e34da74b539"
  },
  "en/offline-games/index.html": {
   "date": "2026-12-20",
   "hash": "7375051321e952d72e0b4364f5b7e844d17c2e28"
  },
  "en/press/index.html": {
-  "date": "2026-12-20",
-  "hash": "f3a3e532ee5c6c9ae7bb98a8bc24cd06aa43bdc8"
+  "date": "2026-12-22",
+  "hash": "280a4a07b60ef94e7380639f3be114085b70230a"
  },
  "en/privacy/index.html": {
   "date": "2026-11-30",
   "hash": "2efc9f5eafedc19834abaec0f497dbb23f61751d"
  },
+ "en/quizmora/index.html": {
+  "date": "2026-12-22",
+  "hash": "6ff282d1e7559aa8852f9eb512930da6875797d1"
+ },
  "en/sudora/index.html": {
-  "date": "2026-12-20",
-  "hash": "5da1c75753d299005092630bdc06f00faf2c73a1"
+  "date": "2026-12-22",
+  "hash": "ff9152e48953dce0ff39fd8a15a942d562fef3d3"
  },
  "en/topple-isles/index.html": {
-  "date": "2026-12-20",
-  "hash": "357fea5753eb4af93a5d1988175d1d363d61e9e6"
+  "date": "2026-12-22",
+  "hash": "e68ca780ba665207d6f2e683f2daa667f3f63bc8"
  },
  "en/updates/index.html": {
-  "date": "2026-12-20",
-  "hash": "481c2813e92b3f2bc506a2e84ac4c4dff83e6019"
+  "date": "2026-12-22",
+  "hash": "7ff838dcadcfde5c0e8e0bfc477e39cdcc6d7990"
  },
  "en/woodora-classic/guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "dc1a286ee1cb3259b7cd06c9024ef5215eb2e2d4"
+  "date": "2026-12-22",
+  "hash": "5d1204749c7fed0cb4916f75eb6f4b7f79a04149"
  },
  "en/woodora-classic/index.html": {
-  "date": "2026-12-20",
-  "hash": "43b10b650c8811ec0928ae01158c86d6159a13d6"
+  "date": "2026-12-22",
+  "hash": "5bf8c375ec559783cfd5073ef6087c44a6f83ebd"
  },
  "en/wordsky/index.html": {
-  "date": "2026-12-20",
-  "hash": "20f7deecef0d9840a58f2e9fcbc22d083729c996"
+  "date": "2026-12-22",
+  "hash": "2281de8bf025b10436b2817cbc2dd856c4efa67c"
  },
  "es/8x8-vs-10x10-block-puzzle/index.html": {
   "date": "2026-12-20",
@@ -172,219 +176,227 @@
   "hash": "44a1243ac42aabd23c00c4ad920cca22824ec143"
  },
  "es/block-four/guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "716ca0fccfe4f102203c45b2a37bdb94688ade48"
+  "date": "2026-12-22",
+  "hash": "90bdbc594da547dcc5d22bd4afc0bb69506f7668"
  },
  "es/block-four/index.html": {
-  "date": "2026-12-20",
-  "hash": "7bf5dcbf44fe6817e5d26c427c964f92a7a5d94f"
+  "date": "2026-12-22",
+  "hash": "1df7ccc88e52a421a2c6af1f3424d3f94e17a9b2"
  },
  "es/block-puzzle-games/index.html": {
   "date": "2026-12-20",
   "hash": "4f838298bf18c62bdf908df0a84cb522b3bf0dc3"
  },
  "es/blocknest/guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "f1b12bb85e937c0bafb1c5e20974d1322ca32515"
+  "date": "2026-12-22",
+  "hash": "8163e5a1f0b39b7b9667fce6e40c39ac24e02cd0"
  },
  "es/blocknest/index.html": {
-  "date": "2026-12-20",
-  "hash": "1429ab6a39809954815ba4f39324acb7e4676208"
+  "date": "2026-12-22",
+  "hash": "a4e974de6dbf6722bd0fa8b7f8b8be527342de60"
  },
  "es/color-sort-tips/index.html": {
-  "date": "2026-12-20",
-  "hash": "fd6bce4a966a85df22c5b94bd5767b1b2dddef26"
+  "date": "2026-12-22",
+  "hash": "ef7360b567a16e54d01381e7bb51c3e0e88b9249"
  },
  "es/cooktour/index.html": {
-  "date": "2026-12-20",
-  "hash": "7a4b62d6968be0aeb16d4777d3e51d2cd15e9b44"
+  "date": "2026-12-22",
+  "hash": "a8d0374aeb71cb8c30764d1ebac2a14faa4be9ac"
  },
  "es/exclusive-quiz/guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "9513c6d46a96f8d534b1176dba51618bb0cd3b3a"
+  "date": "2026-12-22",
+  "hash": "47288f1bd7bdeb50a178f9c24eea8fd900aa5184"
  },
  "es/exclusive-quiz/index.html": {
-  "date": "2026-12-20",
-  "hash": "51b2f88bca52bfb667ae8cf3267e8811444b937d"
+  "date": "2026-12-22",
+  "hash": "26ca9a1f85677b87086d4275a11ac2c0364f30c7"
  },
  "es/exstudio/index.html": {
-  "date": "2026-12-20",
-  "hash": "78886069f13ba837f63d5fcd3be150582a86d07e"
+  "date": "2026-12-22",
+  "hash": "f77bb11d0b624ede13096873b7100fe2aea07c40"
  },
  "es/falling-blocks-guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "5a1b52157d74dab219e605ed90d8bdf22f6a4709"
+  "date": "2026-12-22",
+  "hash": "65f6d96cc8d0cd10876ba61f1cd91cbf159d398b"
  },
  "es/games-for-seniors/index.html": {
   "date": "2026-12-20",
   "hash": "79d777e9b01aee30e0fd18e605fec1fc31d0d6e0"
  },
  "es/general-knowledge-questions/index.html": {
-  "date": "2026-12-20",
-  "hash": "67f0bdc1da6008922719a80fdb45a43a258402c5"
+  "date": "2026-12-22",
+  "hash": "51dd3605cae5b5b48cb46db63705e511df72d4f4"
  },
  "es/guides/index.html": {
   "date": "2026-11-24",
   "hash": "2ba2f937a791933b2988f74f99aec65cf26ebf49"
  },
  "es/how-to-play-2048/index.html": {
-  "date": "2026-12-20",
-  "hash": "855511ac51b3aedfd4e94c88c9ee65983b6ef2fe"
+  "date": "2026-12-22",
+  "hash": "7c5b36e45cc020301bc7e0725578beccc16bb1c5"
  },
  "es/how-to-play-block-puzzle/index.html": {
   "date": "2026-12-20",
   "hash": "7fd590bb368785c251018a23689cbdb6245edf0e"
  },
  "es/improve-general-knowledge/index.html": {
-  "date": "2026-12-20",
-  "hash": "b39ad9e4f37b3ea36b70169b4e00d13a5ade4691"
+  "date": "2026-12-22",
+  "hash": "ed69b75c4b7b769a5dbeecdc105e30397d04a396"
  },
  "es/index.html": {
-  "date": "2026-12-20",
-  "hash": "1630face4f555c32ec33a85ea223883475206151"
+  "date": "2026-12-22",
+  "hash": "f5e59bffc47fbd7e3dd492b44b21c0b12e7e91ad"
  },
  "es/indir/index.html": {
-  "date": "2026-12-20",
-  "hash": "466ed789517d10eff0804c4437621b863c610b07"
+  "date": "2026-12-22",
+  "hash": "e3960394fb861243cdfe1814d694b1afeb7682f9"
  },
  "es/legion-charge/index.html": {
-  "date": "2026-12-20",
-  "hash": "f1b3e88c2f660c02929f8ce95e0ce83db687ce6f"
+  "date": "2026-12-22",
+  "hash": "751679a8ddb8d0a5e9b5b37ce55479affefe8573"
  },
  "es/neon-eco-grid/index.html": {
-  "date": "2026-12-20",
-  "hash": "c4b02cd467b5fbb8d581ef189689921fb41bc300"
+  "date": "2026-12-22",
+  "hash": "072dd56a71e07695e99b7b401d9fb3e6c84a66b1"
  },
  "es/offline-games/index.html": {
   "date": "2026-12-20",
   "hash": "a768677715aaaae62a1002bb32ff82fd7216e130"
  },
  "es/press/index.html": {
-  "date": "2026-12-20",
-  "hash": "ff7f3ba4d1340752710fe45440aa58ec67919772"
+  "date": "2026-12-22",
+  "hash": "60b7ab89cf30889dbe08db3ca35d15ae7f0606d1"
  },
  "es/privacy/index.html": {
   "date": "2026-11-30",
   "hash": "aaa4d729a988213834e5e985eb0c732260396276"
  },
+ "es/quizmora/index.html": {
+  "date": "2026-12-22",
+  "hash": "c378d919c393e48a2672ea259b70aa6459ebd1ee"
+ },
  "es/sudora/index.html": {
-  "date": "2026-12-20",
-  "hash": "69fe2926328f41bb79cbe14428a1fd2690838294"
+  "date": "2026-12-22",
+  "hash": "0c4395e7a6ad5695e0473a85bc429bffb0da915c"
  },
  "es/topple-isles/index.html": {
-  "date": "2026-12-20",
-  "hash": "e2e1ee3ef0c3499f04c67db0ac7ff8c19a002113"
+  "date": "2026-12-22",
+  "hash": "5de82f9fe3710fb48f92b66ca1ea210d95b3bd5e"
  },
  "es/updates/index.html": {
-  "date": "2026-12-20",
-  "hash": "ca12d6319dbe12485e7f3c2af2639e0f1621be79"
+  "date": "2026-12-22",
+  "hash": "d42490fb84dfd672ea23bc84ab39a04a1def6b93"
  },
  "es/woodora-classic/guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "0830baee2c3edba2969ff41fd8a0a1c395021394"
+  "date": "2026-12-22",
+  "hash": "d68223841acca54686df0f7187ac262817532bcc"
  },
  "es/woodora-classic/index.html": {
-  "date": "2026-12-20",
-  "hash": "6685a289f9a906e714f65459a791092c9ff3bf13"
+  "date": "2026-12-22",
+  "hash": "d8237e3d54979891e22de6d8e2274410988114e5"
  },
  "es/wordsky/index.html": {
-  "date": "2026-12-20",
-  "hash": "c49b9350b194845c093572e8a614e9404a011972"
+  "date": "2026-12-22",
+  "hash": "9f11feaa7e3898ca2088d62adb9d5813c471aff3"
  },
  "exclusive-quiz/guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "69a94f9d782146bfcff535345f4c04e5d858b9e6"
+  "date": "2026-12-22",
+  "hash": "633732eeb26cc03729ead283052222cfe0f9c098"
  },
  "exclusive-quiz/index.html": {
-  "date": "2026-12-20",
-  "hash": "3a20375c43944140512d9030d5932e3ff47405d4"
+  "date": "2026-12-22",
+  "hash": "400474dd3e17a13193cdd7ad69976dad8fd392d9"
  },
  "exstudio/index.html": {
-  "date": "2026-12-20",
-  "hash": "38a64b2d9cb59a6af811a8ec1762548c29346e2a"
+  "date": "2026-12-22",
+  "hash": "75b045e63bff0d3be901474c57e8b4115a2e24f5"
  },
  "falling-blocks-guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "b86b05b2c897d0b2f994c9c754e9ac24d928bd7c"
+  "date": "2026-12-22",
+  "hash": "bf7b42a97cac49dd9646389c44d1d1950c87de2a"
  },
  "games-for-seniors/index.html": {
   "date": "2026-12-20",
   "hash": "a4a44a20c82bd10fc5b9d9c66e6857b487e93023"
  },
  "games.json": {
-  "date": "2026-12-20",
-  "hash": "6579a90d93c33698f114bcc02f9957af477adaf4"
+  "date": "2026-12-22",
+  "hash": "c40c4f1893a31f286391c354e68e06224b395b58"
  },
  "general-knowledge-questions/index.html": {
-  "date": "2026-12-20",
-  "hash": "89980fb0c2baa087ccaa60a187d5082ca14bcfbb"
+  "date": "2026-12-22",
+  "hash": "29b9622cdf6d9a5657f6a617294aa409f3f20393"
  },
  "guides/index.html": {
   "date": "2026-11-29",
   "hash": "8b83dc3301913926c83b49061abe93abea86f0ab"
  },
  "how-to-play-2048/index.html": {
-  "date": "2026-12-20",
-  "hash": "0aa526dc86a9a3117d082387fbcfc1ede3e92533"
+  "date": "2026-12-22",
+  "hash": "2c4d8c1e922ffd99515645dbdb06b8fdfe908090"
  },
  "how-to-play-block-puzzle/index.html": {
   "date": "2026-12-20",
   "hash": "f83521ac53c1c3182a215817fd55645b41ffd8eb"
  },
  "improve-general-knowledge/index.html": {
-  "date": "2026-12-20",
-  "hash": "30500798b7dfc5635211e5e391021e285faaf994"
+  "date": "2026-12-22",
+  "hash": "59f3818501bb5e6383fd7bed7e8becd171717671"
  },
  "index.html": {
-  "date": "2026-12-20",
-  "hash": "0ef4937cbae8d1f00b74ab212b48dab2a30a1847"
+  "date": "2026-12-22",
+  "hash": "a32e462c13cec271472170db3adc0409f463adbc"
  },
  "indir/index.html": {
-  "date": "2026-12-20",
-  "hash": "ab45e7c2c3c19cf4527273cf57d26f5988cdaef7"
+  "date": "2026-12-22",
+  "hash": "b6e31d3be5e7b5b176ac32cd0bc27f87a72a3eef"
  },
  "legion-charge/index.html": {
-  "date": "2026-12-20",
-  "hash": "fb6e4da6bfb9a606f7e9819944546dea86bb29ef"
+  "date": "2026-12-22",
+  "hash": "4c46c9f22d7279c0122eb0070e95390bf673dd14"
  },
  "neon-eco-grid/index.html": {
-  "date": "2026-12-20",
-  "hash": "0c910a1b90a0e1724887dfda64a9a1b468fcf24d"
+  "date": "2026-12-22",
+  "hash": "89d3d274add9ef8d834643f1ecde56028f550a34"
  },
  "offline-games/index.html": {
   "date": "2026-12-20",
   "hash": "8a541b56f2dbd5676ca69e146b7289bc37d05cb1"
  },
  "press/index.html": {
-  "date": "2026-12-20",
-  "hash": "bf96eb2b41f905cf7a6f655748a76fe8cac253ec"
+  "date": "2026-12-22",
+  "hash": "41675dc6eb6a074cd6218d1357f123fd071f3904"
  },
  "privacy/index.html": {
   "date": "2026-11-30",
   "hash": "6b8177e776769739e3db268b47d155b76015bf0a"
  },
+ "quizmora/index.html": {
+  "date": "2026-12-22",
+  "hash": "ca46890da6c50be760b6fd30e57dd684170b1aec"
+ },
  "sudora/index.html": {
-  "date": "2026-12-20",
-  "hash": "849b36537a3267f1b24547694d06d85efdf6ca5b"
+  "date": "2026-12-22",
+  "hash": "015615e234d3148cbc460d181855b663e178e3f4"
  },
  "topple-isles/index.html": {
-  "date": "2026-12-20",
-  "hash": "4d67f124de92977964b2b7b9884c8c9e58f5c543"
+  "date": "2026-12-22",
+  "hash": "797a032fe1e8124a5043577e6fe1d5436a596854"
  },
  "updates/index.html": {
-  "date": "2026-12-20",
-  "hash": "87ac017623a88990915b24de6fd411f6ce7ce2c3"
+  "date": "2026-12-22",
+  "hash": "c1cbd47dc8b2bbae07be740bf293e5978f0a6307"
  },
  "woodora-classic/guide/index.html": {
-  "date": "2026-12-20",
-  "hash": "bdf5596f1b9ff4da3bc9dfd77ce8d18b9d5628b6"
+  "date": "2026-12-22",
+  "hash": "4463e575df2ece36764849227642f64362828aa3"
  },
  "woodora-classic/index.html": {
-  "date": "2026-12-20",
-  "hash": "5f561dbb570ca84f747ba9b2ebc88c0bc96f3511"
+  "date": "2026-12-22",
+  "hash": "f6db8674f26765dda293f95e7f2a5753038db7d5"
  },
  "wordsky/index.html": {
-  "date": "2026-12-20",
-  "hash": "609eb641c2956e3bc9bb08f45d3ac5e9642a15a0"
+  "date": "2026-12-22",
+  "hash": "80375d8d2f9201040a529f2b07c09080e39fb873"
  }
 }

@@ -2583,5 +2583,251 @@
         }
       ]
     }
+  },
+  {
+    "slug": "quizmora",
+    "name": "Quizmora",
+    "package": "com.exclusivellm.quizmora",
+    "category": "TriviaGame",
+    "icon": "quizmora.png",
+    "feature": "quizmora-feature.jpg",
+    "shots": {
+      "tr": [
+        "quizmora-tr-1.webp",
+        "quizmora-tr-2.webp",
+        "quizmora-tr-3.webp",
+        "quizmora-tr-4.webp",
+        "quizmora-tr-5.webp",
+        "quizmora-tr-6.webp",
+        "quizmora-tr-7.webp"
+      ],
+      "en": [
+        "quizmora-en-1.webp",
+        "quizmora-en-2.webp",
+        "quizmora-en-3.webp",
+        "quizmora-en-4.webp",
+        "quizmora-en-5.webp",
+        "quizmora-en-6.webp",
+        "quizmora-en-7.webp"
+      ],
+      "es": [
+        "quizmora-en-1.webp",
+        "quizmora-en-2.webp",
+        "quizmora-en-3.webp",
+        "quizmora-en-4.webp",
+        "quizmora-en-5.webp",
+        "quizmora-en-6.webp",
+        "quizmora-en-7.webp"
+      ]
+    },
+    "video": {
+      "tr": "QPPREdBGh-w",
+      "en": "-NkCfgRJnlU",
+      "es": "-NkCfgRJnlU"
+    },
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "tr": {
+      "title": "Quizmora: Resimli Bilgi Yarışması, 10 Saniyede Bil",
+      "description": "Resme bak, 10 saniyede doğru şıkkı seç. 12 kategoride 200 seviye, her cevaptan sonra ilginç bir bilgi, Haftalık Yarışma. İnternetsiz. Google Play'de ücretsiz.",
+      "tagline": "Resme bak, 10 saniyede bil.",
+      "intro": "Quizmora, sevdiğin bilgi yarışması videolarının oyun hâli; bu kez soruları cevaplayan sensin. Resme bak, üç şıktan birini seç ve 10 saniye dolmadan bil. Bilsen de bilemesen de doğru cevabı görür, ardından kısa ve ilginç bir bilgi öğrenirsin.",
+      "tags": [
+        "Bilgi yarışması",
+        "Resimli sorular",
+        "200 seviye"
+      ],
+      "sections": [
+        {
+          "h": "Nasıl oynanır?",
+          "items": [
+            "Her soruda büyük bir fotoğraf ya da bayrak var. Üç şıktan birini 10 saniye dolmadan seç.",
+            "Her cevaptan sonra doğru cevabı ve kısa, ilginç bir bilgiyi görürsün.",
+            "3 doğruyla seviyeyi geçersin; hedef 3 yıldız.",
+            "Zor bir soruda iki isteğe bağlı yardım var: ▶ Bir şık ele ve ▶ +5 sn (▶ = kısa reklam). Her biri seviye başına bir kez kullanılır."
+          ]
+        },
+        {
+          "h": "12 kategori, 200 seviye",
+          "items": [
+            "Hayvanlar, Uzay, Bilim, Coğrafya, Bayraklar, Başkentler, Yemek, Tarih, Spor, Doğa, Vücudumuz ve Dünya Harikaları.",
+            "Kolay, Orta, Zor ve Dâhi kademeleri; her seviyede farklı konulardan sorular gelir.",
+            "Haftalık Yarışma: herkese aynı 25 soru. Yalnızca ilk denemen sayılır, hızlı cevap daha çok puan getirir.",
+            "Bronz, gümüş ya da altın madalya kazan, Google Play Games sıralamasında yerini gör."
+          ]
+        }
+      ],
+      "features": [
+        "Resimli sorular: bir resim, üç şık, 10 saniye",
+        "Her cevaptan sonra doğru cevap ve ilginç bir bilgi",
+        "Kolaydan Dâhiye 200 seviye",
+        "Bayraklar ve başkentler dahil 12 kategori",
+        "Herkese aynı 25 soruyla Haftalık Yarışma",
+        "Sesli okunan sorular; Ayarlar'dan kapatılabilir",
+        "Üst üste doğrularda çıkartmalar, konfeti ve kutlama sesleri",
+        "Seviye, yıldız, doğru oranı ve seri istatistikleri",
+        "Seviyeler internetsiz oynanır; Türkçe ve İngilizce"
+      ],
+      "faq": [
+        {
+          "q": "Quizmora ücretsiz mi?",
+          "a": "Evet, Google Play'den ücretsiz indirilir."
+        },
+        {
+          "q": "İnternet olmadan oynanır mı?",
+          "a": "Evet. Sorular, fotoğraflar ve seslendirmeler oyunun içinde olduğu için seviyeler internetsiz oynanır. Sıralama, bulut kaydı ve reklamlar için bağlantı gerekir."
+        },
+        {
+          "q": "Hangi konulardan soru var?",
+          "a": "12 kategori var: Hayvanlar, Uzay, Bilim, Coğrafya, Bayraklar, Başkentler, Yemek, Tarih, Spor, Doğa, Vücudumuz ve Dünya Harikaları."
+        },
+        {
+          "q": "Haftalık Yarışma nasıl işliyor?",
+          "a": "Her hafta herkes aynı 25 soruyu çözer. Yalnızca ilk deneme sayılır, yardım kullanılmaz ve hızlı cevaplar daha çok puan getirir."
+        },
+        {
+          "q": "Soruların sesli okunmasını kapatabilir miyim?",
+          "a": "Evet. Sessiz oynamak istersen Ayarlar'dan kapatabilirsin."
+        },
+        {
+          "q": "Hangi dillerde oynanır?",
+          "a": "Quizmora Türkçe ve İngilizce oynanır."
+        }
+      ]
+    },
+    "en": {
+      "title": "Quizmora: Picture Trivia Quiz, Answer in 10 Seconds",
+      "description": "Look at the picture and pick the right answer in 10 seconds. 200 levels in 12 categories, a fun fact every time and a Weekly Challenge. Free on Google Play.",
+      "tagline": "Look at the picture, beat the timer.",
+      "intro": "Quizmora is a picture quiz that plays like your favorite trivia video, except this time you're the one answering. Look at the photo, pick one of three answers and beat the 10-second timer. Right or wrong, you always see the correct answer, followed by a short fun fact.",
+      "tags": [
+        "Trivia",
+        "Picture questions",
+        "200 levels"
+      ],
+      "sections": [
+        {
+          "h": "How to play",
+          "items": [
+            "Every question comes with a big photo or a flag. Pick one of three answers before the 10 seconds run out.",
+            "After every answer you see the correct one and a short fun fact.",
+            "Get 3 right to pass a level, and go for all three stars.",
+            "Two optional helpers for tough questions: ▶ Remove one and ▶ +5 s (▶ = short ad). Each can be used once per level."
+          ]
+        },
+        {
+          "h": "12 categories, 200 levels",
+          "items": [
+            "Animals, Space, Science, Geography, Flags, Capitals, Food, History, Sports, Nature, Human Body and World Wonders.",
+            "Easy, Medium, Hard and Genius tiers, with different topics mixed in every level.",
+            "Weekly Challenge: the same 25 questions for everyone. Only your first try counts and faster answers earn more points.",
+            "Go for bronze, silver or gold and see where you rank on the Google Play Games leaderboard."
+          ]
+        }
+      ],
+      "features": [
+        "Picture questions: one image, three answers, 10 seconds",
+        "The correct answer and a fun fact every time",
+        "200 levels from Easy to Genius",
+        "12 categories, including flags and capitals",
+        "A Weekly Challenge with the same 25 questions for everyone",
+        "Questions read aloud; turn it off in Settings",
+        "Stickers, confetti and sounds when you build a streak",
+        "Stats for levels, stars, accuracy and streaks",
+        "Levels play offline; English and Turkish"
+      ],
+      "faq": [
+        {
+          "q": "Is Quizmora free?",
+          "a": "Yes, it is free to download on Google Play."
+        },
+        {
+          "q": "Can I play offline?",
+          "a": "Yes. The questions, photos and voice lines are built into the game, so levels work without internet. Leaderboards, cloud save and ads need a connection."
+        },
+        {
+          "q": "What topics are there?",
+          "a": "There are 12 categories: Animals, Space, Science, Geography, Flags, Capitals, Food, History, Sports, Nature, Human Body and World Wonders."
+        },
+        {
+          "q": "How does the Weekly Challenge work?",
+          "a": "Every week, everyone gets the same 25 questions. Only your first try counts, there are no helpers and faster answers earn more points."
+        },
+        {
+          "q": "Can I turn off the voice that reads the questions?",
+          "a": "Yes. If you prefer to play quietly, turn it off in Settings."
+        },
+        {
+          "q": "Which languages does it support?",
+          "a": "Quizmora is available in English and Turkish."
+        }
+      ]
+    },
+    "es": {
+      "title": "Quizmora: trivia con imágenes, responde en 10 segundos",
+      "description": "Mira la imagen y elige la respuesta correcta en 10 segundos. 200 niveles en 12 categorías y un reto semanal. En inglés y turco. Gratis en Google Play.",
+      "tagline": "Mira la imagen y gana al reloj.",
+      "intro": "Quizmora es un juego de preguntas con imágenes. Mira la foto, elige una de las tres respuestas y contesta antes de que pasen los 10 segundos. Aciertes o no, siempre ves la respuesta correcta y un breve dato curioso. El juego está en inglés y turco.",
+      "tags": [
+        "Trivia",
+        "Preguntas con imágenes",
+        "200 niveles"
+      ],
+      "sections": [
+        {
+          "h": "Cómo jugar",
+          "items": [
+            "Cada pregunta trae una foto grande o una bandera. Elige una de las tres respuestas antes de que pasen los 10 segundos.",
+            "Después de cada respuesta ves la correcta y un breve dato curioso.",
+            "Con 3 aciertos superas el nivel; el objetivo son las tres estrellas.",
+            "Dos ayudas opcionales para las preguntas difíciles: ▶ quitar una respuesta incorrecta y ▶ +5 s (▶ = anuncio corto). Cada una se usa una vez por nivel."
+          ]
+        },
+        {
+          "h": "12 categorías, 200 niveles",
+          "items": [
+            "Animales, Espacio, Ciencia, Geografía, Banderas, Capitales, Comida, Historia, Deportes, Naturaleza, Cuerpo humano y Maravillas del mundo.",
+            "Niveles fáciles, medios, difíciles y de genio, con temas distintos en cada uno.",
+            "Reto semanal: las mismas 25 preguntas para todos. Solo cuenta el primer intento y responder rápido da más puntos.",
+            "Consigue el bronce, la plata o el oro y mira tu puesto en la clasificación de Google Play Games."
+          ]
+        }
+      ],
+      "features": [
+        "Preguntas con imágenes: una imagen, tres respuestas, 10 segundos",
+        "La respuesta correcta y un dato curioso cada vez",
+        "200 niveles, de fácil a genio",
+        "12 categorías, con banderas y capitales",
+        "Un reto semanal con las mismas 25 preguntas para todos",
+        "Preguntas leídas en voz alta; se puede desactivar en Ajustes",
+        "Pegatinas, confeti y sonidos cuando encadenas aciertos",
+        "Estadísticas de niveles, estrellas, aciertos y rachas",
+        "Los niveles se juegan sin conexión; en inglés y turco (sin español)"
+      ],
+      "faq": [
+        {
+          "q": "¿Quizmora es gratis?",
+          "a": "Sí, se descarga gratis en Google Play."
+        },
+        {
+          "q": "¿Puedo jugar sin conexión?",
+          "a": "Sí. Las preguntas, las fotos y las voces están dentro del juego, así que los niveles funcionan sin internet. La clasificación, el guardado en la nube y los anuncios necesitan conexión."
+        },
+        {
+          "q": "¿Qué temas hay?",
+          "a": "Hay 12 categorías: Animales, Espacio, Ciencia, Geografía, Banderas, Capitales, Comida, Historia, Deportes, Naturaleza, Cuerpo humano y Maravillas del mundo."
+        },
+        {
+          "q": "¿Cómo funciona el reto semanal?",
+          "a": "Cada semana todos reciben las mismas 25 preguntas. Solo cuenta el primer intento, no hay ayudas y responder rápido da más puntos."
+        },
+        {
+          "q": "¿Está en español?",
+          "a": "No. Quizmora está en inglés y turco."
+        }
+      ]
+    }
   }
 ]

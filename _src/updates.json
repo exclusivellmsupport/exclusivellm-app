@@ -9,6 +9,39 @@
  ],
  "entries": [
   {
+   "app": "quizmora",
+   "version": "1.0.8",
+   "date": "2026-12-21",
+   "type": "launch",
+   "tr": {
+    "title": "Quizmora Google Play'de",
+    "items": [
+     "Resimli bilgi yarışması: bir resim, üç şık, 10 saniye",
+     "12 kategoride Kolaydan Dâhiye 200 seviye, her cevaptan sonra ilginç bir bilgi",
+     "Haftalık Yarışma: herkese aynı 25 soru ve sıralama",
+     "Türkçe ve İngilizce"
+    ]
+   },
+   "en": {
+    "title": "Quizmora is on Google Play",
+    "items": [
+     "A picture quiz: one image, three answers, 10 seconds",
+     "200 levels from Easy to Genius in 12 categories, with a fun fact after every answer",
+     "Weekly Challenge: the same 25 questions for everyone and a leaderboard",
+     "English and Turkish"
+    ]
+   },
+   "es": {
+    "title": "Quizmora ya está en Google Play",
+    "items": [
+     "Preguntas con imágenes: una imagen, tres respuestas, 10 segundos",
+     "200 niveles, de fácil a genio, en 12 categorías, con un dato curioso tras cada respuesta",
+     "Reto semanal: las mismas 25 preguntas para todos y una clasificación",
+     "En inglés y turco (sin español)"
+    ]
+   }
+  },
+  {
    "app": "sudora",
    "version": "1.0.6",
    "date": "2026-12-18",
