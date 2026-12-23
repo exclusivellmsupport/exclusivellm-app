@@ -396,5 +396,9 @@
  "x-sudora-1230": {"package": "com.exclusivellm.sudora", "platform": "x", "hedef": "otomatik", "dil": "tr", "not": "Sudora kesit serisi (hangi sayı gelir), 30.12.2026; otomatik: iPhone→App Store, Android→Play"},
  "x-sudora-1230-en": {"package": "com.exclusivellm.sudora", "platform": "x", "hedef": "otomatik", "dil": "en", "not": "Sudora kesit serisi (hangi sayı gelir), 30.12.2026; otomatik: iPhone→App Store, Android→Play"},
  "fb-sudora-1230": {"package": "com.exclusivellm.sudora", "platform": "facebook", "hedef": "otomatik", "dil": "tr", "not": "Sudora kesit serisi (hangi sayı gelir), 30.12.2026; otomatik: iPhone→App Store, Android→Play"},
- "ig-sudora-1230": {"package": "com.exclusivellm.sudora", "platform": "instagram", "hedef": "otomatik", "dil": "tr", "not": "Sudora kesit serisi (hangi sayı gelir), 30.12.2026; otomatik: iPhone→App Store, Android→Play"}
+ "ig-sudora-1230": {"package": "com.exclusivellm.sudora", "platform": "instagram", "hedef": "otomatik", "dil": "tr", "not": "Sudora kesit serisi (hangi sayı gelir), 30.12.2026; otomatik: iPhone→App Store, Android→Play"},
+ "app-glowords": {"package": "com.exclusivellm.glowords", "platform": "app", "hedef": "otomatik", "dil": "tr", "not": "uygulama içi Arkadaşına gönder (ayarlar), 23.12.2026"},
+ "app-glowords-en": {"package": "com.exclusivellm.glowords", "platform": "app", "hedef": "otomatik", "dil": "en", "not": "uygulama içi Arkadaşına gönder (ayarlar), 23.12.2026"},
+ "app-glowords-ios": {"package": "com.exclusivellm.glowords", "platform": "app", "hedef": "otomatik", "dil": "tr", "not": "iOS sürümünde Arkadaşına gönder (ayarlar); App Store'a çıkınca hedef App Store olacak, 23.12.2026"},
+ "app-glowords-ios-en": {"package": "com.exclusivellm.glowords", "platform": "app", "hedef": "otomatik", "dil": "en", "not": "iOS sürümünde Arkadaşına gönder (ayarlar); App Store'a çıkınca hedef App Store olacak, 23.12.2026"}
 }
