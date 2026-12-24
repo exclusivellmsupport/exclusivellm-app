@@ -82,6 +82,12 @@
    "android": "test",
    "ios": "appstore",
    "appstore_id": "6846066956"
+  },
+  "glowords": {
+   "package": "com.exclusivellm.glowords",
+   "android": "test",
+   "ios": "yakinda",
+   "appstore_id": "6851195325"
   }
  }
 }

@@ -54,6 +54,7 @@ FEATURE_MISSING_OK = {  # (grafik, dil): uygulamada o dil yok, İngilizcesi gös
     ("wordsky-feature.jpg", "es"): "Wordsky yalnızca TR/EN",
     ("quiz-feature.jpg", "es"): "Exclusive Quiz yalnızca TR/EN",
     ("quizmora-feature.jpg", "es"): "Quizmora yalnızca TR/EN",
+    ("glowords-feature.jpg", "es"): "Glowords yalnızca TR/EN",
     ("felekora-feature.jpg", "en"): "Felekora yalnızca TR",
     ("felekora-feature.jpg", "es"): "Felekora yalnızca TR",
 }
