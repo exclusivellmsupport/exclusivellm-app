@@ -9,6 +9,39 @@
  ],
  "entries": [
   {
+   "app": "topple-isles",
+   "version": "1.1.0",
+   "date": "2026-12-27",
+   "type": "content",
+   "tr": {
+    "title": "320 yeni bölüm, 16 yeni dünya",
+    "items": [
+     "Topple Isles artık 24 gökyüzü dünyasında 480 bölüm",
+     "Lavanta Adası, Ay Bahçesi, Bulut Tersanesi, Güneş Tapınağı, Gök Kalesi ve daha fazlası",
+     "Yepyeni kuleler: tapınak kapıları, köprüler, kütük evler, basamaklı piramitler",
+     "Yandaki alçak bloklara nişan almak artık daha isabetli"
+    ]
+   },
+   "en": {
+    "title": "320 new levels, 16 new worlds",
+    "items": [
+     "Topple Isles now has 480 levels in 24 sky worlds",
+     "Lavender Isle, Moon Garden, Cloud Shipyard, Sun Temple, Sky Citadel and more",
+     "Brand-new towers: temple gates, bridges, log cabins and step pyramids",
+     "Aiming at low blocks near the sides is now more accurate"
+    ]
+   },
+   "es": {
+    "title": "320 niveles nuevos, 16 mundos nuevos",
+    "items": [
+     "Topple Isles tiene ahora 480 niveles en 24 mundos del cielo",
+     "Isla Lavanda, Jardín Lunar, Astillero Nube, Templo del Sol, Ciudadela Celeste y más",
+     "Torres nuevas: puertas de templo, puentes, cabañas de troncos y pirámides escalonadas",
+     "Ahora es más preciso apuntar a los bloques bajos de los lados"
+    ]
+   }
+  },
+  {
    "app": "quizmora",
    "version": "1.0.8",
    "date": "2026-12-21",

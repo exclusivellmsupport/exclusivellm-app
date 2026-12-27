@@ -5,8 +5,16 @@
   <link href="https://exclusivellm.app/updates/"/>
   <link rel="self" href="https://exclusivellm.app/updates/feed.xml"/>
   <id>https://exclusivellm.app/updates/</id>
-  <updated>2026-12-21T12:00:00Z</updated>
+  <updated>2026-12-27T12:00:00Z</updated>
   <author><name>Exclusive LLM</name><email>support@exclusivellm.app</email></author>
+  <entry>
+    <title>Topple Isles 1.1.0: 320 yeni bölüm, 16 yeni dünya</title>
+    <link href="https://exclusivellm.app/updates/#topple-isles-1-1-0"/>
+    <id>https://exclusivellm.app/updates/#topple-isles-1-1-0</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <category term="Topple Isles"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Topple Isles artık 24 gökyüzü dünyasında 480 bölüm&lt;/li&gt;&lt;li&gt;Lavanta Adası, Ay Bahçesi, Bulut Tersanesi, Güneş Tapınağı, Gök Kalesi ve daha fazlası&lt;/li&gt;&lt;li&gt;Yepyeni kuleler: tapınak kapıları, köprüler, kütük evler, basamaklı piramitler&lt;/li&gt;&lt;li&gt;Yandaki alçak bloklara nişan almak artık daha isabetli&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Quizmora 1.0.8: Quizmora Google Play&#x27;de</title>
     <link href="https://exclusivellm.app/updates/#quizmora-1-0-8"/>

@@ -1690,13 +1690,13 @@
     ],
     "tr": {
       "title": "Topple Isles: Top ile Kule Yıkma Fizik Oyunu",
-      "description": "Topla nişan al, gökyüzü adalarındaki kuleleri yık. 8 dünyada 160 bölüm, ağır gülle, bomba ve üçlü atış. İnternetsiz. Google Play'de ücretsiz.",
+      "description": "Topla nişan al, gökyüzü adalarındaki kuleleri yık. 24 dünyada 480 bölüm, ağır gülle, bomba ve üçlü atış. İnternetsiz. Google Play'de ücretsiz.",
       "tagline": "Nişan al, ateşle, kuleyi yık.",
       "intro": "Topple Isles, bulutların üstünde süzülen adalarda geçen, rahatlatıcı ama bir o kadar tatmin edici bir fizik oyunu. Kuleye dokun, güllenin yayını gör ve bırak: ahşap lif boyunca kıymıklara ayrılır, taş parçalanır, cam tuzla buz olur. Masayı en az atışla temizle, 3 yıldızı kap.",
       "tags": [
         "Fizik",
         "Kule yıkma",
-        "160 bölüm"
+        "480 bölüm"
       ],
       "sections": [
         {
@@ -1708,16 +1708,16 @@
           ]
         },
         {
-          "h": "8 gökyüzü dünyası, 160 bölüm",
+          "h": "24 gökyüzü dünyası, 480 bölüm",
           "items": [
-            "Çayır Adası, Mercan Koyu, Ayaz Tepe, Kor Kanyonu, Yıldız Burnu, Antik Tapınak, Kristal Mağara ve Gök Limanı.",
+            "Çayır Adası'ndan Gök Kalesi'ne: Mercan Koyu, Antik Tapınak, Kristal Mağara, Lavanta Adası, Ay Bahçesi, Bulut Tersanesi, Güneş Tapınağı ve daha fazlası.",
             "Cam, boya kutuları, TNT fıçıları, kaygan buz, kırılmaz çelik, çatlayan mermer ve zincirleme kırılan kristaller.",
             "Vinçlerden sarkan yükler, dönen masalar, rüzgâr, sallanan adalar, kalkan kapıları ve ikiz kuleler."
           ]
         }
       ],
       "features": [
-        "8 gökyüzü dünyasında 160 bölüm",
+        "24 gökyüzü dünyasında 480 bölüm",
         "Dokun, nişan al, bırak: güllenin yayını gör",
         "Ahşap, taş, cam, çelik, mermer ve kristal bloklar",
         "Ağır gülle, bomba ve üçlü atış",
@@ -1736,7 +1736,7 @@
         },
         {
           "q": "Kaç bölüm var?",
-          "a": "8 gökyüzü dünyasında 160 bölüm var: Çayır Adası'ndan Gök Limanı'na."
+          "a": "24 gökyüzü dünyasında 480 bölüm var: Çayır Adası'ndan Gök Kalesi'ne."
         },
         {
           "q": "3 yıldızı nasıl alırım?",
@@ -1750,13 +1750,13 @@
     },
     "en": {
       "title": "Topple Isles: Cannon Tower Smash Physics Game",
-      "description": "Aim the cannon and topple towers on islands in the sky. 160 levels in 8 worlds, heavy balls, bombs and triple shots. Plays offline. Free on Google Play.",
+      "description": "Aim the cannon and topple towers on islands in the sky. 480 levels in 24 worlds, heavy balls, bombs and triple shots. Plays offline. Free on Google Play.",
       "tagline": "Aim, fire, topple the tower.",
       "intro": "Topple Isles is a relaxing yet satisfying physics game set on floating islands high above the clouds. Touch the tower, see the arc of your cannonball and let it fly: wood splinters along the grain, stone breaks into chunks and glass shatters. Clear the table in as few shots as you can for 3 stars.",
       "tags": [
         "Physics",
         "Tower smash",
-        "160 levels"
+        "480 levels"
       ],
       "sections": [
         {
@@ -1768,16 +1768,16 @@
           ]
         },
         {
-          "h": "8 sky worlds, 160 levels",
+          "h": "24 sky worlds, 480 levels",
           "items": [
-            "Meadow Isle, Coral Bay, Frost Peak, Ember Canyon, Starlight Cape, Ancient Temple, Crystal Hollow and Sky Harbor.",
+            "From Meadow Isle to Sky Citadel: Coral Bay, Ancient Temple, Crystal Hollow, Lavender Isle, Moon Garden, Cloud Shipyard, Sun Temple and many more.",
             "Glass, paint cans, TNT barrels, slippery ice, unbreakable steel, cracking marble and crystals that shatter in a chain.",
             "Cargo hanging from cranes, spinning tables, wind, swaying islands, shield gates and twin towers."
           ]
         }
       ],
       "features": [
-        "160 levels in 8 sky worlds",
+        "480 levels in 24 sky worlds",
         "Touch, aim, release: see the arc of your shot",
         "Wood, stone, glass, steel, marble and crystal blocks",
         "Heavy balls, bombs and the triple shot",
@@ -1796,7 +1796,7 @@
         },
         {
           "q": "How many levels are there?",
-          "a": "There are 160 levels in 8 sky worlds, from Meadow Isle to Sky Harbor."
+          "a": "There are 480 levels in 24 sky worlds, from Meadow Isle to Sky Citadel."
         },
         {
           "q": "How do I get 3 stars?",
@@ -1810,13 +1810,13 @@
     },
     "es": {
       "title": "Topple Isles: juego de física con cañón y torres",
-      "description": "Apunta el cañón y derriba torres en islas del cielo. 160 niveles en 8 mundos, bala pesada, bomba y disparo triple. Sin conexión. Gratis en Google Play.",
+      "description": "Apunta el cañón y derriba torres en islas del cielo. 480 niveles en 24 mundos, bala pesada, bomba y disparo triple. Sin conexión. Gratis en Google Play.",
       "tagline": "Apunta, dispara, derriba la torre.",
       "intro": "Topple Isles es un juego de física relajante y muy satisfactorio en islas flotantes sobre las nubes. Toca la torre, mira la trayectoria de la bala y dispara: la madera se astilla, la piedra se rompe en trozos y el cristal estalla. Limpia la mesa con el menor número de disparos para ganar 3 estrellas.",
       "tags": [
         "Física",
         "Derribar torres",
-        "160 niveles"
+        "480 niveles"
       ],
       "sections": [
         {
@@ -1828,16 +1828,16 @@
           ]
         },
         {
-          "h": "8 mundos en el cielo, 160 niveles",
+          "h": "24 mundos en el cielo, 480 niveles",
           "items": [
-            "Isla Pradera, Bahía Coral, Pico Helado, Cañón Ascua, Cabo Estelar, Templo Antiguo, Gruta de Cristal y Puerto Celeste.",
+            "De Isla Pradera a Ciudadela Celeste: Bahía Coral, Templo Antiguo, Gruta de Cristal, Isla Lavanda, Jardín Lunar, Astillero Nube, Templo del Sol y muchos más.",
             "Cristal, botes de pintura, barriles de TNT, hielo resbaladizo, acero irrompible, mármol que se agrieta y cristales que estallan en cadena.",
             "Cajas colgadas de grúas, mesas giratorias, viento, islas que se balancean, escudos y torres gemelas."
           ]
         }
       ],
       "features": [
-        "160 niveles en 8 mundos en el cielo",
+        "480 niveles en 24 mundos en el cielo",
         "Toca, apunta y suelta: mira la trayectoria del disparo",
         "Bloques de madera, piedra, cristal, acero, mármol y cristal brillante",
         "Bala pesada, bomba y disparo triple",
@@ -1856,7 +1856,7 @@
         },
         {
           "q": "¿Cuántos niveles hay?",
-          "a": "Hay 160 niveles en 8 mundos en el cielo, de Isla Pradera a Puerto Celeste."
+          "a": "Hay 480 niveles en 24 mundos en el cielo, de Isla Pradera a Ciudadela Celeste."
         },
         {
           "q": "¿Cómo consigo 3 estrellas?",
