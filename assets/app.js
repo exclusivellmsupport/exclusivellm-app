@@ -69,6 +69,17 @@
     if (stage && phone) stage.addEventListener("pointerleave", () => { phone.style.transform = ""; });
   }
 
+  /* ---------- game filters (home) ---------- */
+  const filters = $(".filters");
+  if (filters) {
+    filters.hidden = false;
+    filters.addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      $$("button", filters).forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      $$(".apps .app").forEach((c) => { c.hidden = b.dataset.f !== "all" && c.dataset.cat !== b.dataset.f; });
+    });
+  }
+
   /* ---------- reveal on scroll + counters + meter ---------- */
   const io = new IntersectionObserver((entries) => {
     entries.forEach((en) => {
@@ -1146,13 +1157,13 @@
   /* ===== scene rotation ===== */
   const META = {
     gem: ["BlockFour", "blockfour", ["Blok bulmaca", "Block puzzle", "Puzle de bloques"], 1],
-    neon: ["Neon Eco-Grid", "neonecogrid", ["Birleştir ve boşta", "Merge & idle", "Fusión e idle"], 0],
+    neon: ["Neon Eco-Grid", "neonecogrid", ["Birleştir ve boşta", "Merge & idle", "Fusión e idle"], 1],
     bn: ["BlockNest", "blocknest", ["Ahşap blok bulmaca", "Wood block puzzle", "Puzle de bloques de madera"], 1],
-    quiz: ["Exclusive Quiz", "quiz", ["Bilgi yarışması", "Trivia", "Trivia"], 0],
+    quiz: ["Exclusive Quiz", "quiz", ["Bilgi yarışması", "Trivia", "Trivia"], 1],
     merge: ["BlockFour", "blockfour", ["Sayı birleştirme", "Number merge", "Fusión de números"], 1],
-    army: ["Legion Charge", "legioncharge", ["Ordu koşusu", "Army run", "Carrera de ejército"], 0],
+    army: ["Legion Charge", "legioncharge", ["Ordu koşusu", "Army run", "Carrera de ejército"], 1],
     wd: ["Woodora Classic", "woodoraclassic", ["Klasik ahşap bulmaca", "Classic wood puzzle", "Puzle clásico de madera"], 1],
-    studio: ["ExStudio", "exstudio", ["Video, ses ve fotoğraf", "Video, audio & photo", "Vídeo, audio y foto"], 0],
+    studio: ["ExStudio", "exstudio", ["Video, ses ve fotoğraf", "Video, audio & photo", "Vídeo, audio y foto"], 1],
   };
   const MAKE = {
     gem: (el) => blockGame(el, GEM, 8), neon: neonGame, bn: (el) => blockGame(el, BN_WOOD, 8), quiz: quizGame,

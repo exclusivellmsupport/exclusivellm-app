@@ -5,6 +5,13 @@ Exclusive LLM website - exclusivellm.app
 Sayfalar elle düzenlenmez. Kaynak: `_src/index.html` (iki dilli şablon) ve `_src/apps.json` (üretimdeki oyunların sayfaları).
 Değişiklikten sonra `python _src/build.py` çalıştır; `index.html`, `en/`, oyun klasörleri, `sitemap.xml` ve `robots.txt` yeniden üretilir.
 
+## Ana sayfa düzeni (29.12.2026)
+- Sıra: açılış, Oyunlarımız, Yolda, Yenilikler (son 3), Felsefemiz, Fark, sayaçlar, İletişim. Oyunlar bilerek üstte: sosyal medyadan gelen ziyaretçi oyunu hemen bulsun.
+- Oyun kartı `<article class="app rv" data-cat="puzzle|quiz|fun|tool">`; süzme düğmeleri `.filters` (`assets/app.js`). Yeni kart eklerken `data-cat` yaz, yoksa süzünce görünmez.
+- "Yenilikler" bölümünü build `data-latest` yerine `updates.json`'dan koyar (uygulama başına en yeni girdi).
+- `/indir/` sırası `build.py` `INDIR_FIRST`: sosyal medyada o dönem en çok tanıtılan oyunlar önce.
+- Telefonda (≤680 px) üst menüde yalnızca Oyunlar + Yenilikler görünür; sosyal simgeler İletişim ve altbilgidedir. CSS/JS değişince şablondaki `?v=` numarasını artır.
+
 ## Diller ve içerik
 - Diller: TR (`/`), EN (`/en/`), ES (`/es/`). Şablon TR/EN yazılır; ES metinleri `_src/i18n_es.json` (şablondaki her `.en` öğesinin İspanyolcası), oyun ve sayfa metinleri `apps.json` / `pages.json` içindeki `"es"` blokları. Şablona yeni `.en` metni eklersen `i18n_es.json`'a da ekle (yoksa üretim uyarı verir).
 - `_src/pages.json`: kategori sayfası (`/block-puzzle-games/`), basın kiti (`/press/`) ve oyun rehberleri (`/<slug>/guide/`).

@@ -1111,17 +1111,17 @@ def build_updates_page(entries: list[dict], lang: str, apps: list[dict], out_dir
 # Üstte Exclusive Quiz (en çok tanıtılan), sonra diğer üretimdeki uygulamalar; altta ana sayfanın "Yakında" bölümü
 # (kapalı testteki uygulamalara Play linki verilmez).
 INDIR_PATH = "indir/"
-INDIR_FIRST = ["exclusive-quiz"]
+INDIR_FIRST = ["quizmora", "wordsky", "sudora", "topple-isles", "cooktour", "legion-charge", "woodora-classic", "exclusive-quiz"]  # sosyal medyada en çok tanıtılanlar önce
 INDIR_UI = {
-    "tr": {"title": "İndir: Exclusive LLM oyunları Google Play'de", "crumb": "İndir", "eyebrow": "Ücretsiz indir",
-           "h1": "Oyunlarımızı indir", "lead": "Videoda gördüğün oyun bu sayfada. Düğmeye dokun, oyun Google Play'de açılsın.",
-           "description": "Exclusive Quiz, BlockFour, BlockNest, Woodora Classic ve ExStudio: Exclusive LLM'in Google Play'deki ücretsiz oyun ve uygulamaları tek sayfada."},
-    "en": {"title": "Download: Exclusive LLM games on Google Play", "crumb": "Download", "eyebrow": "Free download",
-           "h1": "Download our games", "lead": "The game from the video is right here. Tap the button to open it on Google Play.",
-           "description": "Exclusive Quiz, BlockFour, BlockNest, Woodora Classic and ExStudio: Exclusive LLM's free games and apps on Google Play, on one page."},
-    "es": {"title": "Descargar: juegos de Exclusive LLM en Google Play", "crumb": "Descargar", "eyebrow": "Descarga gratis",
-           "h1": "Descarga nuestros juegos", "lead": "El juego del video está aquí. Toca el botón para abrirlo en Google Play.",
-           "description": "Exclusive Quiz, BlockFour, BlockNest, Woodora Classic y ExStudio: los juegos y apps gratis de Exclusive LLM en Google Play."},
+    "tr": {"title": "İndir: Exclusive LLM oyunları Google Play ve App Store'da", "crumb": "İndir", "eyebrow": "Ücretsiz indir",
+           "h1": "Oyunlarımızı indir", "lead": "Videoda gördüğün oyun bu sayfada. Telefonuna uygun mağazaya dokun, hemen oyna.",
+           "description": "Quizmora, Wordsky, Sudora, Topple Isles, CookTour ve diğerleri: Exclusive LLM'in Google Play ve App Store'daki ücretsiz oyunları tek sayfada."},
+    "en": {"title": "Download: Exclusive LLM games on Google Play & the App Store", "crumb": "Download", "eyebrow": "Free download",
+           "h1": "Download our games", "lead": "The game from the video is right here. Tap your phone's store and start playing.",
+           "description": "Quizmora, Wordsky, Sudora, Topple Isles, CookTour and more: Exclusive LLM's free games on Google Play and the App Store, on one page."},
+    "es": {"title": "Descargar: juegos de Exclusive LLM en Google Play y App Store", "crumb": "Descargar", "eyebrow": "Descarga gratis",
+           "h1": "Descarga nuestros juegos", "lead": "El juego del video está aquí. Toca la tienda de tu teléfono y empieza a jugar.",
+           "description": "Quizmora, Wordsky, Sudora, Topple Isles, CookTour y más: los juegos gratis de Exclusive LLM en Google Play y App Store."},
 }
 
 
@@ -1385,6 +1385,13 @@ def build() -> list[str]:
         # ana sayfa
         soup = page_soup(lang)
         set_lang_switch(soup, lang, "")
+        slot = soup.select_one("[data-latest]")  # son yenilikler (29.12.2026): her uygulamadan en fazla bir girdi
+        newest = list({e["app"]: e for e in reversed(updates)}.values())
+        newest = sorted(newest, key=lambda e: e["date"], reverse=True)[:int(slot["data-latest"])]
+        slot.replace_with(BeautifulSoup(
+            update_cards(newest, lang, apps, None)
+            + f'<p class="upd-more"><a class="more" href="{BASE[lang]}{UPDATES_PATH}">{esc(UPD_UI[lang]["all"])} <span aria-hidden="true">→</span></a></p>',
+            "html.parser"))
         set_head(soup, lang, "", HOME[lang]["title"], HOME[lang]["description"], "og-exclusivellm.jpg",
                  [org_ld(), website_ld(lang), games_ld(apps, lang)])
         tag_play_links(soup, "home", lang)
