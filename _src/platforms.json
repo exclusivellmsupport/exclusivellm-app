@@ -89,6 +89,12 @@
    "android": "test",
    "ios": "yok",
    "appstore_id": "6851195325"
+  },
+  "hootora": {
+   "package": "com.exclusivellm.hootora",
+   "android": "test",
+   "ios": "yok",
+   "appstore_id": "6853657776"
   }
  }
 }
