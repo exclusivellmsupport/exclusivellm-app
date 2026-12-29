@@ -759,6 +759,6 @@ a.pchip.on:hover { background: rgba(52,209,122,.2); }
   .game-cards .play b { font-size: 15px; }
 }
 @media (max-width: 420px) { .links { gap: 11px; } .links a.nav-m { font-size: 13px; } }
-@media (max-width: 380px) { .brand { font-size: 0; gap: 0; } }
+@media (max-width: 520px) { .brand { font-size: 0; gap: 0; } }
 @media (max-width: 680px) { .hero .rotator { font-size: clamp(22px, 7.3vw, 34px); line-height: 1.2; justify-items: center; max-width: 100%; } }
 @media (max-width: 680px) { .apps { gap: 18px; } .apps .info { padding: 16px; gap: 12px; } .apps .info p { font-size: 15px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; } .apps .play { padding: 8px 12px 8px 10px; } .trust { margin-top: 26px; } }
