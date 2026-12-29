@@ -95,6 +95,11 @@
    "android": "test",
    "ios": "yok",
    "appstore_id": "6853657776"
+  },
+  "slicora": {
+   "package": "com.exclusivellm.slicora",
+   "android": "test",
+   "ios": "yok"
   }
  }
 }
