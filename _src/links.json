@@ -1288,6 +1288,34 @@
   "dil": "tr",
   "not": "ExStudio \"Bad Times\" vokal kapatma kısası (Google Play), 1.12.2026"
  },
+ "yt-exstudio-1230": {
+  "package": "com.exclusivellm.mediastudio",
+  "platform": "youtube",
+  "hedef": "play",
+  "dil": "tr",
+  "not": "ExStudio \"Bad Times\" uzun sürüm (vokal kapatma + remiks), 30.12.2026"
+ },
+ "yt-exstudio-1230-en": {
+  "package": "com.exclusivellm.mediastudio",
+  "platform": "youtube",
+  "hedef": "play",
+  "dil": "en",
+  "not": "ExStudio \"Bad Times\" uzun sürüm (vokal kapatma + remiks), 30.12.2026"
+ },
+ "ig-exstudio-1230": {
+  "package": "com.exclusivellm.mediastudio",
+  "platform": "instagram",
+  "hedef": "play",
+  "dil": "tr",
+  "not": "ExStudio \"Bad Times\" uzun sürüm (vokal kapatma + remiks), 30.12.2026"
+ },
+ "fb-exstudio-1230": {
+  "package": "com.exclusivellm.mediastudio",
+  "platform": "facebook",
+  "hedef": "play",
+  "dil": "tr",
+  "not": "ExStudio \"Bad Times\" uzun sürüm (vokal kapatma + remiks), 30.12.2026"
+ },
  "ig-neonecogrid-1202": {
   "package": "com.exclusivellm.neonecogrid",
   "platform": "instagram",
