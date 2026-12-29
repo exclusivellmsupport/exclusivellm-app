@@ -8,6 +8,9 @@ Değişiklikten sonra `python _src/build.py` çalıştır; `index.html`, `en/`, 
 ## Ana sayfa düzeni (29.12.2026)
 - Sıra: açılış, Oyunlarımız, Yolda, Yenilikler (son 3), Felsefemiz, Fark, sayaçlar, İletişim. Oyunlar bilerek üstte: sosyal medyadan gelen ziyaretçi oyunu hemen bulsun.
 - Oyun kartı `<article class="app rv" data-cat="puzzle|quiz|fun|tool">`; süzme düğmeleri `.filters` (`assets/app.js`). Yeni kart eklerken `data-cat` yaz, yoksa süzünce görünmez.
+- Oyun kartlarının sırası önemlidir: telefonda ilk üç kart büyük görselle, sonrakiler görselsiz kısa kart olarak çıkar (sayfa kısalsın diye). En çok tanıtılan oyunlar ilk üçte dursun. Son satırda tek kalan kart kendiliğinden yatay ve tam genişlik olur.
+- Altbilgi sütunludur: marka + sosyal hesaplar, Oyunlar (en çok tanıtılan beş oyun; şablonda elle), Keşfet, Hakkımızda. Sayaçlardaki "App Store'da yayında" sayısı `platforms.json`'dan gelir.
+- Uygulama adı küçük üst başlıkta (`.eyebrow`) yazılıyorsa `lang="en"` verilir (`build.py` `LATIN_NAMES`); yoksa Türkçe sayfada "QUİZMORA" olur.
 - "Yenilikler" bölümünü build `data-latest` yerine `updates.json`'dan koyar (uygulama başına en yeni girdi).
 - `/indir/` sırası `build.py` `INDIR_FIRST`: sosyal medyada o dönem en çok tanıtılan oyunlar önce.
 - Telefonda (≤680 px) üst menüde yalnızca Oyunlar + Yenilikler görünür; sosyal simgeler İletişim ve altbilgidedir. CSS/JS değişince şablondaki `?v=` numarasını artır.

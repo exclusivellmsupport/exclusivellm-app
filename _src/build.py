@@ -401,7 +401,8 @@ def live_counts() -> dict:
     apps.json kategorisi + platforms.json android=play; yeni bir uygulama yayına girince kendiliğinden artar."""
     apps = json.loads((SRC / "apps.json").read_text(encoding="utf-8"))
     live = [a for a in apps if PLATFORMS.get(a["slug"], {}).get("android") == "play"]
-    return {"games": sum(is_game(a) for a in live), "apps": sum(not is_game(a) for a in live)}
+    return {"games": sum(is_game(a) for a in live), "apps": sum(not is_game(a) for a in live),
+            "appstore": sum(p.get("ios") == "appstore" for p in PLATFORMS.values())}
 
 
 # App Store düğmesi (19.12.2026, kullanıcı isteği: "Google Play indirme linkinin yanına iOS'taki uygulamalar için
@@ -653,7 +654,7 @@ def game_main(app: dict, lang: str, apps: list[dict], has_guide: bool = False, u
     </section>{video}
     <section class="gp-sec">
       <div class="wrap">
-        <div class="head"><span class="eyebrow">{name}</span><h2 class="title">{esc(ui["features"])}</h2></div>
+        <div class="head"><span class="eyebrow" lang="en">{name}</span><h2 class="title">{esc(ui["features"])}</h2></div>
         <div class="feats">{cols}</div>
       </div>
     </section>{updates_html}{related_html}
@@ -666,7 +667,7 @@ def game_main(app: dict, lang: str, apps: list[dict], has_guide: bool = False, u
     </section>
     <section class="gp-sec">
       <div class="wrap">
-        <div class="head"><span class="eyebrow">{esc(ui["eyebrow_more"])}</span><h2 class="title">{esc(ui["others"])}</h2></div>
+        <div class="head"><span class="eyebrow" lang="en">{esc(ui["eyebrow_more"])}</span><h2 class="title">{esc(ui["others"])}</h2></div>
         <div class="others">{others}</div>
       </div>
     </section>
@@ -718,9 +719,13 @@ def section_cols(sections: list[dict]) -> str:
     return "".join(out)
 
 
+# Marka ve uygulama adları: Türkçe sayfada büyük harfe çevrilirken "QUİZMORA" olmasın diye lang="en" verilir.
+LATIN_NAMES = {"Exclusive LLM"} | {a["name"] for a in json.loads((SRC / "apps.json").read_text(encoding="utf-8"))}
+
+
 def sec(eyebrow: str, title: str, inner: str, center: bool = False) -> str:
     c = " center" if center else ""
-    return (f'\n    <section class="gp-sec">\n      <div class="wrap">\n        <div class="head{c}"><span class="eyebrow">{esc(eyebrow)}</span>'
+    return (f'\n    <section class="gp-sec">\n      <div class="wrap">\n        <div class="head{c}"><span class="eyebrow"{" lang=" + chr(34) + "en" + chr(34) if eyebrow in LATIN_NAMES else ""}>{esc(eyebrow)}</span>'
             f'<h2 class="title">{esc(title)}</h2></div>\n        {inner}\n      </div>\n    </section>')
 
 
