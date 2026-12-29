@@ -12,6 +12,12 @@ Değişiklikten sonra `python _src/build.py` çalıştır; `index.html`, `en/`, 
 - `/indir/` sırası `build.py` `INDIR_FIRST`: sosyal medyada o dönem en çok tanıtılan oyunlar önce.
 - Telefonda (≤680 px) üst menüde yalnızca Oyunlar + Yenilikler görünür; sosyal simgeler İletişim ve altbilgidedir. CSS/JS değişince şablondaki `?v=` numarasını artır.
 
+## Üst bölümdeki telefon (29.12.2026)
+- Telefonda çizim değil **gerçek oynanış** döner: Topple Isles, Quizmora, CookTour, Wordsky, Sudora. Kullanıcı kararı: BlockNest ve BlockFour gibi oyunlar burada gösterilmez; yalnızca görüntüsü en güçlü oyunlar girer.
+- Şablonda her oyun bir `.scene` satırıdır (`data-k`, `data-name`, `data-icon`, `data-href`, `data-genre="TR|EN|ES"`; dili eksik oyunda `data-langs="tr en"`, yatay oyunda `data-land` → telefon yan döner). Klip `img/hero/<data-k>-<dil>.mp4`, kapak `.webp`.
+- Yenileme: `_src/hero/hero_capture.ps1 -Game topple -Langs tr,en,es` (oyunu geçici kopyada kaydeder), sonra `python _src/hero/hero_clips.py <ham klasör> img/hero topple`. Klip başına hedef ≤1,3 MB, 7–10 sn, sessiz.
+- Sayfa yalnızca ekrandaki klibi ve sıradakini indirir; veri tasarrufu ya da azaltılmış hareket açıksa yalnızca kapak resmi görünür.
+
 ## Diller ve içerik
 - Diller: TR (`/`), EN (`/en/`), ES (`/es/`). Şablon TR/EN yazılır; ES metinleri `_src/i18n_es.json` (şablondaki her `.en` öğesinin İspanyolcası), oyun ve sayfa metinleri `apps.json` / `pages.json` içindeki `"es"` blokları. Şablona yeni `.en` metni eklersen `i18n_es.json`'a da ekle (yoksa üretim uyarı verir).
 - `_src/pages.json`: kategori sayfası (`/block-puzzle-games/`), basın kiti (`/press/`) ve oyun rehberleri (`/<slug>/guide/`).

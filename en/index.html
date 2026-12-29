@@ -24,7 +24,7 @@
   <meta content="strict-origin-when-cross-origin" name="referrer"/>
   <link as="font" crossorigin="" href="/assets/fonts/inter-latin.woff2" rel="preload" type="font/woff2"/>
   <link href="/assets/fonts.css?v=1" rel="stylesheet"/>
-  <link href="/assets/style.css?v=25" rel="stylesheet"/>
+  <link href="/assets/style.css?v=26" rel="stylesheet"/>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://exclusivellm.app/#org", "name": "Exclusive LLM", "url": "https://exclusivellm.app/", "logo": "https://exclusivellm.app/img/logo.png", "email": "support@exclusivellm.app", "sameAs": ["https://www.instagram.com/exclusive.llm/", "https://www.tiktok.com/@exclusivellm", "https://www.youtube.com/@Exclusivellm", "https://x.com/exclusivellm", "https://www.facebook.com/profile.php?id=61597099824655"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Exclusive LLM", "alternateName": ["Exclusive LLM Games", "exclusivellm.app"], "url": "https://exclusivellm.app/", "inLanguage": "en"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Games", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BlockFour", "url": "https://exclusivellm.app/en/block-four/"}, {"@type": "ListItem", "position": 2, "name": "BlockNest", "url": "https://exclusivellm.app/en/blocknest/"}, {"@type": "ListItem", "position": 3, "name": "Woodora Classic", "url": "https://exclusivellm.app/en/woodora-classic/"}, {"@type": "ListItem", "position": 4, "name": "Exclusive Quiz", "url": "https://exclusivellm.app/en/exclusive-quiz/"}, {"@type": "ListItem", "position": 5, "name": "ExStudio", "url": "https://exclusivellm.app/en/exstudio/"}, {"@type": "ListItem", "position": 6, "name": "Neon Eco-Grid", "url": "https://exclusivellm.app/en/neon-eco-grid/"}, {"@type": "ListItem", "position": 7, "name": "Legion Charge", "url": "https://exclusivellm.app/en/legion-charge/"}, {"@type": "ListItem", "position": 8, "name": "Topple Isles", "url": "https://exclusivellm.app/en/topple-isles/"}, {"@type": "ListItem", "position": 9, "name": "Wordsky", "url": "https://exclusivellm.app/en/wordsky/"}, {"@type": "ListItem", "position": 10, "name": "Sudora", "url": "https://exclusivellm.app/en/sudora/"}, {"@type": "ListItem", "position": 11, "name": "CookTour", "url": "https://exclusivellm.app/en/cooktour/"}, {"@type": "ListItem", "position": 12, "name": "Quizmora", "url": "https://exclusivellm.app/en/quizmora/"}]}</script>
@@ -82,109 +82,34 @@
 <span><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span class="en">Free to play</span></span>
 </div>
 </div>
-<div aria-hidden="true" class="stage rv" style="--d:.2s">
-<div class="ring r2"></div><div class="ring r1"></div>
-<div class="cube c1"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<div class="cube c2"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<div class="cube c3"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<div class="cube c4"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<div class="phone">
+<div class="stage rv" style="--d:.2s">
+<div aria-hidden="true" class="ring r2"></div><div aria-hidden="true" class="ring r1"></div>
+<div aria-hidden="true" class="cube c1"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div aria-hidden="true" class="cube c2"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div aria-hidden="true" class="cube c3"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div aria-hidden="true" class="cube c4"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<!-- Telefonda gerçek oynanış döner (29.12.2026): img/hero/<data-k>-<dil>.mp4 + .webp; ayrıntı README "Üst bölümdeki telefon" -->
+<div aria-hidden="true" class="phone">
 <div class="screen">
 <div class="notch"></div>
-<!-- 1 · BlockFour: blok bulmaca (mücevher) -->
-<div class="scene sc-gem on" data-k="gem">
-<div class="hud">
-<div class="pill"><span class="en">SCORE</span><b class="sc">0</b></div>
-<div class="pill"><span class="en">BEST</span><b class="bs">0</b></div>
-</div>
-<canvas class="board"></canvas>
-<div class="tray"><canvas></canvas><canvas></canvas><canvas></canvas></div>
-<div class="combo"></div>
-</div>
-<!-- 2 · Neon Eco-Grid: birleştir + boşta -->
-<div class="scene sc-neon" data-k="neon">
-<div class="hud">
-<div class="pill"><span class="en">ENERGY</span><b class="nv-e">0</b></div>
-<div class="pill"><span class="en">PER SEC</span><b class="nv-r">0</b></div>
-</div>
-<canvas class="full"></canvas>
-</div>
-<!-- 3 · BlockNest: ahşap blok -->
-<div class="scene sc-wood sc-bn" data-k="bn">
-<div class="hud">
-<div class="pill"><span class="en">SCORE</span><b class="sc">0</b></div>
-<div class="pill"><span class="en">BEST</span><b class="bs">0</b></div>
-</div>
-<div class="wframe"><canvas class="board"></canvas></div>
-<div class="tray"><canvas></canvas><canvas></canvas><canvas></canvas></div>
-<div class="combo"></div>
-</div>
-<!-- 4 · Exclusive Quiz -->
-<div class="scene sc-quiz" data-k="quiz">
-<div class="hud">
-<div class="pill"><span class="en">SCORE</span><b class="sc">0</b></div>
-<div class="pill"><span class="en">STREAK</span><b class="st">0</b></div>
-</div>
-<div class="q-mark">?</div>
-<div class="q-card">
-<span class="q-cat"></span>
-<div class="q-bar"><i></i></div>
-<p class="q-text"></p>
-</div>
-<div class="q-opts"><span class="q-opt"></span><span class="q-opt"></span><span class="q-opt"></span><span class="q-opt"></span></div>
-</div>
-<!-- 5 · BlockFour: sayı birleştirme -->
-<div class="scene sc-merge" data-k="merge">
-<div class="hud">
-<div class="pill"><span class="en">SCORE</span><b class="sc">0</b></div>
-<div class="pill"><span class="en">BEST</span><b class="bs">0</b></div>
-</div>
-<div class="mgrid"></div>
-<div class="mhint"><span class="en">Swipe and matching numbers merge</span></div>
-</div>
-<!-- 6 · Legion Charge: ordu koşusu -->
-<div class="scene sc-army" data-k="army">
-<canvas class="full"></canvas>
-<div class="hud">
-<div class="pill"><span class="en">LEVEL</span><b class="lv">1</b></div>
-<div class="pill"><span class="en">ARMY</span><b class="ar">0</b></div>
-</div>
-</div>
-<!-- 7 · Woodora Classic: klasik ahşap -->
-<div class="scene sc-wood sc-wd" data-k="wd">
-<div class="hud">
-<div class="pill"><span class="en">SCORE</span><b class="sc">0</b></div>
-<div class="pill"><span class="en">BEST</span><b class="bs">0</b></div>
-</div>
-<div class="wframe"><canvas class="board"></canvas></div>
-<div class="tray"><canvas></canvas><canvas></canvas><canvas></canvas></div>
-<div class="combo"></div>
-</div>
-<!-- 8 · ExStudio: video, ses, fotoğraf -->
-<div class="scene sc-studio" data-k="studio">
-<div class="st-top"><span class="st-proj"><span class="en">Project 07</span></span><span class="st-exp"><span class="en">Export</span></span></div>
-<div class="st-prev"><canvas></canvas><span class="st-fx"></span><span class="st-time">00:00</span></div>
-<div class="st-tools">
-<span class="st-tool"><svg viewbox="0 0 24 24"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"></path></svg><em><span class="en">Trim</span></em></span>
-<span class="st-tool"><svg viewbox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10M21 12h0"></path></svg><em><span class="en">Voice</span></em></span>
-<span class="st-tool"><svg viewbox="0 0 24 24"><rect height="11" rx="3" width="6" x="9" y="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg><em>Karaoke</em></span>
-<span class="st-tool"><svg viewbox="0 0 24 24"><rect height="16" rx="3" width="18" x="3" y="4"></rect><circle cx="12" cy="10" r="3"></circle><path d="M6.5 20a5.5 5.5 0 0 1 11 0"></path></svg><em><span class="en">Backdrop</span></em></span>
-</div>
-<canvas class="st-tl"></canvas>
-</div>
+<div class="scene on" data-genre="Kule yıkma|Tower toppling|Derriba torres" data-href="/en/topple-isles/" data-icon="toppleisles" data-k="topple" data-name="Topple Isles"><video disablepictureinpicture="" muted="" playsinline="" preload="none"></video></div>
+<div class="scene" data-genre="Resimli bilgi yarışması|Picture trivia|Trivia con imágenes" data-href="/en/quizmora/" data-icon="quizmora" data-k="quizmora" data-langs="tr en" data-name="Quizmora"><video disablepictureinpicture="" muted="" playsinline="" preload="none"></video></div>
+<div class="scene" data-genre="Yemek pişirme|Cooking|Cocina" data-href="/en/cooktour/" data-icon="cooktour" data-k="cooktour" data-land="" data-name="CookTour"><video disablepictureinpicture="" muted="" playsinline="" preload="none"></video></div>
+<div class="scene" data-genre="Kelime avı|Word search|Sopa de letras" data-href="/en/wordsky/" data-icon="wordsky" data-k="wordsky" data-langs="tr en" data-name="Wordsky"><video disablepictureinpicture="" muted="" playsinline="" preload="none"></video></div>
+<div class="scene" data-genre="3B sudoku|3D sudoku|Sudoku en 3D" data-href="/en/sudora/" data-icon="sudora" data-k="sudora" data-name="Sudora"><video disablepictureinpicture="" muted="" playsinline="" preload="none"></video></div>
 <div class="slit"></div>
 </div>
 </div>
-<div class="now">
-<img alt="" class="now-ic" height="40" src="/img/blockfour.png" width="40"/>
-<div class="now-tx">
+<a class="now" href="/en/topple-isles/">
+<img alt="" class="now-ic" height="40" src="/img/toppleisles.png" width="40"/>
+<span class="now-tx">
 <small><span class="en">Now on screen</span></small>
-<b class="now-name">BlockFour</b>
+<b class="now-name">Topple Isles</b>
 <span class="now-genre"></span>
-</div>
-<span class="now-badge"></span>
-<div class="now-seg"></div>
-</div>
+</span>
+<span class="now-badge b-live"><span class="en">View</span></span>
+<span class="now-seg"></span>
+</a>
 </div>
 </div>
 <a aria-label="Scroll" class="scroll-cue" href="#apps"></a>
@@ -667,7 +592,7 @@
 <span>© <span id="yr">2026</span> Exclusive LLM</span>
 </div>
 </footer>
-<script defer="" src="/assets/app.js?v=11"></script>
+<script defer="" src="/assets/app.js?v=12"></script>
 <script data-cf-beacon='{"token": "077ef39b685d4709a8f59845f57dfc06"}' defer src="https://static.cloudflareinsights.com/beacon.min.js"></script>
 </body>
 </html>
