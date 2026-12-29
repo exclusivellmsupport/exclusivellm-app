@@ -99,7 +99,8 @@
   "slicora": {
    "package": "com.exclusivellm.slicora",
    "android": "test",
-   "ios": "yok"
+   "ios": "yok",
+   "appstore_id": "6853722442"
   }
  }
 }
