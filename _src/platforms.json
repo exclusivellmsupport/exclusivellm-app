@@ -68,8 +68,9 @@
   "quizmora": {
    "package": "com.exclusivellm.quizmora",
    "android": "play",
-   "ios": "yakinda",
-   "appstore_id": "6840744032"
+   "ios": "yok",
+   "appstore_id": "6840744032",
+   "ios_birakildi": "2026-12-28 ikinci App Store 4.3(a) reddi; kullanıcı kararı: iOS'ta yeniden gönderilmez, resimli bilgi Exclusive Quiz içinde mod olur"
   },
   "shorebite": {
    "package": "com.exclusivellm.shorebite",
