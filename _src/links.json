@@ -4801,5 +4801,33 @@
   "hedef": "indir",
   "dil": "en",
   "not": "YouTube site tanıtım videosu, EN, 14.01.2027"
+ },
+ "app-zembora": {
+  "package": "com.exclusivellm.zembora",
+  "platform": "app",
+  "hedef": "otomatik",
+  "dil": "tr",
+  "not": "uygulama içi Arkadaşına gönder (ayarlar), 30.12.2026"
+ },
+ "app-zembora-en": {
+  "package": "com.exclusivellm.zembora",
+  "platform": "app",
+  "hedef": "otomatik",
+  "dil": "en",
+  "not": "uygulama içi Arkadaşına gönder (ayarlar), 30.12.2026"
+ },
+ "app-zembora-ios": {
+  "package": "com.exclusivellm.zembora",
+  "platform": "app",
+  "hedef": "otomatik",
+  "dil": "tr",
+  "not": "iOS sürümünde Arkadaşına gönder (ayarlar); App Store'a çıkınca hedef App Store olacak, 30.12.2026"
+ },
+ "app-zembora-ios-en": {
+  "package": "com.exclusivellm.zembora",
+  "platform": "app",
+  "hedef": "otomatik",
+  "dil": "en",
+  "not": "iOS sürümünde Arkadaşına gönder (ayarlar); App Store'a çıkınca hedef App Store olacak, 30.12.2026"
  }
 }
