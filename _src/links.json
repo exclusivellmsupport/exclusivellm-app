@@ -2863,6 +2863,34 @@
   "dil": "en",
   "not": "iOS sürümünde Arkadaşına gönder (ayarlar); App Store'a çıkınca hedef App Store olacak, 29.12.2026"
  },
+ "app-glossora": {
+  "package": "com.exclusivellm.glossora",
+  "platform": "app",
+  "hedef": "otomatik",
+  "dil": "tr",
+  "not": "uygulama içi Arkadaşına gönder (ayarlar), 30.12.2026"
+ },
+ "app-glossora-en": {
+  "package": "com.exclusivellm.glossora",
+  "platform": "app",
+  "hedef": "otomatik",
+  "dil": "en",
+  "not": "uygulama içi Arkadaşına gönder (ayarlar), 30.12.2026"
+ },
+ "app-glossora-ios": {
+  "package": "com.exclusivellm.glossora",
+  "platform": "app",
+  "hedef": "otomatik",
+  "dil": "tr",
+  "not": "iOS sürümünde Arkadaşına gönder (ayarlar); App Store'a çıkınca hedef App Store olacak, 30.12.2026"
+ },
+ "app-glossora-ios-en": {
+  "package": "com.exclusivellm.glossora",
+  "platform": "app",
+  "hedef": "otomatik",
+  "dil": "en",
+  "not": "iOS sürümünde Arkadaşına gönder (ayarlar); App Store'a çıkınca hedef App Store olacak, 30.12.2026"
+ },
  "app-slicora": {
   "package": "com.exclusivellm.slicora",
   "platform": "app",
