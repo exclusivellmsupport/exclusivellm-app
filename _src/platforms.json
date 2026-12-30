@@ -101,6 +101,12 @@
    "android": "test",
    "ios": "yok",
    "appstore_id": "6853722442"
+  },
+  "zembora": {
+   "package": "com.exclusivellm.zembora",
+   "android": "test",
+   "ios": "yok",
+   "appstore_id": "6854130328"
   }
  }
 }
