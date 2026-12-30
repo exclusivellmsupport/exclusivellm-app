@@ -5,8 +5,16 @@
   <link href="https://exclusivellm.app/en/updates/"/>
   <link rel="self" href="https://exclusivellm.app/en/updates/feed.xml"/>
   <id>https://exclusivellm.app/en/updates/</id>
-  <updated>2026-12-27T12:00:00Z</updated>
+  <updated>2026-12-30T12:00:00Z</updated>
   <author><name>Exclusive LLM</name><email>support@exclusivellm.app</email></author>
+  <entry>
+    <title>Quizmora 1.0.10: Daily streak</title>
+    <link href="https://exclusivellm.app/en/updates/#quizmora-1-0-10"/>
+    <id>https://exclusivellm.app/en/updates/#quizmora-1-0-10</id>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <category term="Quizmora"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Finish a level each day and grow your streak; the flame on the home screen shows your days in a row&lt;/li&gt;&lt;li&gt;The result screen tells you how many levels are left to the next tier&lt;/li&gt;&lt;li&gt;New celebration effects&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Topple Isles 1.1.0: 320 new levels, 16 new worlds</title>
     <link href="https://exclusivellm.app/en/updates/#topple-isles-1-1-0"/>

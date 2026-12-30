@@ -613,6 +613,36 @@
      "Inglés, turco, español y árabe"
     ]
    }
+  },
+  {
+   "app": "quizmora",
+   "version": "1.0.10",
+   "date": "2026-12-30",
+   "type": "feature",
+   "tr": {
+    "title": "Günlük seri",
+    "items": [
+     "Her gün bir seviye bitir, serini büyüt; ana ekrandaki alev kaç gündür oynadığını gösterir",
+     "Sonuç ekranı sıradaki kademeye kaç seviye kaldığını söyler",
+     "Yeni kutlama efektleri"
+    ]
+   },
+   "en": {
+    "title": "Daily streak",
+    "items": [
+     "Finish a level each day and grow your streak; the flame on the home screen shows your days in a row",
+     "The result screen tells you how many levels are left to the next tier",
+     "New celebration effects"
+    ]
+   },
+   "es": {
+    "title": "Racha diaria",
+    "items": [
+     "Termina un nivel cada día y haz crecer tu racha; la llama de la pantalla de inicio muestra tus días seguidos",
+     "La pantalla de resultados indica cuántos niveles faltan para el siguiente rango",
+     "Nuevos efectos de celebración"
+    ]
+   }
   }
  ]
 }
