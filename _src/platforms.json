@@ -107,6 +107,12 @@
    "android": "test",
    "ios": "yok",
    "appstore_id": "6854130328"
+  },
+  "glossora": {
+   "package": "com.exclusivellm.glossora",
+   "android": "test",
+   "ios": "yok",
+   "appstore_id": "6854161734"
   }
  }
 }
