@@ -4857,5 +4857,33 @@
   "hedef": "otomatik",
   "dil": "en",
   "not": "iOS sürümünde Arkadaşına gönder (ayarlar); App Store'a çıkınca hedef App Store olacak, 30.12.2026"
+ },
+ "app-frogmosaic": {
+  "package": "com.exclusivellm.frogmosaic",
+  "platform": "app",
+  "hedef": "otomatik",
+  "dil": "tr",
+  "not": "uygulama içi Arkadaşına gönder (ayarlar), 01.01.2027"
+ },
+ "app-frogmosaic-en": {
+  "package": "com.exclusivellm.frogmosaic",
+  "platform": "app",
+  "hedef": "otomatik",
+  "dil": "en",
+  "not": "uygulama içi Arkadaşına gönder (ayarlar), 01.01.2027"
+ },
+ "app-frogmosaic-ios": {
+  "package": "com.exclusivellm.frogmosaic",
+  "platform": "app",
+  "hedef": "otomatik",
+  "dil": "tr",
+  "not": "iOS sürümünde Arkadaşına gönder (ayarlar); App Store'a çıkınca hedef App Store olacak, 01.01.2027"
+ },
+ "app-frogmosaic-ios-en": {
+  "package": "com.exclusivellm.frogmosaic",
+  "platform": "app",
+  "hedef": "otomatik",
+  "dil": "en",
+  "not": "iOS sürümünde Arkadaşına gönder (ayarlar); App Store'a çıkınca hedef App Store olacak, 01.01.2027"
  }
 }
