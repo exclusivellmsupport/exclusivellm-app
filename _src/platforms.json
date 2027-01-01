@@ -113,6 +113,12 @@
    "android": "test",
    "ios": "yok",
    "appstore_id": "6854161734"
+  },
+  "frogmosaic": {
+   "package": "com.exclusivellm.frogmosaic",
+   "android": "test",
+   "ios": "yok",
+   "appstore_id": "6855079023"
   }
  }
 }
