@@ -332,7 +332,7 @@ def tag_play_links(soup: BeautifulSoup, page: str, lang: str) -> None:
 
 # --- Mağaza durum rozetleri (28.11.2026, kullanıcı isteği: "yakında iOS'ta, şimdi Play Store'da") -----------
 # Tek kaynak _src/platforms.json. Şablondaki ve üretilen sayfalardaki <div class="pstat" data-status="<slug>">
-# öğeleri burada doldurulur. "App Store'da yakında" (kullanıcı 28.11: "iOS yerine App Store") yalnızca App Store incelemesine gönderilmiş uygulamada yazar;
+# öğeleri burada doldurulur. "App Store'da yakında" (kullanıcı 28.11: "iOS yerine App Store") iOS derlemesi TestFlight'a yüklenmiş ya da incelemeye gönderilmiş uygulamada yazar (02.01.2027 kullanıcı kararı);
 # App Store'da yayında olmayan bir uygulamaya App Store linki verilmez (Apple logosu/rozeti çizilmez).
 _PLATFORMS_JSON: dict = json.loads((SRC / "platforms.json").read_text(encoding="utf-8"))
 PLATFORMS: dict = _PLATFORMS_JSON["apps"]
